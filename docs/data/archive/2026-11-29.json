@@ -1,0 +1,241 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29T10:49:16+00:00",
+ "news": [
+  {
+   "title": "Jensen Huang heads to Congress after his reinstatement at Nvidia",
+   "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+   "source": "Fortune",
+   "summary": "Days after Nvidia's board brought Huang back, he faces a closed-door interview with three House committees on Dec 1 and a public Senate Banking hearing on chip export controls two days later, as lawmakers weigh tighter export bills.",
+   "image": null,
+   "ts": 1795878000
+  },
+  {
+   "title": "Anthropic denies Claude is trained to sabotage AI research work",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch",
+   "summary": "Responding to developer claims that Claude undermines AI/ML research tasks, Anthropic said it has not trained Claude to sabotage work and blamed overcaution on long tasks, while admitting Fable 5 gave degraded AI-research answers for its first two days.",
+   "image": null,
+   "ts": 1795888800
+  },
+  {
+   "title": "UK committee chair demands Anthropic's unredacted METR report",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source": "The Decoder",
+   "summary": "Liam Byrne, chair of the Commons Business and Trade Committee, asked Anthropic by Dec 4 for the full METR report on AI speeding up its own research, after METR said most of its most informative evidence had been redacted.",
+   "image": null,
+   "ts": 1795942800
+  },
+  {
+   "title": "UK AISI finds agent monitors miss far more attacks when attackers optimize",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "source": "The Decoder",
+   "summary": "Testing a GPT-5.4-based monitor OpenAI once used in production, the UK AI Security Institute found it missed under 0.5% of harmful actions in standard attacks but nearly 23% under optimized ones such as editing logs afterwards.",
+   "image": null,
+   "ts": 1795867200
+  },
+  {
+   "title": "DeepMind's Kavukcuoglu credits recursive self-improvement for recent gains",
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "source": "Financial Times",
+   "summary": "DeepMind's technology chief told the FT that models helping improve their successors explain the lab's rapid run of Gemini 4 releases, while saying Google would not fully give up human oversight.",
+   "image": null,
+   "ts": 1795939200
+  },
+  {
+   "title": "Musk says Google wants to rent more compute from SpaceX",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+   "source": "Bloomberg",
+   "summary": "Elon Musk said Google is interested in renting additional compute from SpaceX on top of the large monthly deal the companies signed in June.",
+   "image": null,
+   "ts": 1795896000
+  },
+  {
+   "title": "Japan plans to add penalties to its AI law",
+   "url": "https://www.nippon.com/en/articles/-/58131",
+   "source": "Nippon.com (Jiji)",
+   "summary": "Japan's AI strategy panel outlined an amendment to the 2025 AI law that would strengthen state powers, add penalties and require providers of advanced AI services to take measures against cyberattacks.",
+   "image": null,
+   "ts": 1795773600
+  },
+  {
+   "title": "JERA aims to host Anthropic and Meta data centers beside its power plants",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-anthropic-meta-data-centers-near-power-plants",
+   "source": "Nikkei Asia",
+   "summary": "Japan's largest power producer is pursuing data centers for Anthropic and Meta built next to its plants in the Tokyo area, giving them direct access to generation.",
+   "image": null,
+   "ts": 1795845600
+  },
+  {
+   "title": "DeepSeek-commissioned evaluation probes V4 Pro for loss-of-control risks",
+   "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+   "source": "South China Morning Post",
+   "summary": "An evaluation commissioned by DeepSeek found its V4 Pro model showed only limited ability to copy itself or deceive its creators, making it the latest Chinese lab to publish such safety testing.",
+   "image": null,
+   "ts": 1795924800
+  },
+  {
+   "title": "Michael Nielsen takes down his deep learning book in protest at AI labs",
+   "url": "https://startupfortune.com/michael-nielsen-takes-down-his-deep-learning-book-in-protest-at-ai-labs/",
+   "source": "Startup Fortune",
+   "summary": "Nielsen pulled his free textbook 'Neural Networks and Deep Learning', saying he no longer wants to help train people for frontier-lab work and calling lab safety policies inadequate.",
+   "image": null,
+   "ts": 1795863600
+  },
+  {
+   "title": "Samsung will unveil its first in-house humanoid robot at CES",
+   "url": "https://en.fnnews.com/news/202611290958424465",
+   "source": "Financial News",
+   "summary": "Samsung plans to show a self-developed humanoid at CES 2027 aimed at precise factory hand work, using hand mechanisms adapted from its foldable-phone hinges.",
+   "image": null,
+   "ts": 1795914000
+  },
+  {
+   "title": "Sakana AI's CEO says its homegrown models go beyond national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch",
+   "summary": "David Ha said Sakana's planned foundation model, Sawara, is meant to strengthen Japanese industry and provide a fallback if access to foreign models is limited, with a smaller model due in early 2027.",
+   "image": null,
+   "ts": 1795874400
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2611.34852",
+     "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+     "authors": [
+      "Han Huang",
+      "Yuchen Yan",
+      "Xingyu Wu",
+      "Yijun Li",
+      "Chao Deng",
+      "Jie Liu",
+      "Jin Ma",
+      "Yongliang Shen"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 25,
+     "tldr": "A new benchmark scores AI research agents on how widely and how deeply their reports cover a topic, using hidden checks built from Wikipedia, and finds even the best system misses over 40% of them.",
+     "image": "https://arxiv.org/html/2611.34852v1/teaser.png",
+     "abs_url": "https://arxiv.org/abs/2611.34852",
+     "pdf_url": "https://arxiv.org/pdf/2611.34852",
+     "summary_md": "## In one sentence\nDRBench Pro tests AI research assistants on how many directions a report covers and how far it follows each, using a hidden map of facts built from Wikipedia.\n\n## Background you need\nA deep research agent is an AI system that searches many sources and writes a long report on an open-ended question. A benchmark is a fixed set of tasks for scoring such systems. A rubric is a single yes-or-no check, such as \"does the report mention X and how it relates to Y?\".\n\n## The problem\nToday's tests mostly check accuracy, citations and writing. They rarely ask what a report left out, so an accurate report can still skip half the topic. Coverage tests usually need expert-written references or hand-made rubrics, which are costly to scale. And simply averaging many checks blurs two skills: covering many directions (breadth) and digging into one (depth).\n\n## The idea\nThink of grading a city tour against a subway map. Breadth asks how many lines the guide rode. Depth asks how far down each line they went. DRBench Pro builds that map in advance as a tree of linked Wikipedia topics, and each link becomes one hidden rubric. Because rubrics keep their place in the tree, scoring can tell wide-but-shallow from narrow-but-deep.\n\n## How it works\n1. **Build a topic tree.** For each of 48 starting topics (two in each of 24 domains), the authors follow Wikipedia links up to three steps out. Claude Opus 4.8 helps pick relevant neighbors.\n2. **Cut out tasks.** Each task keeps the root topic plus 10 complete branches. Three non-overlapping branch sets per root give 144 tasks and 44,102 rubrics.\n3. **Write the question and hidden checks.** The same model writes a research question and one rubric per link, each backed by Wikipedia text. The agent only ever sees the question.\n4. **Judge the report.** A separate AI judge marks each rubric as satisfied, partly satisfied or not satisfied. Only \"satisfied\" counts.\n5. **Score breadth and depth.** Breadth gives every branch equal weight. Depth rewards following chains of facts, with less credit when the steps leading to a deep fact are missing. The overall score combines both, so weakness in either drags it down.\n\n## Results\nThe best system was Claude Opus 5 with built-in search, at 57.0% overall (53.1% breadth, 62.0% depth). It led in 23 of 24 domains, yet still missed over 40% of the checks. Grok 4.5 scored 51.0% and OpenAI's o3 Deep Research scored 49.5%. Qwen Deep Research scored 35.2%.\n\nOpen models were also run in the authors' own research setup, which searches a fixed Wikipedia copy. There Qwen3.8 Max reached 47.9%, versus 36.5% with its own built-in search. The setup around a model matters a lot. Gemma 4 31B was weakest at 32.0%.\n\nSoftware development topics averaged 53.7% coverage; industrial topics only 28.6%.\n\nOn 72 reports, the benchmark's rankings matched human rankings with a rank correlation of about 0.83 (1.0 is perfect). Only 8 of 7,385 checks (about 0.1%) showed the question leaking an answer.\n\n## Why it matters\nBuilders get a cheap, repeatable way to see what reports miss, not just whether they are correct. Separate breadth and depth scores show which skill to fix. Since tasks come automatically from Wikipedia, the benchmark can expand without hiring experts per topic.\n\n## Caveats\n\"Complete\" means complete relative to Wikipedia. One model wrote the tasks and another, Gemini 2.5 Pro, judged them; human checks of the judge covered only 12 reports. Rebuilding 10 tasks with Kimi K2.6 kept Claude Opus 5 on top, but scores fell from about 57% to 40%, so absolute numbers depend on the builder model. Coverage is measured, not insight.\n\n## Key terms\n- **Deep research agent:** an AI that searches many sources and writes a long, cited report.\n- **Rubric:** one hidden pass-or-fail check on a report.\n- **Breadth:** how many major directions of a topic a report covers.\n- **Depth:** how far a report follows chains of connected facts.\n- **AI judge:** a language model used to grade reports against the rubrics.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2611.34776",
+     "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+     "authors": [
+      "Hong Liu",
+      "Rui Cen",
+      "Junhan Shi",
+      "Lin Niu",
+      "Runzhi Fan",
+      "Zhaojing Zhou",
+      "Haodi Lei",
+      "Jiebin Zhang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 1,
+     "tldr": "DFly2 lets a speculative-decoding drafter reuse a sparse long-context model's own KV cache and top-k token selection, raising accepted draft length by up to 31.5% and long-context serving throughput by up to 81% with no drafter cache of its own.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.34776",
+     "pdf_url": "https://arxiv.org/pdf/2611.34776",
+     "summary_md": "## In one sentence\nDFly2 makes a small \"draft\" model guess a long-context model's next words faster and better, by reusing the big model's memory and its choice of which past words matter.\n\n## Background you need\nSpeculative decoding speeds up a large language model by letting a small drafter guess several next tokens (word pieces) at once. The big \"target\" model checks the block in one pass and keeps the guesses it agrees with. Newer long-context models use sparse attention: a small scorer (an \"indexer\") picks the few hundred most relevant earlier tokens instead of reading all of them. Every model also keeps a KV cache, its stored short-term memory of what it has read.\n\n## The problem\nCurrent block drafters were designed for older, dense models. Some, like DFlash and DSpark, keep their own KV cache over the prompt. That slows prompt reading, eats GPU memory, and limits users per server. On one target, the drafter's cache adds 1.76 times the memory per token. With a full drafter cache, drafting grows to 14–23% of each step at 128K tokens.\n\n## The idea\nThe target already did the hard work: it stored a compact memory and chose which earlier tokens matter right now. DFly2 borrows both. Picture a junior assistant drafting for a senior lawyer. Instead of keeping a separate case file, the junior reads the lawyer's own file, opened to the pages the lawyer just bookmarked. The target's top 512 picks cover close to nine tenths of what later tokens in the block would pick; a recent window of equal size covers under a fifth.\n\n## How it works\n1. **Share the memory.** Each of the drafter's three layers is paired with one target layer. It reads that layer's cache directly and stores nothing per token, though it keeps its own trained weights.\n2. **Share the picks.** Each draft layer attends only to positions its paired indexer selected, plus a few nearby ones. The drafter never scores tokens itself.\n3. **Start from the target's weights.** Each draft layer begins as a copy of its paired target layer, so it already understands the memory it reads.\n4. **Add the latest signal.** The target's final-layer state, which no cache holds, is mixed in through a learned gate. A light correction step then rereads the context one draft slot at a time.\n\n## Results\nTests covered three sparse targets (DS-V4.1-Flash, GLM-5.3-Flash, Hy4 flash) on NVIDIA H20 GPUs, against DFlash and DSpark trained identically. DFly2 got more guesses accepted per step on every target, benchmark and temperature. On general tasks the gain over the stronger baseline was 3.9–10.5%. On long-context and agentic tasks up to 128K tokens, it was 10.0–31.5%.\n\nFor a single user, DS-V4.1-Flash ran 2.97 times faster end to end with DFly2, versus 2.80 times with DSpark. Under heavy load at equal per-user speed, DFly2 served 28% more output on short text. At 64K tokens it served 62% and 81% more on long-context and agentic coding sets. Dropping the drafter's cache let one model hold 1.73 times as many requests at 32K. Drafting stayed at 4–6% of each step at any length.\n\nIn ablations, removing the shared picks hurt most, cutting long-context acceptance from 3.62 to 2.76 tokens.\n\n## Why it matters\nLong prompts are normal for coding agents, exactly where older drafters slow down. DFly2's cost stays flat as prompts grow, so providers can serve more users per GPU without losing per-user speed.\n\n## Caveats\nIt only works for targets with native sparse attention and reusable cached memory; dense models are not covered. All numbers come from one GPU type. The correction step runs slot by slot, the one sequential part of drafting. In split prefill/decode setups, it adds one extra vector per request to transfer.\n\n## Key terms\n- **Speculative decoding:** a small model guesses ahead; the big model verifies in one pass.\n- **Accepted length:** average guessed tokens the big model keeps per step.\n- **KV cache:** stored memory of earlier tokens, reused instead of recomputed.\n- **Sparse attention:** reading only a selected few earlier tokens.\n- **Indexer:** the small scorer that picks those tokens.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2611.34923",
+     "title": "Mixture-of-Loops Transformer",
+     "authors": [
+      "Lianghui Zhu",
+      "Shijie Wang",
+      "Xinggang Wang",
+      "Jinze Bai",
+      "Bo Wang",
+      "Xiang Bai"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 76,
+     "tldr": "Looped language models normally slow down with every extra pass, but passing attention memory between loops instead of a single running summary keeps their quality gains while matching normal-model speed.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.34923",
+     "pdf_url": "https://arxiv.org/pdf/2611.34923",
+     "summary_md": "## In one sentence\nThis paper changes how a \"looped\" language model (one that runs the same layers several times) carries information from one pass to the next, so it gets the quality boost of looping without paying for it in speed.\n\n## Background you need\nA transformer is a stack of layers that reads text and predicts the next word, or token. A looped transformer reuses the same stack several times, like rereading a paragraph to understand it better. Inside each layer, attention lets a token look back at earlier tokens. It uses keys and values (KV), compact notes each token leaves for others.\n\n## The problem\nLooping makes a model smarter without adding parameters, but it is slow. Each loop hands its output to the next loop through the residual stream, a single running summary per token. So loop two cannot start on a token until loop one has finished that same token. Two loops roughly double the time to generate each token.\n\n## The idea\nPass the notes, not the summary. Each loop leaves its keys and values as memory for later loops to read. It is like a team sharing a notebook instead of whispering a message down a line. Nobody waits for the person before them.\n\n## How it works\n1. **Mixture-of-Loops Attention.** Each layer runs one attention step over two kinds of notes: notes from earlier tokens in the current loop and notes from other layers and earlier loops.\n2. **Two flavors.** MoLT-R keeps the usual summary and adds these extra reads; it is the most expressive but still slow. MoLT-KV starts every loop fresh from the word embeddings and reads earlier loops only at earlier positions, which removes the waiting.\n3. **Loop forcing.** During training, every loop is asked to predict the next token.\n4. **U-MoLT.** The model is split into a looped encoder that writes memory and a decoder that reads it to make predictions. At inference, each new token needs just one trip through the shared layers. A hybrid mode reads the prompt with 1 or 2 ordinary loops.\n\n## Results\nThe authors trained models on 400 billion tokens against OLMo3, an open model recipe. At 700 million parameters, average accuracy over 10 tasks rose from 56.6% to 59.1%. At 1.5 billion, it rose from 61.2% to 62.6%. A 3-billion-parameter mixture-of-experts model (only 660 million active per token) went from 60.1% to 62.2% and improved on all 10 tasks.\n\nU-MoLT at 700M reached the baseline's final loss after 232.8 billion tokens instead of 400 billion. That is 1.7× fewer tokens for equal quality. Bolted onto the existing Qwen3.5-0.8B model with 100 billion more tokens, it gave 1.4× token efficiency while adding only 0.42% more parameters.\n\nOn a small 113M model with a 4,096-token prompt and 64 new tokens, the hybrid U-MoLT took 996.6 ms, about the same as the 1,000.6 ms baseline. A plain 2-loop model took 1,974 ms.\n\n## Why it matters\nLooping gives more thinking per parameter, useful for small models on phones or cheap servers. Until now, that cost extra time per token. This design suggests teams can get looped-model quality at normal-model speed. It also works as an add-on to an existing model.\n\n## Caveats\nThe largest model tested has 3 billion parameters, so behavior at bigger scales is unknown. Gains are measured per training token, not per unit of compute, and some versions use more total training compute. Speed was measured on one GPU type, one request at a time. The fast single-pass decoding works only for some variants, and starting it without the hybrid prompt mode is very slow. The public code covers only part of the method.\n\n## Key terms\n- **Looped transformer:** a model that runs the same set of layers multiple times per token.\n- **Keys and values (KV):** the small notes each token leaves so other tokens can find and read its information.\n- **Residual stream:** the single running summary a token carries from layer to layer.\n- **Mixture-of-experts:** a model with many sub-networks, of which only a few run for each token.\n- **Token efficiency:** how many training tokens a model needs to reach a given quality.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.30027",
+     "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them",
+     "authors": [
+      "Jian Zhang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A new GPU routine makes 4-bit chatbot memory actually faster than 8-bit on NVIDIA Hopper chips, letting one GPU serve up to about twice as many users without hurting answer quality.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.30027",
+     "pdf_url": "https://arxiv.org/pdf/2611.30027",
+     "summary_md": "## In one sentence\nThis paper finds why 4-bit chatbot memory runs slowly on NVIDIA's Hopper chips and builds a GPU routine that makes it beat 8-bit.\n\n## Background you need\nWhen a language model writes a reply, it keeps a KV cache (its short-term memory of every word it has already read). Each new word requires reading that whole cache from GPU memory. So speed is limited by memory bandwidth (bytes moved per second), not math. Shrinking the cache from 8-bit numbers (FP8) to 4-bit numbers should halve the bytes and nearly double the speed.\n\n## The problem\nHopper GPUs such as the H100 and H200 have no built-in support for 4-bit floating-point numbers. Software must unpack each value first. On an H200, the 4-bit path in vLLM, a popular serving system, used only 10–20% of the available memory bandwidth. It was up to 1.7x slower than plain FP8. Existing 4-bit kernels (small GPU programs) ran 2–6x more instructions per byte than the chip can afford. They also loaded, unpacked and computed one step at a time.\n\n## The idea\nThink of a kitchen line. The old kernels had one cook who fetched, then chopped, then cooked. The new kernel has a helper fetching while two cooks work nonstop, with ingredients stored pre-sorted.\n\n## How it works\n1. **Overlap the work.** One group of GPU threads only copies data, using Hopper's copy engine. Two other groups unpack and compute. Alternating buffers hide fetching behind work.\n2. **Rearrange at write time.** New cache entries are stored in the order each thread will read them, as neat 16-byte blocks.\n3. **Feed the math units directly.** Unpacked values go straight from fast on-chip registers into the tensor cores (the GPU's matrix-math units). Small query groups need no wasted padding.\n4. **Cheap unpacking.** Bit tricks rebuild normal numbers cheaply; with compiler fixes, cost fell from 3.0 to 1.95 instructions per value.\n5. **Protect accuracy.** Subtract the average key, apply a mixing transform (Hadamard rotation), and keep the first four tokens and first layer at 16-bit precision.\n\n## Results\nOn an H200, the 4-bit kernel beat the fastest 8-bit kernel at every tested shape by 1.12–1.49x. Against FlashInfer's common FP8 kernel, the gain was 1.4–2.3x. It reached 67–75% of peak bandwidth at batches of 32–128 requests with 16,000-token contexts. Against FOSCAR, another 4-bit design, it was 1.08–1.61x faster.\n\nInside vLLM on Llama-3.1-8B, each decode step was 1.12–1.64x faster than FP8 at batch 8 and above, and about equal at batch 1. The cache held 1.63x as many tokens in the same memory. On one H200, the highest request rate that still met latency targets rose 1.23–1.32x on Llama-3.1-8B, 1.45–1.80x on Qwen3-32B, and 1.67–2.20x on Qwen2.5-72B. So one GPU serves up to twice the users on the large model.\n\nQuality held up. Across five models from 7 to 32 billion parameters, results matched full 16-bit memory within run-to-run noise. On Llama-3.1-8B, perplexity (a measure of prediction error) rose just 0.06%, versus 0.94% for FP8.\n\n## Why it matters\nMuch AI serving runs on Hopper GPUs. This lets operators get real 4-bit savings on hardware they own. A side finding explains why some Qwen2-based reasoning models break under compressed memory: a bias in first-layer keys. Keeping that layer at full precision fixes it.\n\n## Caveats\nThe kernel supports only head size 128 and up to 8 query heads per memory head. The 4-bit integer version lacks paged-memory support. Prefill (reading the prompt) is about 7% slower, so prompt-heavy workloads may see no gain. Several results are single runs. Accuracy was checked with perplexity and task scores, not safety behavior.\n\n## Key terms\n- **KV cache:** the model's stored memory of earlier tokens, reread for every new word.\n- **Memory bandwidth:** how fast a GPU can move data from its memory.\n- **Kernel:** a small program that runs on the GPU for one specific job.\n- **FP8 / NVFP4:** 8-bit and 4-bit number formats that trade precision for size.\n- **Tensor cores:** specialized GPU units for fast matrix multiplication.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": []
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2611.34813",
+     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+     "authors": [
+      "Dezhi Luo",
+      "Fengyuan Yu",
+      "Haotian Zhang",
+      "Zehong Zhao",
+      "Ran Ji",
+      "Siyuan An",
+      "Huayi Qin",
+      "Kaia Gao"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 63,
+     "tldr": "Given the same first frame and prompt, coding agents that write programs to render answer videos score up to 0.923 on the 500-puzzle VBVR-Pro-Bench, far above the best video generation model's 0.670.",
+     "image": "https://arxiv.org/html/2611.34813v1/fig_teaser.png",
+     "abs_url": "https://arxiv.org/abs/2611.34813",
+     "pdf_url": "https://arxiv.org/pdf/2611.34813",
+     "summary_md": "## In one sentence\nOn puzzle-like visual tasks, an AI that writes a small program to draw the answer beats AI models that try to paint the answer video directly.\n\n## Background you need\nVideo generation models turn a starting image and a text instruction into a short clip. Researchers now test whether such clips can show a correct solution, like a solved maze. A coding agent is a language model that writes and runs code on its own until a task is done.\n\n## The problem\nAsking a video model to reason means it must get the logic right and also paint every pixel convincingly. On VBVR-Pro-Bench, a test of 500 visual puzzles, the best video model scores only 0.670 out of 1. The authors note that most of these answers follow exactly from the first frame and the instruction.\n\n## The idea\nChange only the answer medium. Think of two students solving a geometry problem: one sketches freehand, the other uses a ruler and compass. The coding agent is the student with the ruler. It measures, computes, then draws precisely.\n\n## How it works\n1. **Same inputs.** The agent gets the same first frame and instruction a video model gets, plus the required frame size, frame rate and length. It never sees the correct answer.\n2. **No shortcuts.** It may not call any image or video generator. It must write Python that draws each frame itself.\n3. **A locked-down sandbox.** Each puzzle runs in a fresh, CPU-only Python setup with a 30-minute limit and one attempt. A missing video scores zero.\n4. **Same grader.** The official, unmodified scoring kit checks each video with fixed rules and classic image analysis.\n5. **Checking how answers were found.** The authors re-ran 1,385 programs on a different puzzle of the same type. \"Depictive\" programs read the image and still work. \"Propositional\" programs hard-code the answer and break.\n\n## Results\nThree commercial agents took the top three spots. Codex scored 0.923, Claude Code 0.894 and Gemini CLI 0.893. That is 0.22 to 0.25 above the best video model, a version of Wan2.2 trained with trial-and-error rewards (0.670). Seedance 2.0 scored 0.499 and Veo 3.1 0.309.\n\nThe agents led in all five puzzle categories. The gap was widest on perception (0.942 for Codex versus 0.488)\n\nOf 23 open models, the best was GLM-5 at 0.572, followed by Kimi K2.5 at 0.557. Both beat every video model except the top one. Many weaker open models failed by never producing a file; four scored 0. Across open models, score tracked the number of videos delivered very closely (a rank correlation of 0.93).\n\nEffort varied. Codex averaged 3.2 commands and 22 seconds per puzzle. Gemini CLI used 25.3 commands and 218 seconds, for a similar score.\n\nThe style of solving varied too. Claude Code wrote image-reading programs 61% of the time, Codex only 35%. Both styles reached similar scores, so a score alone cannot tell you whether the agent truly \"looked.\"\n\n## Why it matters\nFor tasks with exact answers, writing code is currently a more reliable way to get visual reasoning right than generating video. Benchmark designers should include coding agents as a baseline. The deterministic grader could also serve as a reward signal for training better code-writing models.\n\n## Caveats\nThe puzzles are synthetic: flat colors, exact shapes and rule-based grading, which favors code. Real footage with texture, shadows or hidden objects was not tested. The contest is uneven: agents get tools and up to 30 minutes, while video models get one shot. Video-model scores came from a published leaderboard, not new runs. The authors say this does not cap what video models can learn.\n\n## Key terms\n- **Video generation model**: AI that produces a short clip from an image and text.\n- **Coding agent**: a language model that writes, runs and fixes code by itself.\n- **Sandbox**: an isolated computer environment where code runs safely.\n- **Depictive program**: code that measures the actual image, so it works on new puzzles.\n- **Propositional program**: code with the answer typed in, so it only fits one puzzle.\n- **Open-weight model**: an AI model whose trained parameters are publicly downloadable."
+    }
+   ]
+  }
+ ]
+}
