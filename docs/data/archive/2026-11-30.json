@@ -1,0 +1,252 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T11:01:19+00:00",
+ "news": [
+  {
+   "title": "White House warns of tighter chip controls if Nvidia chips reached China",
+   "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+   "source": "The Hill",
+   "summary": "NEC Director Kevin Hassett said on CNN that the US will tighten safeguards if advanced Nvidia chips are confirmed to have reached China, while insisting America can still win the AI race.",
+   "image": null,
+   "ts": 1795968000
+  },
+  {
+   "title": "GOP Rep. Fitzpatrick calls for global AI guardrails that include China",
+   "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
+   "source": "CBS News",
+   "summary": "On Face the Nation, Rep. Brian Fitzpatrick warned the world is headed to a \"very, very dangerous place\" without international AI rules, breaking with the White House's hands-off stance.",
+   "image": null,
+   "ts": 1795971600
+  },
+  {
+   "title": "Cryptographers form incident review group amid AI codebreaking rumors",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "source": "CyberScoop",
+   "summary": "Twenty-one academic and industry cryptographers launched the Cryptography Incident Review Group to vet claimed cryptanalysis breakthroughs, as unverified rumors spread that AI has helped break widely used encryption.",
+   "image": null,
+   "ts": 1795960800
+  },
+  {
+   "title": "College Board says hackers likely used an AI tool to breach student accounts",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+   "source": "NPR",
+   "summary": "The SAT administrator said a breach that exposed some user data bears the hallmarks of ARTEX, an open-source AI hacking tool, and took its CSS Profile financial aid service offline while it investigates.",
+   "image": null,
+   "ts": 1795964400
+  },
+  {
+   "title": "Nvidia reportedly vets neoclouds' customer lists before allocating GPUs",
+   "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+   "source": "The Information",
+   "summary": "Nvidia is asking neocloud providers to disclose who their customers are before deciding how many chips they get, giving it more control over where scarce AI compute ends up.",
+   "image": null,
+   "ts": 1795964940
+  },
+  {
+   "title": "Microchip to spin off and list its data center AI unit",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+   "source": "Bloomberg",
+   "summary": "Microchip Technology plans to separate its fast-growing data center business into a standalone public company, betting investors will reward a pure-play AI infrastructure chip supplier.",
+   "image": null,
+   "ts": 1795982400
+  },
+  {
+   "title": "China Telecom trains an AI model on Huawei chips",
+   "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+   "source": "South China Morning Post",
+   "summary": "State-owned China Telecom has trained an AI model on Huawei chips, a sign of Chinese efforts to reduce reliance on Nvidia as US export curbs tighten.",
+   "image": null,
+   "ts": 1795957080
+  },
+  {
+   "title": "Amateur astronomers use Claude-written code to spot a candidate dwarf planet",
+   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+   "source": "Scientific American",
+   "summary": "A team of amateur researchers used code written with Anthropic's Claude to sift Rubin Observatory data and found a possible dwarf planet roughly 590 km across.",
+   "image": null,
+   "ts": 1795950000
+  },
+  {
+   "title": "Internal OpenAI document: about 15% of ChatGPT chats seek life advice",
+   "url": "https://www.digitaltoday.co.kr/en/view/132625/about-15-percent-of-chatgpt-chats-are-life-advice-half-on-relationships",
+   "source": "Digital Today (citing The New York Times)",
+   "summary": "An internal OpenAI document reported by The New York Times shows roughly 15% of ChatGPT conversations ask for life advice, about half on interpersonal issues, and warns relationship advice can inflame users' emotions.",
+   "image": null,
+   "ts": 1796023800
+  },
+  {
+   "title": "Indian vibe-coding startup Rocket is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch",
+   "summary": "Rocket, an Indian rival to Lovable and Replit, will shut its AI app-building platform by December 31 after investors pulled a planned funding round.",
+   "image": null,
+   "ts": 1795964400
+  },
+  {
+   "title": "Mathematicians wrestle with meaning after a flurry of AI proofs",
+   "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+   "source": "The Guardian",
+   "summary": "Following recent AI-assisted claims on landmark problems, mathematicians describe reactions ranging from grief to defiance as they rethink what human math research is for.",
+   "image": null,
+   "ts": 1795932000
+  },
+  {
+   "title": "Stripe data: some Black Friday shoppers let AI agents spend over $10,000",
+   "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "summary": "Stripe's Black Friday figures show agentic checkout is taking off, with some consumers authorizing AI shopping agents to make purchases topping $10,000.",
+   "image": null,
+   "ts": 1795950720
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2611.34466",
+     "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+     "authors": [
+      "Yurun Chen",
+      "Biao Yi",
+      "Qihang Yu",
+      "Keting Yin",
+      "Shengyu Zhang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A 693-task benchmark shows that AI agents doing web tasks from smart-glasses video, while the user's needs keep shifting, succeed far less often than when given a plain typed instruction.",
+     "image": "https://arxiv.org/html/2611.34466v1/strategy.png",
+     "abs_url": "https://arxiv.org/abs/2611.34466",
+     "pdf_url": "https://arxiv.org/pdf/2611.34466",
+     "summary_md": "## In one sentence\nEgoUseBench is a new test that checks whether AI agents can finish computer tasks, like shopping online, when the task comes from what a person sees through smart glasses and keeps changing as they go.\n\n## Background you need\nA computer-use agent is an AI model that operates websites or apps by itself: it reads the screen, clicks, types and searches. Smart glasses can record a first-person video of what the wearer sees. The authors call the mix of the two \"Ego Use\": the agent watches your real-world activity and does the matching computer work for you.\n\n## The problem\nToday's agent tests give a clear, fixed text instruction, such as \"add this blender to the cart.\" Real life is messier. A camera view from someone's head is partial and ambiguous. The person may change their mind halfway through. A new glance at the kitchen counter can show that an earlier guess was wrong. An agent that cannot adapt leaves the wrong item in your cart. No existing benchmark measured this.\n\n## The idea\nThink of a personal assistant on a video call while you cook. You never spell out a full shopping list. They watch, infer what you need, and fix the order when you say \"actually, make the large one.\" EgoUseBench scores agents on that role.\n\n## How it works\n1. **Real footage.** The authors gathered over 74 hours of first-person recordings from seven public video collections. They built 693 tasks: shopping, finding tutorial videos and bookmarking places.\n2. **Safe practice websites.** Agents work on local copies of Amazon, YouTube and Google Maps. This keeps results repeatable.\n3. **Three settings.** In \"computer use,\" the agent gets a plain text request. In \"offline Ego Use,\" it sees the whole recording first. In \"online Ego Use,\" the video plays as the agent works, 8 seconds per decision.\n4. **Three kinds of change.** \"Graft\" means the user revises the request mid-task. \"Refresh\" means new footage confirms or overturns an earlier choice. \"Clarify\" means the agent may ask a question when what it sees is ambiguous.\n5. **Grading.** Only the final website state counts. A mistake the agent later fixes is not penalized.\n\n## Results\nEvery model did worse when it had to rely on video instead of a typed request. Averaged over six models, success fell from 86.1% with text to 64.2% offline and 63.4% online. That online drop is 26.3% lower in relative terms.\n\nThe best model, GPT-6.1 Terra, went from 94.0% to 87.0% online. Weaker models fell much further. Kimi K2.6 dropped from 77.5% to 39.0%, so it failed roughly six tasks in ten.\n\nWatching live was barely harder than seeing everything up front. Most failures were about understanding, not clicking. Agents matched the wrong product to what they saw, or lost track of what the user now wanted. Another 9.2% of online failures came from adding a correct new item but forgetting to remove the outdated one.\n\nTiming mattered. When updates arrived late, DeepSeek's success fell from 73.5% to 53.1%.\n\n## Why it matters\nAssistants built into glasses are moving toward products. This benchmark shows their weak spot is perception and intent tracking, not website navigation. The \"forgot to undo\" failure points to a concrete fix: agents should clean up old actions, not only add new ones.\n\n## Caveats\nSome subsets are small, such as 30 Refresh tasks and 28 Clarify tasks, so gaps of a few points may be noise. The websites are simulations, and answers to clarifying questions are fixed. So the test checks whether agents ask, not how well they phrase questions. Only 40 tasks got a two-person human review, with 90% accepted.\n\n## Key terms\n- **Computer-use agent:** an AI that operates software by clicking and typing like a person.\n- **Ego Use:** doing computer tasks driven by a first-person video of the user's surroundings.\n- **Success rate:** the share of tasks where the final website state matches an accepted goal.\n- **Graft / Refresh / Clarify:** a user changing the request, new footage arriving, and the agent asking a question."
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2611.34010",
+     "title": "Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft Models",
+     "authors": [
+      "Guang Huang",
+      "Zeyi Wen"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Giving the small draft model a different prompt filled with the big model's worked examples lets it guess more tokens correctly, speeding up speculative decoding 2.29x to 4.95x with no retraining and identical output.",
+     "image": "https://arxiv.org/html/2611.34010v1/framework.png",
+     "abs_url": "https://arxiv.org/abs/2611.34010",
+     "pdf_url": "https://arxiv.org/pdf/2611.34010",
+     "summary_md": "## In one sentence\nThe paper speeds up speculative decoding by giving the small helper model its own example-packed prompt, so it imitates the big model instead of solving hard problems alone.\n\n## Background you need\nLarge language models write text one token (a word piece) at a time, which is slow. Speculative decoding pairs the big \"target\" model with a small, fast \"draft\" model. The draft guesses several tokens ahead, and the target checks them all in one pass.\n\n## The problem\nReal speedups fall short of theory, especially on math-style reasoning. The authors blame \"task isomorphism\": both models get the same prompt. So the small model must solve a problem that may be too hard for it, and its rejected guesses waste work.\n\nAcross five reasoning benchmarks, acceptance rates swung between 30% and 70%. On MATH, the draft solved 60% of problems alone, yet only 42% of its guesses matched the big model. The gap is style, not skill.\n\n## The idea\nUnder standard speculative decoding, the draft's acceptance rate climbs from about 20% early in a reply to about 40% near the end. The authors argue it is learning from text the big model already approved. This is in-context learning: picking up patterns from the prompt without retraining.\n\nAsymSpec gives the draft worked examples from the first token. Think of an intern handed a stack of the boss's past letters. The intern need not know the answer, only how the boss writes.\n\n## How it works\n1. **Build an example pool offline.** The big model answers questions similar to the target task and the pairs are stored. Half of each dataset built the pool; the other half was used for testing.\n2. **Give the draft a special prompt.** It sees an instruction to imitate format, a few retrieved examples, then the user's question.\n3. **Leave the big model's prompt alone.** The target sees only the original question. Each model keeps its own KV cache (its short-term memory of text read so far).\n4. **Check guesses the usual way.** The target accepts or rejects each draft token with the standard probability test. On a rejection it writes the right token, and the draft's memory is trimmed to match.\n5. **Keep output identical.** The authors prove the final text follows the big model's own distribution exactly.\n\n## Results\nTests used Qwen3 and Llama 3.1 models (8 to 70 billion parameters) on math, code, summarization and chat benchmarks. Baselines were plain decoding, standard speculative decoding, a training-free method called SSD, and EAGLE-3, which needs extra training.\n\n- Speedups over plain decoding ranged from 2.29× to 4.95×. At 4.95×, a 10-second reply takes about 2 seconds.\n- On Qwen3-8B, the average was 2.29× versus 1.74× for standard speculative decoding.\n- On Llama 3.1 70B, it reached 4.95×, versus 3.00× for standard and 4.33× for SSD.\n- On MATH-500 with Llama 3.1 8B, it produced 163.2 tokens per second. EAGLE-3 managed 125.2, despite its extra training.\n- Longer examples raised acceptance from 60% to 76%.\n- The edge over standard speculative decoding shrank from 35% at batch size 1 to 15.7% at 16.\n\n## Why it matters\nAsymSpec needs no new model, no fine-tuning, and no change to the big model's output. It reframes the draft's job from \"be smart\" to \"imitate well,\" a cheap lever for faster assistants.\n\n## Caveats\nTwo separate memory caches roughly double memory use compared with standard speculative decoding. Long example prompts add start-up time, which can cancel gains when memory bandwidth is tight. Building the pool means running the big model offline. Task-specific pools beat generic ones by about 5–8%. Gains shrink at higher sampling randomness and larger batches. Only two open model families and five benchmarks were tested.\n\n## Key terms\n- **Token**: a small chunk of text, roughly a word or word piece.\n- **Draft model**: a small, fast model that guesses upcoming tokens.\n- **Target model**: the large model whose output we actually want.\n- **Acceptance rate**: the share of draft guesses the target approves.\n- **In-context learning**: picking up patterns from examples in the prompt, without retraining.\n- **KV cache**: the model's stored memory of text it has already processed.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2611.18974",
+     "title": "Bilateral Log-Linear Attention",
+     "authors": [
+      "Kazi Ashik Islam",
+      "Guojing Cong"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Adding a second memory hierarchy anchored at the start of the text lets log-linear attention recall early facts far better, nearly doubling long-context needle-finding scores at the same size.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.18974",
+     "pdf_url": "https://arxiv.org/pdf/2611.18974",
+     "summary_md": "## In one sentence\nThe authors give a memory-saving type of attention a second, mirrored filing system, so it remembers the start of a long document as sharply as the recent part.\n\n## Background you need\nLanguage models use \"attention\" to look back at earlier words when predicting the next one. Full attention compares each word with every earlier word, which gets costly on long texts. Cheaper designs squeeze the past into a small, fixed-size memory called a \"state\". Log-linear attention sits in between: it keeps a handful of states that grows only slowly with text length.\n\n## The problem\nFull attention's cost grows with the square of text length, and its memory keeps growing while it writes. Fixed-memory models are cheap but often forget specific facts, like a name mentioned pages ago. Log-linear attention helps, but its memory is lopsided. Recent words sit in small, detailed groups, while older words get lumped into big, blurry summaries. So facts near the start of a long document are the hardest to retrieve.\n\n## The idea\nPicture a diary kept two ways. One copy keeps this week in detail and summarizes past years in a line each. The other keeps the first pages in detail and gets vaguer over time. Bilateral log-linear attention adds that second copy: a grouping of the past anchored at the start of the text.\n\n## How it works\n1. **Forward branch (the original).** The past is split into groups that double in size further back. Each group is one small memory.\n2. **Reverse branch (the addition).** A second set of groups starts fine-grained at the beginning and coarsens toward later words. It still reads only earlier words, so the model never peeks ahead.\n3. **Write gate.** A learned knob decides how strongly each word is stored in the reverse memory.\n4. **Mixing.** Both branch outputs are rescaled to a similar size. A small learned router then decides, word by word, how much to trust each one.\n5. **Fast training.** The authors derive a chunked, parallel version. Training stays close to linear in length.\n\n## Results\nModels had about 365 million parameters and trained on roughly 10 billion tokens (words and word-pieces). Comparisons were plain log-linear attention, Mamba-2 (a popular fixed-memory model) and a standard Transformer.\n\n- **Synthetic recall** (look up key–value pairs in a 512-token input): accuracy rose from 76.37% to 96.12% over plain log-linear. With 128 pairs, it went from 57.25% to 90.30%; the Transformer scored 99.42%.\n- **Needle-in-a-haystack** (find a planted fact at 6,144 tokens): the average rose from 26.97% to 50.03%. The Transformer scored 58.74% and Mamba-2 18.44%. The gain grew with length, from about 5 points at 2,048 tokens to 23 at 6,144.\n- **Real retrieval tasks** (question answering, extracting facts): it won 7 of 8 tasks against plain log-linear. The average went from 21.63% to 25.16%, versus 32.08% for the Transformer.\n- **General quality:** perplexity (how surprised the model is by real text; lower is better) was the best of the four, 30.21 on WikiText-2. Reasoning scores were mixed.\n\n## Why it matters\nLong-document tools, agents with long histories and code assistants all need to recall early details without huge memory bills. This change closes much of the recall gap to full attention while memory still grows only logarithmically.\n\n## Caveats\nA clear gap to the Transformer remains on every recall test. The models are small and trained briefly. No measured speed or memory numbers are reported, only theoretical costs. Reverse memories never fade, so many words can crowd into one memory and blur. A version built on DeltaNet, a stronger memory-update rule, is left for future work.\n\n## Key terms\n- **Attention:** how a model looks back at earlier words to choose the next one.\n- **State:** a fixed-size memory summarizing many past words.\n- **Log-linear attention:** keeps a slowly growing set of states, with recent text in more detail.\n- **Needle-in-a-haystack:** a test hiding one fact in a long text for the model to find.\n- **Perplexity:** how well a model predicts real text; lower is better.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.09225",
+     "title": "Fused-Softmax for efficient quantized attention",
+     "authors": [
+      "Tianxing Wu",
+      "Juuso Korhonen",
+      "Jesus Carabano Bravo"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "AMD moves most of attention's softmax work onto fast matrix cores, making 8/6/4-bit attention kernels 2.1-3.2x faster than 16-bit attention and cutting video-generation time by about half without retraining.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.09225",
+     "pdf_url": "https://arxiv.org/pdf/2611.09225",
+     "summary_md": "## In one sentence\nAMD engineers rewrote attention's softmax step so most of its work runs on the GPU's fast matrix units. The result is low-precision attention up to 3.2× faster than standard 16-bit attention.\n\n## Background you need\nAttention is the transformer step where each token decides how much to look at every other token. It has two big matrix multiplications with softmax in between. Softmax turns raw scores into probabilities using exponentials. GPUs have matrix cores for bulk multiply-adds and slower vector units for math like exponentials. MXFP8, MXFP6 and MXFP4 are formats that store numbers in 8, 6 or 4 bits, with one shared scale per small block.\n\n## The problem\nEach GPU generation makes matrix cores much faster, but vector units barely improve. On AMD's MI355X, matrix throughput doubled over the previous chip while vector throughput stayed flat. Once the matrix multiplications drop to 4 or 6 bits, softmax becomes the bottleneck. The authors estimate 2,304 cycles of vector work per tile, against 1,024 cycles of matrix work. Video generation suffers most, since long clips mean long sequences.\n\n## The idea\nMove softmax's work from the slow lane to the fast lane. Picture a warehouse with a fast conveyor belt and one person hand-labeling every box. Speeding up the belt is useless if the labeler is the bottleneck. This paper teaches the belt to print most labels itself. No retraining is needed; softmax is approximated and rearranged so matrix cores absorb it.\n\n## How it works\n1. **Frozen maximum.** Softmax subtracts each row's largest score to avoid overflow. Updating that maximum forces costly rescaling. Here it is fixed from the first block and only raised on overflow, which a cheap check catches and corrects exactly.\n2. **Exponential by bit trick.** The Schraudolph trick reads a number's raw bits as a floating-point value, giving a close approximation of an exponential. Its scaling is folded into the first matrix multiplication, so the exponential is nearly free.\n3. **Direct low-precision output.** The probabilities are converted straight into the 8-, 6- or 4-bit format. Block maximums found along the way supply the shared scales.\n4. **Row sums as matrix math.** Softmax divides by each row's total. They get that total by multiplying the probabilities by a column of ones on the matrix cores.\n5. **Outlier smoothing.** A cheap mixing step called a Hadamard rotation spreads rare large values across blocks before quantizing.\n\n## Results\nOn an MI355X with 32,768-token sequences, the 8-bit kernel ran 2.07× faster than 16-bit attention. The 6-bit kernel ran 2.76× faster and the 4-bit kernel 3.2× faster, about 4,586 trillion operations per second. Output similarity to the 16-bit reference was 0.998 for 8 and 6 bits and 0.979 for 4 bits (1.0 means identical). The new softmax added under half a percentage point of error beyond what quantization already caused.\n\nOn the Wan2.2 text-to-video model, a clip that took 173 seconds dropped to 84 seconds with a mixed 6-bit/4-bit schedule. That is a 2.05× speedup. Its video-quality score was 72.01, versus 71.83 for the 16-bit baseline. The overflow correction fired on only 0.063% of blocks. The kernels ship in AMD's open-source AITER library.\n\n## Why it matters\nThe gap between matrix and vector speed keeps widening, so this bottleneck will grow. Video and long-context model builders could roughly halve generation time without retraining.\n\n## Caveats\nRival methods were compared using numbers published on NVIDIA hardware, not side-by-side runs. Most error ablations ran in a software emulator rather than the real kernels. The overflow threshold was tuned for long video sequences. The 4-bit kernel alone visibly changed some scenes, hence the hybrid schedule. Quality was measured mostly on one video model. AMD used them in an MLPerf benchmark submission, but MLCommons did not verify those results.\n\n## Key terms\n- **Softmax:** turns a row of scores into probabilities that sum to one.\n- **Matrix cores:** GPU hardware for fast bulk multiply-add on grids of numbers.\n- **Vector units:** general GPU arithmetic, used for operations like exponentials.\n- **MXFP4/6/8:** compact 4-, 6- or 8-bit numbers with a shared scale per block.\n- **Kernel:** a hand-tuned program running one operation on the GPU.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2611.32260",
+     "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand–Object Affordances",
+     "authors": [
+      "Chengqi Shi",
+      "Yiming Zeng",
+      "Jiangyuxuan Dai",
+      "Yuheng Na",
+      "Tan Zhu Xuan",
+      "Zihan Lin",
+      "Xinfang Qi",
+      "Shijian Zhang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A humanoid robot learns walking-and-grasping tasks purely from chest-camera phone videos of people, scoring 73.1 versus 74.4 for robot teleoperation data while needing about 4 times fewer person-hours to collect.",
+     "image": "https://arxiv.org/html/2611.32260v1/teaser.png",
+     "abs_url": "https://arxiv.org/abs/2611.32260",
+     "pdf_url": "https://arxiv.org/pdf/2611.32260",
+     "summary_md": "## In one sentence\nEgoLoAF teaches a humanoid robot to move and handle objects using only videos people film with a chest-mounted phone, nearly matching training on costly remote-controlled robot demonstrations.\n\n## Background you need\nA humanoid robot is a two-legged, two-armed robot shaped like a person. Many of these robots now run a vision-language-action model, or VLA: one neural network that looks at camera images, reads an instruction, and outputs movements. VLAs learn by imitation, so they need many recorded examples of a task being done. \"Loco-manipulation\" means moving the body (walking, turning, squatting) while also using the hands.\n\n## The problem\nToday most humanoid training data comes from teleoperation. That means a person remotely drives the real robot while every motion is recorded. It is slow, ties up the robot and two people, and needs a reset after each try. Earlier human-video methods often needed wearable motion trackers or mixed in robot data. They also left implicit exactly where the hand sits relative to the object.\n\n## The idea\nTurn ordinary first-person human video into something that looks and reads like robot data. Then add explicit hints about how each hand relates to each object. It is like a coach who edits a training video so the athlete's limbs look like yours, then circles every spot where a hand should meet the ball.\n\n## How it works\n1. **Record.** A person does a task with an iPhone mounted on their chest. The camera's path through the room stands in for the robot's torso path, after a one-time calibration on the target robot, a Unitree G1.\n2. **Extract actions.** An off-the-shelf tool rebuilds 3D hand shapes from the video. From these it derives a grip point and whether each hand is open or closed, giving future torso and hand targets.\n3. **Make it look like a robot.** The human hands and forearms are erased with image inpainting, which fills removed regions with plausible background. Rendered robot arms and hands are then drawn in their place.\n4. **Add affordances.** Affordances here mean the position of each hand relative to each relevant object. They are computed from estimated depth and object poses, then fed into the action part of a pretrained VLA called π0.5, whose vision-language core stays frozen.\n5. **Deploy.** On the robot, a separate whole-body controller turns predicted targets into joint commands, and a feedback step corrects torso drift.\n\n## Results\nThe team released a dataset of 128,400 demonstrations: 1,284 tasks with 100 each, roughly 1,000 hours. They tested four real tasks, for example carrying a tissue pack to a cabinet, half-squatting to put it inside, and closing both doors. A 0–100 Task Progress Score awarded points per completed sub-step.\n\nTrained only on human video, EgoLoAF averaged 73.1. A policy trained on teleoperated robot data averaged 74.4. So the robot never saw its own demonstrations, yet performed nearly as well. Collecting the human data took on average 4.03 times fewer person-hours, and 8 times fewer on the cabinet task.\n\nThe hand-object hints mattered a lot. Removing them dropped the human-video score from 73.1 to 53.2. Adding the same hints to robot-data training raised that score from 74.4 to 86.3.\n\n## Why it matters\nData is the main bottleneck for general-purpose humanoids. If a phone and a person can replace most robot driving, labs could gather data faster and in many more real places. The affordance hints also help ordinary robot data.\n\n## Caveats\nTesting covered only four tasks, 20 trials each, on one robot model. EgoLoAF still trails teleoperation slightly, most clearly on the low-bin task (by 5.2 points). The pipeline chains several perception tools, so errors in hand, depth or object estimates could pile up. The efficiency numbers count human time only, not computer processing time.\n\n## Key terms\n- **Vision-language-action model (VLA):** a network that maps images and a text instruction to robot movements.\n- **Teleoperation:** a human remotely controlling a robot to record demonstrations.\n- **Egocentric video:** footage filmed from the person's own viewpoint.\n- **Affordance:** here, where a hand is relative to an object it will touch.\n- **Inpainting:** filling erased parts of an image with realistic content."
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2611.37375",
+     "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+     "authors": [
+      "Junhao Shen",
+      "Mingqi Gao",
+      "Zishan Xu",
+      "Enjun Du",
+      "Zirong Chen",
+      "Xinye Li",
+      "Jinyang Huang",
+      "Zhanqiu Zhang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 28,
+     "tldr": "LightDecision-1 is a 4B/27B vision-language model that scores any list of text options in one fast pass and returns honest, calibrated probabilities, beating prior decision models on game, household-task, and tool-calling benchmarks.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.37375",
+     "pdf_url": "https://arxiv.org/pdf/2611.37375",
+     "summary_md": "## In one sentence\nLightDecision-1 is a pair of vision-language models (4B and 27B parameters) that read a question, an optional image, and a list of choices, then give every choice a calibrated probability in one quick pass.\n\n## Background you need\nChat models write answers word by word, which is slow and hides how sure they are. A \"decision model\" only picks among options and reports its confidence. \"Calibrated\" means that confidence is honest: things rated 70% likely are right about 70% of the time. \"Open-vocabulary\" means the options can be any phrases, not a fixed label list.\n\n## The problem\nMany systems need fast, structured choices: which tool to call, which game move to make, which object a robot should grab. Earlier fast decision models often reuse ordinary word tokens as answer slots, which can blur what the model understood about an image. Their answers can also shift when the same options are listed in a different order. And they cope badly with long option lists.\n\n## The idea\nPicture a contest judge who tastes the shared base sauce once, then compares the dishes side by side before splitting 100 points among them. LightDecision-1 reads the shared context once, scores each option in its own branch, and lets options \"see\" each other before dividing up the probability.\n\n## How it works\n1. **Read the context once.** Built on Qwen3.5, the model encodes the question and any image a single time, then reuses that work for every option.\n2. **Score options in parallel.** Each option gets its own branch. A small \"decision head\" maps the question and each option into a shared space.\n3. **Let options compare notes.** Two attention layers pass information between options, so a choice like \"none of these\" can depend on the others. Options carry no position tags, so shuffling the list only shuffles the scores.\n4. **Turn scores into probabilities** that add up to one.\n5. **Train in two stages.** First, supervised fine-tuning on 116,000 labelled decisions, some with one right answer and some with \"soft\" answers like vote shares. Then reinforcement learning (learning from rewards on its own picks) on 126,000 contexts, rewarding confidence that matches reality.\n\n## Results\n- **Games:** On GameWorld, the 27B model reached 41.33% average progress, 5.3 points above the strongest rival.\n- **Household tasks:** On EmbodiedBench-Habitat it succeeded 48.67% of the time, 1.3 points above the best baseline.\n- **Text decisions:** On the MMDM benchmark, single-choice accuracy was 76.41%, versus 67.17% for the prior model Jev 1.14.\n- **Tool calling:** On When2Call (knowing when to use a tool), it scored 85.07% versus 80.31%.\n- **Honest confidence:** On soft-label questions, its Brier score (an error measure, lower is better) was 0.0565, about half of Jev 1.14's 0.1101.\n- **Speed:** With a 2,048-token prompt and 128 options, reusing the shared context cut the 27B model's time from about 31.5 seconds to 2.9 seconds, an 11× speedup.\n- **Big menus:** Trained on at most 77 options, it still got 54.76% right with 512 options.\n\n## Why it matters\nProducts often need many small, fast choices: routing requests, picking game actions, filtering content. A model that is fast, sees images, accepts any option list, and reports trustworthy confidence fits that job. Honest probabilities also tell a system when to hand a hard case to a slower model or a human.\n\n## Caveats\n- The 4B model's soft-label calibration was poor (Brier 0.3442), worse than every listed rival.\n- The 27B model is still overconfident at the top: answers rated about 98% sure were right 91% of the time.\n- Large-list results use tiny test sets (26 questions for some sizes) and are uneven.\n- Memory limits how many options can be compared at once.\n- Speed was measured on one unspecified hardware setup, and some training data is private.\n\n## Key terms\n- **Calibration:** how well stated confidence matches how often the model is right.\n- **Open-vocabulary:** options can be any text, not fixed classes.\n- **Permutation-equivariant:** reordering options reorders the scores but never changes them.\n- **Brier score:** an error measure for probability forecasts; lower is better.\n- **Shared prefix:** the common input (question plus image) processed once and reused."
+    }
+   ]
+  }
+ ]
+}
