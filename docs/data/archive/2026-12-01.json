@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T10:27:22+00:00",
+ "news": [
+  {
+   "title": "Anthropic delays pretraining of its next frontier model as Amodei calls for laws to slow AI",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch",
+   "summary": "Dario Amodei says Anthropic has pushed pretraining of its next model from November to January, at least six weeks, to strengthen weight security and alignment, and is moving over 100 technical staff onto safety work. His essay also asks Congress for capability-threshold checks, mandatory risk assessments and a 60–90 day wait before frontier models help build their successors.",
+   "image": null,
+   "ts": 1796054340
+  },
+  {
+   "title": "OpenAI proposes evolving limits on how smart superintelligence can become",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "source": "OpenAI",
+   "summary": "Around ChatGPT's fourth anniversary, Sam Altman and Greg Brockman propose capability limits for superintelligence relative to people, with safeguards required before crossing each threshold and its 'perplexity' metric suggested as a yardstick. OpenAI says it would rather never build superintelligence than lose human control, and urges other frontier labs to commit likewise.",
+   "image": null,
+   "ts": 1796065200
+  },
+  {
+   "title": "Cursor is now Grok Build as SpaceX folds its coding app into Grok",
+   "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+   "source": "Engadget",
+   "summary": "Months after SpaceX acquired Cursor, the editor has been renamed Grok Build and rebuilt with a faster, rewritten agents interface plus team collaboration features. From December 7, users tag @Build instead of @Cursor in apps like Slack and GitHub.",
+   "image": null,
+   "ts": 1796076060
+  },
+  {
+   "title": "Nvidia mandates GPU location verification for non-US neoclouds",
+   "url": "https://theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+   "source": "The Register",
+   "summary": "To curb chip smuggling into China, Nvidia will require non-US neocloud providers to use its Fleet Intelligence attestation service to verify GPU identity and location for export audits. It is also adding site compliance checks and hiring a chief compliance officer and a chief security officer.",
+   "image": null,
+   "ts": 1796068680
+  },
+  {
+   "title": "Nvidia reportedly weighs sweeping board changes after the Jensen Huang crisis",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "source": "TechCrunch",
+   "summary": "Citing Semafor, TechCrunch reports that Nvidia is considering a board overhaul amid governance scrutiny after the Huang affair, though another source told Reuters no sweeping changes are planned.",
+   "image": null,
+   "ts": 1796063400
+  },
+  {
+   "title": "Ex-Apple chip team's Nuvacore hits $2.2B valuation for an AI data-center CPU",
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source": "TechCrunch",
+   "summary": "Nuvacore, founded by former Apple silicon executives, is finalizing a round of more than $200 million led by Coatue, with Sequoia and Arm participating. It is designing a CPU aimed at AI agent workloads in data centers.",
+   "image": null,
+   "ts": 1796054400
+  },
+  {
+   "title": "AWS unveils AI-native Quick Docs, Sheets and Slides to rival Microsoft 365",
+   "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+   "source": "GeekWire",
+   "summary": "At re:Invent, AWS added document, spreadsheet and presentation apps to its AWS Quick assistant, designed so AI agents and people edit the same files. Quick Docs enters preview in December, with Sheets and Slides following in January.",
+   "image": null,
+   "ts": 1796025840
+  },
+  {
+   "title": "Apple signs news deals with AP, BBC, CNN and others for Siri AI answers",
+   "url": "https://thenextweb.com/news/apple-siri-ai-news-publishers-partnerships",
+   "source": "The Next Web",
+   "summary": "Apple announced commercial agreements with publishers including the AP, BBC, CNN, The Guardian and the Washington Post so Siri AI can answer with current reporting and link back to sources. Financial terms were not disclosed.",
+   "image": null,
+   "ts": 1796062320
+  },
+  {
+   "title": "Google lets users keep Search history while opting out of AI training",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google",
+   "summary": "A new Search Services History setting lets people keep their history on but stop future Search, Maps and Shopping activity from being used to train generative AI models. It is rolling out globally over the coming months.",
+   "image": null,
+   "ts": 1796058000
+  },
+  {
+   "title": "Nvidia and four partners plan 200,000+ GPUs for AI factories in Israel",
+   "url": "https://www.globenewswire.com/news-release/2026/11/30/3412312/0/en/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.html",
+   "source": "Nvidia (GlobeNewswire)",
+   "summary": "Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 Nvidia Blackwell and Rubin GPUs in Israel in phases through 2030.",
+   "image": null,
+   "ts": 1796058000
+  },
+  {
+   "title": "China imposes export licensing on advanced legged robots",
+   "url": "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
+   "source": "South China Morning Post",
+   "summary": "Beijing will require export licences from December 29 for certain advanced legged robots and some related components and software, as tech rivalry with the US intensifies.",
+   "image": null,
+   "ts": 1796090400
+  },
+  {
+   "title": "UK PM Burnham warns humans may be losing control of AI",
+   "url": "https://cityam.com/burnham-ai-huge-risks-as-ai-advances-faster",
+   "source": "City A.M.",
+   "summary": "Citing a letter from the AI Security Institute, Andy Burnham told a parliamentary committee AI could advance faster than humans can oversee it, and proposed principles including human control at every level. He confirmed the DWP cyberattack was AI-assisted.",
+   "image": null,
+   "ts": 1796052900
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2611.24977",
+     "title": "CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents",
+     "authors": [
+      "Woongkyu Lee",
+      "Jungwook Choi"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Small desktop-control AI agents often loop or quit early; sampling four alternative actions at those moments, and only stopping when all agree the task is done, lifts OSWorld success by 2 to 4.5 points with about 10% extra time.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.24977",
+     "pdf_url": "https://arxiv.org/pdf/2611.24977",
+     "summary_md": "## In one sentence\nCANDID helps small, locally run computer-control agents stop repeating themselves and stop quitting too early by sampling a few alternative actions at risky moments and picking among them.\n\n## Background you need\nA computer-use agent is an AI model that operates a desktop like a person: it looks at a screenshot, then clicks, types or scrolls. \"Local\" agents run on smaller models (7 to 30 billion parameters) that fit on your own hardware, which is cheaper and more private. OSWorld is a standard test with hundreds of real desktop tasks, such as editing a spreadsheet or changing a setting.\n\n## The problem\nSmall local agents can usually pick a sensible next action. They fail at the level of the whole task. The authors found two dominant failures: getting stuck in a loop, clicking the same spot again and again, and declaring \"done\" before the job is actually finished.\n\nCommon fixes ask the model to write a critique of itself, but small models handle this badly. With one such \"loop breaker\" message, a 30-billion-parameter Qwen3-VL agent repeated the exact same action 61.5% of the time anyway, and failed 92.8% of the time after the attempted recovery.\n\n## The idea\nThe key observation: when stuck in a loop, the model can still imagine different moves. When asked four times from the same screen, it gave four distinct actions 47.7% of the time, and four identical ones only 8.4% of the time. The weakness is committing to a good option, not generating one.\n\nSo instead of asking the agent to reflect in words, CANDID asks it for several options and filters them. Think of a driver lost in a roundabout: listing the other exits helps more than a lecture.\n\n## How it works\n1. **Spot a loop.** Simple rules compare each new action with the last five. Three repeats of a similar click (within 80 pixels), the same scroll, the same typed text or a short cycle raise a flag. The same model then double-checks whether it is a real loop.\n2. **Sample alternatives.** If confirmed, the agent generates four candidate actions with extra randomness and a note listing moves to avoid. Saying \"done\" is not allowed here.\n3. **Filter and choose.** Broken actions, duplicates and repeats of the looping move are removed. If one survives, it runs. If several survive, the agent picks one but cannot invent a new action.\n4. **Gate the finish.** When the agent says \"done,\" it samples four more candidates. The task ends only if all four also say \"done.\" If any suggests continuing, the agent keeps working.\n\n## Results\nTests used OSWorld (361 tasks) with three open models: Qwen3-VL-30B-A3B, Qwen3-VL-8B and OpenCUA-7B. Each was compared with itself running without CANDID, averaged over five runs.\n\n- Success rose by 2.01 to 4.54 percentage points across models and step budgets.\n- Qwen3-VL-30B-A3B went from 35.31% to 38.80% with 50 steps, and to 39.68% with 100 steps.\n- OpenCUA-7B went from 26.06% to 30.60% with 100 steps. That is about one extra task solved in every 22.\n- Text-feedback baselines did worse. The best, a loop-breaker message, reached 36.98%. A planning-based method called GTA-1 dropped to 25.19%.\n- On a second benchmark, WindowsAgentArena, the 30B model improved from 21.47% to 24.71%.\n- Cost stayed modest. Prompt tokens rose 19% and time per task rose about 10%, from 359 to 396 seconds.\n\n## Why it matters\nRunning agents on your own machine matters for privacy and cost. CANDID requires no retraining and no extra verifier model. It is a control layer any small agent could adopt.\n\n## Caveats\nCANDID only helps if the model can produce varied options. If all candidates repeat the same mistake, nothing changes. The loop detector catches short, local repeats and may miss longer cycles. The \"done\" gate is a conservative filter, not a true check of task success. Testing covered desktop tasks only, not phones, web-only agents or teams of agents.\n\n## Key terms\n- **Computer-use agent**: an AI that operates software by looking at screenshots and clicking or typing.\n- **Local model**: a model small enough to run on your own hardware rather than a cloud service.\n- **Action loop**: the agent repeating the same or similar actions without making progress.\n- **Premature termination**: the agent declaring a task finished when it is not.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2611.28171",
+     "title": "RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds",
+     "authors": [
+      "Kewei Lian",
+      "Jiayi Zhai",
+      "Anji Liu"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Instead of deleting parts of a model's memory, RefineKV decides for every new word which memory blocks to read in full and which to replace with a summary, making long-context generation up to 1.66x faster with near-full quality.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.28171",
+     "pdf_url": "https://arxiv.org/pdf/2611.28171",
+     "summary_md": "## In one sentence\nRefineKV speeds up long-document text generation by reading only the parts of the model's memory that matter for each new word, and a cheap summary of everything else.\n\n## Background you need\nA language model writes one token (a word piece) at a time. For each token it looks back over everything it has read, using attention, a step that weighs which earlier tokens are relevant. To avoid recomputing, it keeps a KV cache: its short-term memory of the text so far.\n\n## The problem\nEvery new token requires reading the whole cache from GPU memory. In long contexts, this memory traffic dominates generation time. Many methods shrink the cache by permanently deleting entries that seem unimportant.\n\nThe authors show why that is risky. For any single new token, about 17.6% of the cache captures 90% of the attention and keeps errors near 10%. But across different tokens, the needed parts together cover about 96.4% of the cache. So almost nothing is safe to throw away forever.\n\n## The idea\nKeep the whole cache, but decide fresh for each new token which parts to read in full. Think of a researcher with a shelf of binders. Each binder has a one-line summary on its spine. For a given question, the researcher opens only the binders that might matter. The rest are judged from their spines.\n\nThe trick is deciding which binders are risky to leave closed. RefineKV uses a math bound on how wrong attention could get if a group is replaced by its summary. Risk is high when a group gets a lot of attention, and when its contents vary a lot for this particular question.\n\n## How it works\n1. **Group the memory.** After reading the prompt, the cache is cut into consecutive blocks of 32 tokens.\n2. **Precompute summaries.** For each block, store an average entry, plus a few numbers describing how spread out its contents are.\n3. **Score risk per token.** At each new token, a quick calculation using only the summaries gives each block a risk score. It combines how much attention the block draws and how much error its summary could introduce.\n4. **Expand risky blocks.** Blocks above a threshold are read in full. All others are represented by their single average entry.\n5. **Run attention once.** A custom GPU program loads full data only for the chosen blocks, so less memory is moved.\n\n## Results\nTests used Llama-3.1-8B-Instruct and Qwen2.5-7B-Instruct with 128,000-token contexts. Benchmarks were LongBench, RULER and HELMET, which test question answering and finding facts buried in long text. Baselines included full attention and the compression methods SnapKV, StreamingLLM, PyramidKV, Quest and Double-P. All ran on one NVIDIA RTX PRO 6000 Blackwell GPU, one request at a time.\n\n- The attention step itself ran up to 7.6× faster.\n- Overall generation ran up to 1.66× faster. On RULER with Llama, time per token fell from 24.43 to 14.62 milliseconds.\n- In the cautious setting, quality matched full attention across all six model-benchmark pairs, with up to 1.55× speedup.\n- On LongBench document questions with Llama, it scored 43.3 versus 43.6 for full attention, at 1.6× speed.\n- On RULER needle-in-a-haystack tests, it scored 82.8 versus 88.6 for full attention, but beat SnapKV at 10% (79.5).\n\n## Why it matters\nLong-context uses, such as reading codebases, contracts or long chats, are increasingly common and expensive. RefineKV needs no retraining. It deletes nothing, so later questions can still reach any part of the text.\n\n## Caveats\nThe cache is not smaller, so memory capacity is not saved; only reading time is. The error bound covers one attention head, not how errors build up across layers. The faster setting lost noticeable accuracy on some tasks, for example 62.58 versus 73.37 on RULER overall. Tests used batch size 1 on one GPU type, and only text models. Image and video inputs were not tried.\n\n## Key terms\n- **Token**: a small chunk of text, roughly a word or word piece.\n- **Attention**: the step where the model decides which earlier tokens are relevant to the next one.\n- **KV cache**: the stored memory of everything the model has already read.\n- **Eviction**: permanently deleting cache entries to save memory or time.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2611.36205",
+     "title": "Grouped Mixture-of-Experts",
+     "authors": [
+      "Chao Wang",
+      "Tao Zhou",
+      "Jiaqi Zhang",
+      "Han Lu",
+      "Yuwei Jiang",
+      "Mingliang Zhang",
+      "Hong Liu",
+      "Chang Lu"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Splitting each token into a few slices, each with its own pool of experts, lets a 69B mixture-of-experts model beat its standard counterpart on all 13 benchmarks while training 1.79x faster.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.36205",
+     "pdf_url": "https://arxiv.org/pdf/2611.36205",
+     "summary_md": "## In one sentence\nGrouped Mixture-of-Experts (GMoE) splits each token's internal representation into a few slices and gives each slice its own team of specialists.\n\n## Background you need\nA mixture-of-experts (MoE) model holds many small sub-networks called \"experts,\" but only switches on a few of them for each token (word piece). A small \"router\" picks which experts each token visits. \"Fine-grained\" MoE cuts experts into many smaller pieces.\n\n## The problem\nFine-grained MoE has one main knob: smaller, more numerous experts. Each extra notch of sparsity buys less quality. Also, with experts spread across GPUs, any token may be shipped to any GPU. That means heavy network traffic, and a popular expert's GPU gets swamped. Both waste money and GPU time.\n\n## The idea\nGMoE adds a second way to split the work. It slices each token's internal vector into narrower pieces. Each piece goes to its own private pool of experts, with its own router.\n\nThink of a hospital. Normally every patient joins one long queue for any doctor. GMoE instead splits each case into heart, lungs and skin. Each department has its own doctors, and the findings are combined.\n\n## How it works\n1. **Project and split.** Each token's vector passes through a learned mixing layer and a normalization step. It is then cut into equal slices; the 69B model uses 4.\n2. **Route inside each group.** Every slice has its own router and its own pool of experts. In the 69B model, each group has 128 experts and picks 6 of them per token.\n3. **Merge back.** The group outputs are glued together, mixed by a second learned layer, and added back into the model's running representation.\n4. **Reuse existing recipes.** The authors rescale initialization, learning rates and outputs by the number of groups. Existing training settings then carry over without retuning.\n5. **Place one group per GPU.** Under expert parallelism (spreading experts across GPUs), each group's whole expert pool lives on one GPU. Every GPU gets equal work, and routing stays local. Custom 8-bit (FP8) kernels speed up the math.\n\n## Results\n- **Better use of sparsity.** In a sweep from 3.07B to 37.04B total parameters, GMoE always had lower validation loss, by 0.025 to 0.031. Fitted curves suggest fine-grained MoE needs about 1.79× more sparsity to match GMoE's quality.\n- **A 69B model.** With 3.8B parameters active per token and 5 trillion training tokens, GMoE beat its fine-grained baseline on all 13 benchmarks. For example, MMLU (a broad knowledge test) rose from 70.90 to 74.36, and GSM8K (grade-school math) from 67.44 to 72.90.\n- **Versus LatentMoE**, another recent design, GMoE won 10 of 13 benchmarks after about 1.4 trillion tokens.\n- **Less network traffic.** Group-local placement cut data sent between GPUs per layer from about 928 MiB to 144 MiB, an 84.5% drop.\n- **Faster training.** Kernel work made the MoE layer 4.11× faster. On 8 GPUs, a full training step fell from 76.3 seconds to 42.7 seconds (1.79×). A week-long run would take about four days.\n\n## Why it matters\nMost frontier open models are MoE models, and their cost is driven by both quality per compute and network traffic. GMoE improves both at once. Labs could get a better model for the same bill, or the same model for less. It is built on Meituan's LongCat training stack, not a toy setup.\n\n## Caveats\nKeeping each group's experts on one GPU doubles the expert weights stored per GPU, trading memory for speed. Quality gains flatten beyond a moderate number of groups, and more groups lower FP8 efficiency. Some benchmark gains are small, such as +0.34 on CMATH. GMoE still trails LatentMoE on three tests. Results come from one training budget on the authors' own setup.\n\n## Key terms\n- **Mixture-of-experts (MoE)**: a model that only activates a few of its many sub-networks for each token.\n- **Router**: a small layer that decides which experts a token visits.\n- **Expert parallelism**: spreading experts across GPUs so each GPU holds only some of them.\n- **FP8**: an 8-bit number format that makes GPU math faster and smaller, at some precision cost.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.36044",
+     "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+     "authors": [
+      "Pushkar Patel",
+      "Romit Jain",
+      "Tejesh Bhalla"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Stock 8-bit MXFP8 attention on Blackwell GPUs lets masked future tokens change how earlier values are rounded; a new kernel closes this leak while staying as fast or faster.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.36044",
+     "pdf_url": "https://arxiv.org/pdf/2611.36044",
+     "summary_md": "## In one sentence\nThe paper shows that a popular 8-bit speed-up for attention on NVIDIA's newest GPUs quietly lets future words leak into earlier predictions. It then builds a GPU kernel that keeps the speed-up while closing the leak.\n\n## Background you need\nLanguage models predict each token (word piece) using only the tokens before it. A \"causal mask\" enforces this by blocking attention to later positions. MXFP8 is an 8-bit number format where every group of 32 numbers shares one scale factor, like a common unit of measure. NVIDIA Blackwell GPUs, such as the B200, run MXFP8 math natively and fast.\n\n## The problem\nIn attention, the 32-number groups for the \"values\" (the information each token offers) run across 32 consecutive tokens. The stock recipe in NVIDIA's Transformer Engine picks each group's shared scale from all 32 rows. So a large value at a future, masked position can change the scale. That changes how earlier, visible values get rounded.\n\nThe mask hides the future token's content, not its effect on rounding. A model can learn to exploit this side channel in training. At generation time the future does not exist, so behavior shifts. MatX first spotted this for 4-bit formats; this Sarvam AI paper studies 8-bit.\n\n## The idea\nOnly one block per query is dangerous: the \"boundary\" block that mixes visible and future tokens. Fully past blocks are safe, and fully future blocks are masked anyway.\n\nPicture marks curved per row of desks. A grade should not depend on a student who has not sat the test yet. The fix: grade the mixed row one student at a time.\n\n## How it works\n1. **Split the work.** Attention is computed in two parts: completed blocks that are fully visible, and the visible part of the boundary block.\n2. **Fast path for completed blocks.** These use an adapted version of NVIDIA's cuDNN MXFP8 kernel.\n3. **Per-token scales at the boundary.** Each value row in the boundary block gets its own scale based only on itself. That scale is folded into the attention weights, which then get a shared scale chosen from visible entries only.\n4. **Merge.** The two partial results are combined with the standard trick fast attention kernels use for split work.\n5. **Training and serving.** Training uses an approximate backward pass. For serving, a paged MXFP8 KV cache (the model's stored memory of earlier tokens) uses scales that depend only on tokens already seen.\n\n## Results\nAll tests ran on NVIDIA B200 GPUs with Qwen3 models.\n- **The leak is real.** Changing only future values altered earlier outputs at every tested at-risk position under stock MXFP8. BF16 (standard 16-bit) and the new kernel showed no change.\n- **Prediction consistency.** On Qwen3-4B at 32K context, the top next-token prediction disagreed between full and prefix runs 0.416% of the time with stock MXFP8. The new kernel brought that to 0.021%, close to 0.015% for BF16.\n- **Training speed.** At 32K context, training was 4.9% faster than BF16 with 5.2% less peak memory, and 1.8% faster than stock MXFP8. At 4K it was 2.1% slower.\n- **Serving speed.** Single-request decoding on Qwen3-4B was 3.8% to 9.9% faster than vLLM's FP8 attention at 4K to 32K contexts.\n- **After 5B tokens of training**, stock MXFP8 produced 3.6 to 4.2 times more prefix disagreements than the new kernel.\n\n## Why it matters\nTeams adopting Blackwell GPUs want 8-bit attention for speed. This work shows that \"it trains fine\" can hide a subtle cheat that breaks at generation time. Kernel authors now have a clear test: change only the future and check the past stays put.\n\n## Caveats\nThe kernel supports only a head size of 128, no dropout, and sequence lengths divisible by 128. The backward pass is an approximation, not the exact gradient. Training was tested only on Qwen3-4B for 5B tokens. Decode gains under about 3% are within run-to-run noise. How often ordinary text triggers the leak is left open.\n\n## Key terms\n- **Causal mask**: a rule that blocks each token from looking at later tokens.\n- **MXFP8**: an 8-bit format where groups of 32 numbers share one scale factor.\n- **Kernel**: a small, highly tuned program that runs one operation on the GPU.\n- **KV cache**: stored keys and values of earlier tokens, reused during generation.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2611.28551",
+     "title": "PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations",
+     "authors": [
+      "Junjie Li",
+      "Dawei Yan",
+      "Guoting Wei",
+      "Ruike Song",
+      "Lu Wang",
+      "Qingguo Chen",
+      "Zhenbo Luo",
+      "Haokui Zhang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Giving a robot-control model a compact memory of past states, a 3D-aware view of the present, and a short prediction of the future lifts simulated success rates, such as 62.5% to 79.7% on SimplerEnv, for about 19 ms more per decision.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.28551",
+     "pdf_url": "https://arxiv.org/pdf/2611.28551",
+     "summary_md": "## In one sentence\nPhysPPF teaches a robot-control model to keep a compact memory of what just happened, a 3D sense of what it sees now, and a short guess about what comes next, and this lifts its success rates on three standard simulation tests.\n\n## Background you need\nA vision-language-action model (VLA) is a neural network that looks at camera images, reads a typed instruction such as \"put the spoon on the towel,\" and outputs robot arm motions. An \"action expert\" is a small add-on network that turns the model's understanding into motor commands, here trained with flow matching (learning to turn random noise into smooth arm movements).\n\n## The problem\nA robot must know where objects sit in 3D, where to grab them, and how far along the task it is. Some methods add 3D or grasp hints, but only for the current frame, forgetting what the arm just did. Others remember the past or imagine the future using flat 2D features or predicted video frames. Flat features miss contact details, and generating video is slow. The authors argue space and time should be modeled together.\n\n## The idea\nThink of a cook. They glance at the counter (what is here), pick a pan (where), judge how to grab its handle (how), recall finished steps (past), and anticipate the next one (future). PhysPPF keeps this kind of note as a few \"physical tokens\": compact number vectors summarizing geometry, grasp spots and surface shape, not full images.\n\n## How it works\n1. **Read the scene.** A pretrained vision-language backbone (Qwen2.5-VL with 3 billion parameters, inside the open StarVLA framework) processes the camera image and instruction.\n2. **Ask three spatial questions.** A small extra transformer, started from the DINOv2 image model, uses 48 learnable query slots split into three groups of 16. \"What\" captures 3D layout and obstacles. \"Where\" captures the spots the instruction says to act on. \"How\" captures depth and surface direction, which guide the gripper's approach.\n3. **Keep a bounded memory of the past.** Earlier states go into a cache of 16 slots. When it fills, the two most similar neighbors merge, so memory never grows. A separate running summary tracks overall task progress.\n4. **Predict the near future.** \"Future\" queries guess the physical tokens about 8 frames ahead. They may look at the present tokens, but not the other way around.\n5. **Steer the actions.** Past, present and future tokens feed the action expert through three gated side channels. It outputs 16 steps of motion at a time. During training only, three frozen \"teacher\" models (VGGT for 3D geometry, GLOVER++ for grasp spots, Metric3D for depth) supply targets for these tokens. The teachers are dropped at test time.\n\n## Results\nAll tests are in simulation and compare mainly against StarVLA, the same backbone without these additions.\n- **SimplerEnv** (a simulated WidowX arm): average success rose from 62.5% to 79.7%. On the hardest task, stacking a block, it jumped from 36.5% to 75.0%. Two memory-based rivals scored 75.0% and 71.9%.\n- **CALVIN** (chains of five tasks in a row, in an unseen scene): average chain length rose from 3.70 to 4.69 tasks out of 5. Full five-task success climbed from 58.1% to 87.4%.\n- **LIBERO**: average success went from 95.4% to 98.9%, slightly above three methods tied at 98.5%.\n- **Cost:** the add-ons bring 0.208 billion extra parameters (about 5%). Each decision takes 147 milliseconds on an RTX 4090 card, versus 129 for the baseline. One 3D-aware rival needs 559 milliseconds.\n- **Ablations:** removing \"what\" tokens cost 6.3 points on SimplerEnv, \"where\" 4.9, \"how\" 2.6.\n\n## Why it matters\nThe memory stays a fixed, small size, so it suits long tasks without slowing down over time. Predicting compact physical tokens is far cheaper than imagining full future images.\n\n## Caveats\nThere are no real-robot experiments, so the gains are unproven on physical hardware. Training relies on three outside teacher models, and how their errors affect results is not studied. Only one 3-billion-parameter backbone was tested. Each decision is about 15% slower than the baseline.\n\n## Key terms\n- **Vision-language-action model (VLA)**: a model that maps images plus an instruction to robot motions.\n- **Action expert**: a small network that converts the model's understanding into arm commands.\n- **Flow matching**: a way to train a model to turn random noise into realistic outputs, here motion sequences.\n- **Physical tokens**: short number vectors that summarize 3D shape, grasp spots and surface direction.\n- **Teacher model**: a pretrained model whose outputs serve as training targets, then gets discarded.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2611.30281",
+     "title": "Learning Heterogeneous Reasoning in Large Language Models: From Mode Compatibility to Local Bottlenecks",
+     "authors": [
+      "Sunbowen Li",
+      "Dandan Song",
+      "Shengkun Ma",
+      "Xuanning Cao"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Fine-tuning a language model on an unlabeled mix of breadth-first and depth-first solution traces works as well as single-style training, and most remaining failures come from a few bookkeeping steps that a one-step fix can rescue.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.30281",
+     "pdf_url": "https://arxiv.org/pdf/2611.30281",
+     "summary_md": "## In one sentence\nThe paper shows that a language model fine-tuned on a mix of two different problem-solving styles, with no labels saying which is which, learns both just fine, and that its real weak spot is small bookkeeping mistakes at a few critical steps.\n\n## Background you need\nSupervised fine-tuning (SFT) means training a model to copy example answers word by word. Modern \"reasoning\" models are often fine-tuned on step-by-step solution traces from many sources. Those sources may solve problems in very different ways. Breadth-first search (BFS) explores all nearby options before going deeper. Depth-first search (DFS) follows one path as far as it can before backing up.\n\n## The problem\nTraining pipelines often pool traces from different teachers and search methods. The worry is that mixed styles confuse the model, so it switches style halfway and fails. Some recent methods add style labels or special losses to prevent this, which adds complexity. Whether plain fine-tuning already copes had not been cleanly tested.\n\n## The idea\nPicture a student who learns from two tutors with opposite habits. One checks every option on the page first; the other dives into one option and backtracks. The fear is the student blends them badly. The authors find a capable student settles on one style early and sticks with it. Mistakes come instead from slips like miscounting what is already in the shopping cart.\n\nThey call the few steps where such slips decide success or failure \"critical reasoning nodes.\"\n\n## How it works\n1. **Argue it is possible.** A short theoretical argument shows that a step-by-step generator can, in principle, represent a mix of styles. It infers the style from what it has written so far.\n2. **Build a clean test world.** Puzzles give a starting inventory of resources, a goal, and conversion rules. A solver logs events such as finding a new state or spotting a duplicate. An automatic checker replays every trace and verifies the final plan.\n3. **Train on four data diets.** About 20,000 puzzles each come with one BFS and one DFS trace. Models (mainly Qwen3-4B-Base, plus 0.6B to 14B sizes) train on BFS only, DFS only, an unlabeled mix, or a labeled mix.\n4. **Find the first mistake.** Roughly 24,000 model answers are replayed to find where each first went wrong.\n5. **Repair one step.** At confusion points the authors either let the model retry, hint only the type of correct event, or supply the fully corrected step. They then watch whether the rest of the solution succeeds.\n\n## Results\n- **Mixing is fine.** With equal training budgets of 600 million tokens, the unlabeled mix reached 99.2% accuracy. BFS-only reached 98.8% and DFS-only 97.7%. Adding style labels gave 98.5%, no gain.\n- **Mixing adds variety.** Sampling eight answers per puzzle, the mixed model used both styles on 94.5% of puzzles. Single-style models used both on 0%.\n- **Scale removes style confusion.** A 14-billion-parameter model reached 99.0% after five passes over the data. Answers that switched style mid-way fell from 43 to 1.\n- **Errors are local bookkeeping.** Two event types, \"new state\" and \"duplicate,\" caused 92.2% of 5,318 first errors. About two thirds were mix-ups between those two.\n- **Tiny fixes help a lot.** Success on failing cases rose from 16.5% with a plain retry to 45.4% when one step was corrected. Just naming the correct event type got 44.5%.\n- **Natural language, weakly.** On hard science questions, fixing one reproducible error raised accuracy from 6.2% to 11.1%.\n\n## Why it matters\nTeams building reasoning datasets can likely pool traces from different solvers without labeling each style. Effort may be better spent on the few state-tracking steps where models slip. That points toward training signals that reward getting those specific steps right.\n\n## Caveats\nThe main evidence comes from one synthetic puzzle world where the two styles split cleanly and early. Real natural-language strategies overlap more. Repairs were only tested at answer time, not used during training. The natural-language audit was small, and its gains had wide uncertainty. The \"critical node\" score is defined in theory but identified only empirically.\n\n## Key terms\n- **Supervised fine-tuning (SFT)**: training a model to imitate example answers.\n- **Reasoning trace**: a written, step-by-step record of how a problem was solved.\n- **Breadth-first / depth-first search**: exploring all nearby options first versus following one path deeply first.\n- **Mode**: one consistent problem-solving style within a trace.\n- **Critical reasoning node**: a single step where an error decides whether the whole answer fails.\n"
+    }
+   ]
+  }
+ ]
+}
