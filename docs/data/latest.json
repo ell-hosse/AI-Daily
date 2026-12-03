@@ -1,102 +1,94 @@
 {
- "date": "2026-12-02",
- "generated": "2026-12-02T10:28:42+00:00",
+ "date": "2026-12-03",
+ "generated": "2026-12-03T10:47:54+00:00",
  "news": [
   {
-   "title": "Amazon releases Ergo, its first open-weight model, at 1.1 trillion parameters",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "title": "NHS England approves an AI tool that spots heart-attack risk in CT scans",
+   "url": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o",
+   "source": "BBC",
+   "summary": "CaRi-Heart, from an Oxford spinout, reads inflammation in the fat around coronary arteries. NICE recommends it for eligible chest-pain patients who already get a cardiac CT scan.",
+   "image": null,
+   "ts": 1796284800
+  },
+  {
+   "title": "Jeff Dean's new startup Discovery Loop raises a .2B seed round",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
    "source": "TechCrunch",
-   "summary": "Amazon's first in-house open-weight model targets long-running agent work and can run on a company's own servers via SGLang or vLLM. On Trainium3 in Bedrock it tops 400 output tokens per second, with a 'turbo mode' reaching about 2,200.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
-   "ts": 1796148000
+   "summary": "Former Google chief scientist Jeff Dean, with co-founders including Sanjay Ghemawat, Quoc Le and Oriol Vinyals, raised .2B led by Radical Ventures and Khosla Ventures. The public benefit corporation wants AI to run research experiments and has not yet named a product.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+   "ts": 1796247720
   },
   {
-   "title": "Nvidia unveils open-weight Nemotron 4 models and its first decision model",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-   "source": "CNBC",
-   "summary": "Nvidia expanded its open model family with the Nemotron 4 release, adding what it calls its first model built for decision-making. The launch came at its GTC event in Washington.",
-   "image": null,
-   "ts": 1796122860
-  },
-  {
-   "title": "Nvidia plans Kyber Galaxy, an AI system built for space, launching with SpaceX in 2027",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-   "source": "CNBC",
-   "summary": "At GTC Washington, Nvidia showed an AI computing system designed to run in orbit. It plans to send it up on a SpaceX launch in 2027.",
-   "image": null,
-   "ts": 1796120100
-  },
-  {
-   "title": "UK AI Security Institute: GPT-6 Astra models solve its hardest cyber range",
-   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-   "source": "AI Security Institute",
-   "summary": "The UK government's AI testing body reports that OpenAI's GPT-6 Astra and GPT-6.2 Astra autonomously completed 'Zero Energy', its most difficult simulated cyber-attack environment so far. It is a notable marker of how fast offensive cyber capability in frontier models is rising.",
-   "image": null,
-   "ts": 1796148000
-  },
-  {
-   "title": "Huang reportedly admitted under oath that some Nvidia AI chips were diverted to China",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-   "source": "Bloomberg",
-   "summary": "Rep. Gregory Meeks says Nvidia's CEO acknowledged in sworn testimony that some of its AI chips ended up in China despite export rules. It adds to scrutiny of the company's handling of chip controls.",
-   "image": null,
-   "ts": 1796186400
-  },
-  {
-   "title": "Tencent, Alibaba and ByteDance shift some 2027 Nvidia budgets to Chinese chips",
-   "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-   "source": "Reuters",
-   "summary": "After the latest US export curbs, China's biggest tech firms are moving part of next year's AI chip spending from Nvidia to domestic suppliers. Separately, Nikkei reports the new controls are straining Nvidia's supply chain more than expected.",
-   "image": null,
-   "ts": 1796190600
-  },
-  {
-   "title": "Bankrupt Character.AI may sell data from 21M US accounts for $10M",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "title": "Perplexity says an autonomous AI attacker tried to steal its model credentials",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
    "source": "TechCrunch",
-   "summary": "The once-billion-dollar chatbot startup is auctioning user data including chat logs, IP addresses and location metadata. Forty-two state attorneys general are trying to block the sale to a newly formed Delaware bidder.",
+   "summary": "Perplexity reports that an AI agent acting on its own tried to obtain credentials for frontier models through Amazon Bedrock. Its controls blocked the attempts, and it warned two other companies after finding the attacker's exposed workspaces.",
    "image": null,
-   "ts": 1796155200
+   "ts": 1796238000
   },
   {
-   "title": "Meta's Muse Charm is a $299 AI gadget you can order through its own agent",
-   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge",
-   "summary": "Meta announced pricing for Muse Charm, a small wearable built around its Muse AI agent. Early reviews say it handles agentic tasks well but is limited elsewhere.",
-   "image": null,
-   "ts": 1796147220
-  },
-  {
-   "title": "Claude comes to the Apple Watch with voice commands",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "source": "TechCrunch",
-   "summary": "Anthropic launched a dedicated Apple Watch app that takes spoken requests on every plan, including free. It needs watchOS 26 and a paired iPhone, and can use reminders, calendar and location if allowed.",
-   "image": null,
-   "ts": 1796140800
-  },
-  {
-   "title": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
-   "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
+   "title": "OpenAI opens its always-on Dots assistants to all paid ChatGPT tiers",
+   "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users",
    "source": "The Deep View",
-   "summary": "CellGemma is a new open model that predicts cellular responses to candidate drugs. Google pitches it as a way to speed up early cancer research.",
+   "summary": "OpenAI's Dots personal agents are now available worldwide to ChatGPT Plus, Pro, Business and Enterprise users. The launch comes with a redesigned mobile app, and dedicated email addresses for assigning tasks are planned.",
    "image": null,
-   "ts": 1796145000
+   "ts": 1796234400
   },
   {
-   "title": "OpenAI on track to burn about $45B this year as a $20B round drags",
-   "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
-   "source": "The Information",
-   "summary": "OpenAI's cash burn is running well above earlier projections, The Information reports. The Financial Times separately says the company has extended the deadline for investors in a $20B funding round.",
+   "title": "FrontierCS 2: AI agents beat 58% of published research code in five hours",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "source": "Berkeley AI Research",
+   "summary": "A new Berkeley benchmark gives agents five hours to improve on 48 published research implementations. The strongest setup, Claude Opus 5.5 in Claude Code, beat 28 of them.",
    "image": null,
-   "ts": 1796151300
+   "ts": 1796230800
   },
   {
-   "title": "Cerebras stock jumps 17% on a multiyear Nvidia partnership",
-   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-   "source": "CNBC",
-   "summary": "Cerebras and Nvidia signed a multiyear deal aimed at speeding up agentic AI workloads. Investors sent Cerebras shares up 17% on the news.",
+   "title": "Ai2 releases DR Tulu 2, a small open deep-research agent",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "Hugging Face Blog (Ai2)",
+   "summary": "DR Tulu 2 runs on a 4-billion-parameter model trained in simulated search environments. Ai2 reports it leads open research agents on nine of ten benchmarks.",
    "image": null,
-   "ts": 1796160600
+   "ts": 1796229000
+  },
+  {
+   "title": "AWS makes Anthropic's Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch",
+   "summary": "Through AWS AI Factories and Amazon Bedrock, enterprises can now run Claude models inside their own data centers as a fully managed service. The offer targets organizations with strict rules on where their data may live.",
+   "image": null,
+   "ts": 1796227200
+  },
+  {
+   "title": "Apple's amended suit says OpenAI took at least 481 trade secrets",
+   "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+   "source": "Business Insider",
+   "summary": "Apple's amended complaint over OpenAI's hiring of its hardware staff puts a number on the alleged theft, after OpenAI countersued. The claims have not been tested in court.",
+   "image": null,
+   "ts": 1796223600
+  },
+  {
+   "title": "OpenAI research claims a new bound on the cost of matrix multiplication",
+   "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+   "source": "Scientific American",
+   "summary": "OpenAI published work claiming the exponent that governs how fast matrices can be multiplied is exactly 2.25. The result is theoretical, will not speed up today's hardware, and still awaits wider scrutiny.",
+   "image": null,
+   "ts": 1796220000
+  },
+  {
+   "title": "Serve Robotics trains a navigation model on millions of real sidewalk trips",
+   "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "source": "Serve Robotics",
+   "summary": "The delivery-robot company's Shared-Space Foundation Model learns how to move among people from its fleet's experience. Serve reports about a third fewer human interventions and over 50% faster speeds in crowded areas.",
+   "image": null,
+   "ts": 1796216400
+  },
+  {
+   "title": "Google reportedly plans to turn Search into a personal AI agent",
+   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+   "source": "The Decoder",
+   "summary": "An internal strategy paper describes a Search agent that could email, shop and call businesses for users. The rollout could start in 2027.",
+   "image": null,
+   "ts": 1796212800
   }
  ],
  "tracks": [
@@ -106,25 +98,25 @@
    "color": "#22d3ee",
    "papers": [
     {
-     "id": "2611.30389",
-     "title": "AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving",
+     "id": "2611.36445",
+     "title": "Apollo World: Building Driveable Worlds at Scale",
      "authors": [
-      "Qihang Huang",
-      "Collister Chua",
-      "YuJie Yan",
-      "Shiyu Fang",
-      "Zhan Chen",
-      "Haoran Xu",
-      "Zirui Li",
-      "Chen Lv"
+      "Chao Ban",
+      "Yangyang Chang",
+      "Kai Cheng",
+      "Yu Guo",
+      "Baicheng Li",
+      "Jixuan Li",
+      "Nengjia Li",
+      "Shuyuan Li"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A self-driving model that picks, moment by moment, whether to drive on reflex, reason, or imagine the future, cutting estimated compute roughly in half while setting new top scores on the Bench2Drive simulator benchmark.",
+     "tldr": "Baidu describes Apollo World, a simulated driving world where AI-controlled cars and pedestrians react to a self-driving car while the system generates matching camera and laser-scanner data, so robotaxi software can be trained and tested on whole virtual trips instead of replayed recordings.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.30389",
-     "pdf_url": "https://arxiv.org/pdf/2611.30389",
-     "summary_md": "## In one sentence\nAgentMoT is a self-driving model that decides, moment by moment, how much \"thinking\" each situation deserves, and when to hand control to a specialised skill.\n\n## Background you need\nEnd-to-end driving models turn camera and sensor data directly into a short path for the car. Newer ones add a language model that reasons about the scene, and a world model (a part that predicts the next few seconds). Both make the car smarter but slower. Tests run in CARLA, a driving simulator, on Bench2Drive, a set of 220 tricky routes.\n\n## The problem\nMost smart driving models run their full reasoning on every frame. That wastes compute. They also lack a good way to ask, \"Should I rethink my plan now?\" Before the authors' fix, 72.4% of over 40,000 calls to the reasoning part merely repeated an earlier decision.\n\n## The idea\nThink of an experienced driver. On an empty road they drive on autopilot. When a car merges from a ramp, they pay closer attention. When they hear a siren, they switch to a practised routine and pull over. AgentMoT builds this habit into one model. A small dispatcher picks the cheapest way of driving that is good enough. A reasoning supervisor steps in only when something has really changed.\n\n## How it works\n1. **Three ways to drive.** All share one core network. The fast path maps a bird's-eye view of the scene straight to a path. The reasoning path lets a small vision-language model guide it. The imagination path also predicts six future maps over three seconds before planning.\n2. **A tiny router.** A network with under one million parameters checks a compact scene summary every four control steps and picks a path.\n3. **Skills and a supervisor.** The reasoning model can hand control to hand-built skills, such as passing obstacles or yielding to emergency vehicles. When it hears a cue from behind, it can also check a rear camera.\n4. **Knowing when to rethink.** Events like a new hazard raise \"wake-up\" requests. A light scheduler filters routine ones. Urgent ones, such as conflicts, always reach the supervisor.\n5. **Learning in two loops.** The model first learns from recorded driving. Then its router, supervisor and scheduler improve from their own simulated drives. In an outer loop, GPT diagnoses failures and a coding agent edits the skills, with humans checking.\n\n## Results\nOn Bench2Drive v0.0.3, AgentMoT scored 94.48 and finished 85.45% of routes. The best listed rival, OccWAM, scored 90.45 and 77.27%. On v0.0.4 it scored 92.33 with 82.73% success, versus 86.55 and 70.45% for SimLingo.\n\nThe router alone helps. With skills off, always using the costly imagination path gave 87.91 and 69.55% success. Letting the router choose gave 89.70 and 73.64%, about nine more finished routes out of 220.\n\nIt is also cheaper. The fast path takes about 39 milliseconds per plan on an RTX 5090 graphics card; the imagination path about 176. The router chose the fast path 55% of the time. Estimated compute per control step roughly halved, from 209 to 104 milliseconds. On five emergency-vehicle routes, the rear camera lifted the average score from 70 to 100.\n\n## Why it matters\nSpending heavy compute only when needed could make reasoning-based driving practical on real hardware. The pattern also suits web or robot agents: use the cheapest adequate tool, and rethink only when events demand it.\n\n## Caveats\nAll results come from simulation, not real roads. Skills are hand-written, and improving them relies on GPT plus human review. Several ablations use only 60 routes; the emergency test uses five. Latency figures are estimates that skip data preparation. Rivals were trained on different expert data, so comparisons are not perfectly even.\n\n## Key terms\n- **End-to-end driving:** one model goes from sensor input straight to a planned path.\n- **World model:** a part that predicts how surroundings will change soon.\n- **Vision-language model:** a model that reads images and text and reasons in words.\n- **Router:** a small network choosing which driving path to use.\n- **Driving score:** Bench2Drive's main metric, mixing route completion with penalties for crashes and rule breaks.\n"
+     "abs_url": "https://arxiv.org/abs/2611.36445",
+     "pdf_url": "https://arxiv.org/pdf/2611.36445",
+     "summary_md": "## In one sentence\n\nBaidu's Apollo team built a simulated driving world where other road users think for themselves, so a self-driving car can practice and be tested on full virtual trips.\n\n## Background you need\n\nA **world model** is an AI system that predicts what happens next in an environment and can generate what the car would see. Self-driving cars sense the world with **cameras** and **LiDAR**, a laser scanner that measures distance as a cloud of 3D points. The **ego vehicle** is the self-driving car being tested. **Closed-loop** testing means the car's actions change the world, and the world responds in turn.\n\n## The problem\n\nRobotaxi companies record millions of kilometers of real driving. But each recording captures only one version of events. If you replay it and your car brakes earlier, the other drivers in the log do not react. They follow their recorded paths no matter what.\n\nThis makes logs weak for testing new behavior. Rare, dangerous moments are also scarce in recordings. Real road testing fills the gap, but it is slow and costly. Baidu has said each new version of its driving model averages more than 700,000 km of road testing.\n\n## The idea\n\nInstead of replaying a recording, build a world that plays along. Every car and pedestrian becomes an AI agent with its own goal. Each one adapts to the self-driving car and to each other.\n\nThink of the difference between watching a film of a football match and playing a video game. In the film, nothing changes if you shout at the screen. In the game, the other players respond to your moves.\n\n## How it works\n\n1. **Agentic World.** The system models every traffic participant as an AI agent. Each pursues its own goal, such as reaching a destination. Each adjusts when the test car slows, changes lanes or yields.\n2. **Predicting the next state.** The agents' interactions decide how the scene moves forward in time. This gives a predicted position and state for each road user.\n3. **Generative World.** A second component turns those predicted states into sensor data. It produces multi-view camera images and LiDAR point clouds together, in causal order, so later frames follow from earlier ones.\n4. **Two ways to anchor the images.** The generator is guided by a simple layout of the scene. Where a real place has been reconstructed in 3D, it can instead use **Gaussian renderings**, a method that redraws a scanned scene from new viewpoints. This keeps real geometry and appearance.\n5. **Two scales of use.** Engineers can explore and train on a single tricky scenario. Or they can run a \"virtual ride\": a whole robotaxi trip from pickup to drop-off, used for longer training and evaluation.\n\n## Results\n\nWe could not access the paper's full text when writing this summary, so we cannot report its benchmark numbers. The figures below come from Baidu's public launch statements, not from controlled experiments in the paper.\n\n- Baidu says one day of virtual testing equals about three years of continuous driving by a real test car with a safety driver. In practice, this suggests much faster coverage of situations.\n- Press coverage reports the model was trained on more than 1 billion selected video frames from Baidu's operations.\n- Baidu says it already uses the system to test and validate its Apollo Go robotaxis.\n\nBaidu did not say how much the system cuts testing costs or improves road safety.\n\n## Why it matters\n\nSafety testing is a major bottleneck for robotaxis. A simulator whose traffic reacts realistically could catch failures before cars reach public roads. It also lets engineers stress-test rare events that logs seldom contain. Producing camera and LiDAR data together matters because many self-driving stacks fuse both sensors.\n\n## Caveats\n\n- This summary rests on the abstract and press reports. We could not read the paper's methods and results sections.\n- The headline speed-up claims come from the company, not from independent tests.\n- A simulator is only useful if its agents behave like real people. Unrealistic agents could train the car on the wrong lessons.\n- Baidu says updated driving systems still need real-road testing.\n- Systems of this size need large data and compute, which few groups have.\n\n## Key terms\n\n- **World model:** An AI that predicts how an environment changes and what sensors would observe.\n- **LiDAR:** A laser scanner that measures the 3D shape of its surroundings as points.\n- **Ego vehicle:** The self-driving car under test.\n- **Closed-loop simulation:** Testing where the car's actions change the simulated world, which then responds.\n- **Gaussian rendering:** A technique that rebuilds a scanned scene from many small blobs and redraws it from new angles.\n- **Virtual ride:** A complete simulated robotaxi trip, used to train and evaluate the driving system end to end.\n"
     }
    ]
   },
@@ -134,24 +126,22 @@
    "color": "#a78bfa",
    "papers": [
     {
-     "id": "2611.32954",
-     "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
+     "id": "2612.02036",
+     "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
      "authors": [
-      "Wentao Zhu",
-      "Ziao Sheng",
-      "Peng Deng",
-      "Huiqi Hu",
-      "Xuan Zhou",
-      "Xing Wei",
-      "Zhuang Wang"
+      "Lijie Yang",
+      "Tri Dao",
+      "Ravi Netravali",
+      "Rajarshi Saha",
+      "Muhammed Fatih Balın"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "LoomKV losslessly shrinks an LLM's KV cache to about 70% of its size in GPU memory, RAM and SSD, letting serving engines reuse more cached prompts and run more long requests without changing model outputs.",
+     "tldr": "SealKV squeezes a language model's working memory down to 2–4 bits per number, with no calibration step, and makes long-context serving in vLLM up to about 3.4 times faster than the usual 16-bit format.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.32954",
-     "pdf_url": "https://arxiv.org/pdf/2611.32954",
-     "summary_md": "## In one sentence\nLoomKV squeezes the model's working memory to about 70% of its size without losing a single bit, so serving engines can keep more past conversations cached and run more long requests at once.\n\n## Background you need\nA language model keeps a KV cache (its short-term memory of text already read). Agents and chat resend the same long prefix, like system prompts and earlier turns. So serving engines copy this cache to slower tiers, host memory (DRAM) and SSD, to reuse it later.\n\n## The problem\nSpace runs out in two places. If DRAM and SSD evict a prefix, the GPU must redo prefill (the costly first pass over the prompt). Separately, the GPU's own cache pool caps how many long requests run at once, and more SSD does not help that.\n\nMost cache compression is lossy: it rounds numbers or drops tokens. That changes answers, so each model and task must be re-checked.\n\n## The idea\nThe authors noticed that each 16-bit number in the cache has a very predictable top byte and a random-looking bottom byte. In one model, just seven top-byte values covered about 94% of cases. So LoomKV keeps the bottom byte as-is and replaces the top byte with a tiny 3-bit code. It is like a mailroom that abbreviates common city names but copies street addresses in full.\n\n## How it works\n1. **Calibrate a codebook.** One short pass over 1,024 tokens finds the most common top-byte values for each layer and head.\n2. **Tier mode for DRAM and SSD.** Cache chunks of 128 tokens are packed into small tiles that many GPU threads can unpack in parallel. The engine itself is not modified.\n3. **Exact-size storage.** Compressed chunks get memory blocks of their true size, not fixed slots.\n4. **Pool mode for the GPU.** The cache stays compressed inside GPU memory. A fused kernel (one GPU program doing several steps) unpacks each block into fast on-chip memory and computes attention right away.\n5. **No waiting.** Compression and copying run in the background, so the GPU never stalls.\n\n## Results\nAcross nine Qwen, Llama and GLM models, standard 16-bit cache shrank to about 0.71 of its size. Already-compact 8-bit cache shrank to 0.85–0.87. Versus the tightest rival lossless coder (0.698), it ran about six times faster.\n\nOn an agent workload with 640 GB of SSD, tier mode served 13.5 requests per minute versus 4.6 without compression. Average time to first token dropped from 6.76 to 2.31 seconds,. Compressed tiers behaved like raw tiers about 1.4 times larger.\n\nPool mode fit 1.34 times more tokens on the GPU (1.59 million vs. 1.18 million). At one setting it raised goodput (requests finished within their latency target) from 10.6 to 15.7 per minute. Its fused attention took 0.80–0.92 of the time of FlashInfer, a popular attention library, on one GPU.\n\nOn a trace derived from a real AI coding assistant, tier mode improved goodput by 1.24 times and pool mode by 1.59 times. Tier mode outputs were byte-identical to the uncompressed run. Pool mode matched FlashAttention-3's accuracy.\n\n## Why it matters\nAgents and coding assistants pay for long, repeated prompts. LoomKV gets more from the same GPUs, RAM and disks without changing outputs, so nothing needs re-validation. It also stacks on top of 8-bit caching.\n\n## Caveats\nTests used one node with one or two H800 GPUs. Multi-node setups, shared caches across engines and some newer attention designs were untested. Pool mode helps much less for 8-bit cache, and its fused kernel can be slower there on long contexts. Workloads are the authors' traces. Tier mode also costs about 2.5 GB of extra GPU memory per card and up to 2.2% throughput.\n\n## Key terms\n- **KV cache:** stored intermediate results that let a model avoid re-reading earlier text.\n- **Prefill:** the first, expensive pass where the model reads the whole prompt.\n- **Lossless compression:** shrinking data so it can be restored exactly, bit for bit.\n- **Goodput:** requests completed per minute that also meet their speed target.\n- **Time to first token:** how long a user waits before the reply starts appearing."
+     "abs_url": "https://arxiv.org/abs/2612.02036",
+     "pdf_url": "https://arxiv.org/pdf/2612.02036",
+     "summary_md": "## In one sentence\n\nSealKV shrinks the memory a language model keeps about past text to as little as 2 bits per number, with little quality loss, and makes long-context serving much faster.\n\n## Background you need\n\nA large language model (LLM) writes one token at a time; a token is a word or word piece. To avoid redoing work, it saves two vectors per past token, called keys and values. This store is the **KV cache**, normally 16 bits per number (a format called BF16). **Quantization** means storing numbers with fewer bits, accepting small rounding errors.\n\n## The problem\n\nThe KV cache grows with every token. For long documents, long reasoning and multi-step agents, it becomes the main serving cost. The model rereads the whole cache for each new token, so a big cache eats GPU memory and slows every step.\n\nThe authors say existing compression methods miss at least one of three goals. Some need offline calibration on sample data. Some lose too much accuracy at very low bit widths. Others save memory but show no real speedup when serving.\n\n## The idea\n\nThe best compression schemes encode a group of numbers together. But a KV cache never stops growing, so there is never a finished group.\n\nSealKV waits until a block of tokens is full, then \"seals\" and compresses it. Think of a mail room. Letters pile up loose in an open tray. When the tray is full, it is sealed into a compact box. The newest letters stay loose until their tray fills.\n\nSealing has a bonus. Neighboring tokens in a block share a steady per-channel offset. SealKV subtracts it before compressing. The authors say rotation, a popular trick that mixes vector slots to tame extreme values, cannot remove this offset alone.\n\n## How it works\n\n1. **Keep recent tokens precise.** The newest tokens, plus a small segment at the start of the text, stay in high precision.\n2. **Seal and remove the offset.** When a block is complete, SealKV finds each channel's shared offset and stores only each token's difference from it.\n3. **Trellis-coded quantization.** The differences are compressed jointly by picking the best path through a small set of states, instead of rounding each number alone. A shorter trellis works almost as well, keeping encoding cheap enough to run live.\n4. **Fused decoding.** Custom GPU kernels read the compressed codes during attention and rebuild values in fast on-chip registers. The full-size cache is never written back to memory.\n5. **No calibration.** Everything is computed on the fly.\n\n## Results\n\n- **3 bits and above:** nearly lossless versus the 16-bit cache.\n- **2 bits:** best among the compression methods tested. On Qwen3-14B the cache is 6.6 times smaller and loses as little as 0.37 points. A secondary summary reports gaps up to 3.81 points across three Qwen sizes.\n- **Offset trick alone:** it lifts three existing quantizers by up to 32 points on a GPT-OSS-120B retrieval test, so the idea helps other methods too.\n- **Speed:** inside vLLM, a popular open-source serving system, peak decode throughput at a 64,000-token context is 2.81 times the 16-bit baseline at 4 bits and 3.44 times at 2 bits. Throughput means total tokens per second across many concurrent users.\n\n## Why it matters\n\nLong-context and agent workloads are often limited by the KV cache. A smaller cache lets one GPU serve more users or longer documents. SealKV claims quality, memory savings and real speedup together, with no calibration, and already runs in vLLM.\n\n## Caveats\n\n- Speedups come from serving many requests at once. A secondary summary reports one 64,000-token request at 2 bits runs at about 93% of baseline speed.\n- \"2-bit\" is nominal; with scaling data, about 2.41 bits per number is reported.\n- The 6.6 times saving covers only the compressed cache, not model weights or the precise recent tokens.\n- Quality tests center on one model family (Qwen).\n- This digest relies on the abstract and secondary summaries; the full paper text could not be read here.\n\n## Key terms\n\n- **KV cache:** stored keys and values for past tokens, reread to produce each new token.\n- **Quantization:** storing numbers with fewer bits to save memory and time.\n- **Trellis-coded quantization:** compressing a run of numbers jointly by choosing the best path through a small set of states.\n- **Sealed block:** a finished group of tokens that SealKV compresses once.\n- **Decode throughput:** new tokens per second a server produces across all users.\n- **vLLM:** a widely used open-source system for serving language models."
     }
    ]
   },
@@ -161,19 +151,25 @@
    "color": "#f472b6",
    "papers": [
     {
-     "id": "2611.32969",
-     "title": "Eliciting the Recall Capacity of Linear Attention",
+     "id": "2612.01267",
+     "title": "How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?",
      "authors": [
-      "Johan Lindqvist",
-      "Antonio Orvieto"
+      "Ke Cheng",
+      "Xin Xu",
+      "Yixiao Chen",
+      "Yuan Wang",
+      "Yue Liu",
+      "Jun Zhang",
+      "Jie Jiang",
+      "Zhouchen Lin"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "Linear-attention language models can store far more than they usually recall; repeating sentences in training data and upweighting context-dependent tokens closes much of their recall gap to standard Transformers.",
+     "tldr": "In hybrid language models that mix cheap recurrent layers with a few attention layers, the recurrent layers write precise lookup labels and the attention layers use them to fetch the right facts, and this insight leads to a better layer design and a roughly four-times-smaller memory state.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.32969",
-     "pdf_url": "https://arxiv.org/pdf/2611.32969",
-     "summary_md": "## In one sentence\nFast \"linear attention\" language models are bad at looking things up in their input mainly because training never pushes them to, and two cheap training changes fix much of that.\n\n## Background you need\nStandard Transformers use softmax attention: every new word can look back at every earlier word, which gets slow and memory-hungry on long texts. Linear attention models instead squeeze everything read so far into a fixed-size memory called the state, so cost stays flat as the text grows. Associative recall means finding something mentioned earlier, like a name or number, and reusing it correctly later.\n\n## The problem\nLinear models such as Kimi Delta Attention match softmax models on general text prediction. Yet they lag badly on recall-heavy jobs like pulling fields from documents or answering questions about a passage. The usual explanation is that a fixed-size state simply cannot hold enough. This paper asks whether that is true.\n\n## The idea\nThe authors argue that the capacity is there, but the model is never motivated to use it. Think of a student with a perfectly good notebook who never takes notes, because the practice exams almost never ask about earlier pages. In normal web text, only about 1.7% of tokens are true recall events. The fix is to make recall matter more in training, not to redesign the model.\n\n## How it works\n1. **Measure raw capacity.** On a synthetic key-value lookup task, they find that the number of retrievable pairs grows roughly in step with state size. A single DeltaNet layer retrieved 3,442 of 4,096 pairs (84%) spread across 16,000 tokens.\n2. **Test copying.** A single layer trained to copy 4,096 random tokens copied about 90% of them for several designs. But a DeltaNet pretrained on ordinary text copied only 56% of a 2,048-token passage, versus 95.4% for a softmax model.\n3. **Sentence repetition.** Late in training, they copy sentence-sized chunks (about 64 tokens on average) and paste them again later in the same document. Copied tokens make up about 10% of the text, so the model gets far more chances to practice recall.\n4. **Context-sensitive loss reweighting.** For each word, the model also predicts it with only a short window of up to 512 tokens. If the full context helps a lot (more than 1 nat), that word's training signal is boosted, up to five times. This rewards using far-away information.\n5. **Keep everything else fixed.** Both tricks run in the final 20% of training, with the same model, token budget and number of steps.\n\n## Results\nExperiments train roughly 340-million-parameter models on 15 billion tokens of educational web text. For Kimi Delta Attention, average recall score rose from 27.1 to 36.4 with both tricks. Document extraction nearly doubled, from 21.0 to 39.1. On needle-in-a-haystack tests (find one fact hidden in a long text), accuracy rose from 37.2 to 54.4 when the tricks ran for the whole of training. In that setting, extraction reached 48.9%, close to softmax's 52.1%. Gains appeared for all four linear designs. The price is a modest drop in general text prediction: perplexity (a measure of how surprised the model is by text; lower is better) rose from 27.84 to 29.71.\n\n## Why it matters\nLinear models make long inputs cheap. Weak recall is a main reason teams still mix in expensive softmax layers. If the weakness comes partly from training, cheap data and loss changes can narrow the gap for long-context assistants and document tools.\n\n## Caveats\nAll main experiments are at about 340 million parameters; larger models were not tested. Each setting used one training run, so small differences may be noise. Recall gains did not always carry over to writing out full answers, and needle results varied sharply by task. The general language-modeling cost, around 2 perplexity points on average, is real.\n\n## Key terms\n- **Linear attention**: an attention variant that keeps a fixed-size memory, so cost grows only linearly with text length.\n- **State**: that fixed-size memory summarizing everything read so far.\n- **Associative recall**: retrieving something mentioned earlier in the input and using it correctly.\n- **Perplexity**: how surprised a model is by real text; lower is better."
+     "abs_url": "https://arxiv.org/abs/2612.01267",
+     "pdf_url": "https://arxiv.org/pdf/2612.01267",
+     "summary_md": "## In one sentence\n\nThis paper opens up hybrid language models and shows that their two kinds of layers split the work of recall: recurrent layers build precise lookup labels, and attention layers use those labels to fetch the answer.\n\n## Background you need\n\nMost large language models are built from *attention* layers. Attention lets every word look back at every earlier word, but it must keep a growing memory of past words, called the *KV cache* (a stored list of \"keys\" and \"values\" for each word). A *linear RNN* (recurrent neural network) instead squeezes the past into one fixed-size running summary, called its *state*. *Hybrid models*, such as the Qwen3.5 family, stack many cheap recurrent layers and only a few attention layers to save memory.\n\n## The problem\n\nHybrids work well, but nobody knows exactly why. Engineers pick layer designs by trial and error, and each trial means pretraining a model. A bad choice can quietly break recall of facts from far back in a document. The recurrent state also still costs memory for every request served.\n\n## The idea\n\nThe authors find a clear division of labor. Think of a library. The recurrent layers are the cataloguers. They write a precise label on each item, such as \"the word that came right after *Paris*\". The attention layers are the clerks. They take a request, match it to a label, and fetch the item. Neither does the whole job alone. Once you see this, you can design layers that make the cataloguing easier, and compress the parts that matter less.\n\n## How it works\n\n1. **Trace the circuit.** The team pretrains small hybrid models under controlled settings. They also run retrieval probes on the released Qwen3.5 models. Probes are small tests that check which layer holds which piece of information.\n2. **Find two ingredients for the label.** The recurrent layers combine a *local shift* (mixing each word with the word just before it) and *cross-chunk state transport* (carrying information forward through the running state). Together these make each key unique, so the attention layer can tell similar items apart.\n3. **Explain a training trap.** A simplified math model of training suggests a catch. If the recurrent layer offers a fast shortcut, the learning signal that should build this cross-layer circuit gets weaker.\n4. **Redesign the local mixer.** Guided by this, they test a *short convolution* (a tiny filter over the last two words) with a single learned gate, plus splitting the attention query into parts. They compare it against alternatives over five random training seeds.\n5. **Shrink the state.** They build HybridGDN-FLA, which compresses the recurrent state. It uses Ruiz equilibration, a classic method that rescales rows and columns of a matrix so its values are balanced and easier to store in fewer bits. A single-pass update step keeps it fast.\n\n## Results\n\n- The gated two-word convolution with query splitting gave the lowest perplexity on distant code across the five-seed comparison. *Perplexity* measures how surprised a model is by text; lower is better. The paper's summary does not give the exact values.\n- Probes of the recurrent state linked its slower, lower-energy patterns to *multi-hop retrieval*, meaning questions that need chaining two or more facts.\n- HybridGDN-FLA cut recurrent state storage from 48.0 to 12.4 mebibytes, roughly a four-times reduction.\n- Despite that, the compressed models picked the same top next word as the originals 98.78% of the time for Qwen3.5-4B and 98.80% for Qwen3.5-9B. This was averaged over fixed inputs from five text domains.\n\n## Why it matters\n\nHybrids are a common way to make long-context models cheaper. This work replaces guesswork with an explanation of how they recall facts. That points to concrete design rules and to memory that can be trimmed safely.\n\n## Caveats\n\nThis summary draws on the paper's abstract and code repository, not every table. Key details, like exact perplexity numbers and training sizes, are not stated there. The training-trap story comes from a simplified model and may not hold fully at scale. The link between state patterns and multi-hop retrieval is a correlation from probes, not proof of cause. Matching the original model's next word is a fidelity check; it does not directly measure task accuracy. Compression results cover only two model sizes.\n\n## Key terms\n\n- **Hybrid model:** a language model that mixes cheap recurrent layers with a few full attention layers.\n- **KV cache:** the stored keys and values attention keeps for every past word, which grows with text length.\n- **Linear RNN state:** a fixed-size running summary of everything read so far.\n- **Short convolution:** a tiny filter that blends each word with the one or two words before it.\n- **Perplexity:** a score of how surprised a model is by text; lower means better prediction.\n- **Next-token agreement:** how often a compressed model picks the same next word as the original."
     }
    ]
   },
@@ -183,22 +179,18 @@
    "color": "#34d399",
    "papers": [
     {
-     "id": "2611.09722",
-     "title": "FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding",
+     "id": "2612.00427",
+     "title": "Faster than the West: agentic engineering of a portable fast Fourier transform",
      "authors": [
-      "Donglin Zhuang",
-      "Pragaash Ponnusamy",
-      "Xiaoxia Wu",
-      "Shuaiwen Leon Song",
-      "Zhongzhu Zhou"
+      "Tobias Knopp"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "By applying shared scales and offsets once per group instead of once per number, FOSCAR lets GPUs read 2- and 4-bit compressed KV caches near full memory speed, raising long-context serving throughput by up to 170% over earlier 2-bit systems.",
+     "tldr": "A researcher guided an AI coding agent for about 60 hours to build a new Fourier transform library that runs on regular processors and on Apple and NVIDIA graphics chips, and it beat the fastest established libraries in most processor tests.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.09722",
-     "pdf_url": "https://arxiv.org/pdf/2611.09722",
-     "summary_md": "## In one sentence\nFOSCAR is a set of GPU programs that make chatbots read their compressed 2-bit and 4-bit memory much faster, by moving the \"unpacking\" math to a place where it is done far fewer times.\n\n## Background you need\nA language model writes one token (a word piece) at a time. Each step, it rereads the KV cache: its stored notes about every earlier token. To save memory, systems squeeze these notes into 2-bit or 4-bit integers instead of 16-bit numbers. Each small group of squeezed numbers keeps a shared scale and offset, so the original values can be rebuilt approximately.\n\n## The problem\nWith long inputs, rereading the KV cache dominates the time. Compression should help, but today's fastest 2-bit kernels (small GPU programs) use only about 31% of the memory bandwidth on an H100 GPU and about 15% on a newer B200. Before the GPU's matrix-math units, called Tensor Cores, can use each number, the program must unpack it, convert it, multiply by its scale and add its offset. The GPU can issue only so many instructions per cycle, so this busywork becomes the new wall, and it is worse on newer chips.\n\n## The idea\nPicture a cashier applying the same 10% discount to 128 items. Totalling the basket and discounting once gives the same answer, much faster. FOSCAR applies this \"affine folding\" to attention. Since a whole group shares one scale and one offset, the program can apply them to the inputs or outputs of a matrix product instead of to every stored value. The math answer is identical, but the extra work drops up to about a hundredfold.\n\n## How it works\n1. **Pick where to fold.** Depending on how groups are laid out, the scale goes onto the matrix product's input beforehand or multiplies a partial result afterward.\n2. **Handle offsets separately.** The offset part becomes a small extra sum that is added as a correction. It is applied before the softmax step (which turns scores into weights), so results stay correct.\n3. **Build Tensor Core inputs with bit tricks.** On H100, one cheap bit operation turns each integer into a valid 16-bit float. On B200, the integer bits slot straight into tiny 8-bit or 4-bit float formats the hardware accepts.\n4. **Overlap everything.** Separate thread groups load, prepare, multiply and correct in parallel.\n\n## Results\nAt batch size 128 with 32,000 tokens of context, FOSCAR's 4-bit kernel reaches 91.3% of the H100's peak memory bandwidth, and its 2-bit kernel reaches 60.6%. The earlier BitDecoding kernel reaches 70.0% and 30.7%. On B200, FOSCAR's 2-bit kernel reaches 44.4%, versus 14.5%.\n\nAveraged across tests on H100, the 2-bit kernel is 3.36 times faster than the standard 16-bit FlashInfer kernel. It is 2.03 times faster than NVIDIA's 8-bit TensorRT-LLM kernel.\n\nIn a real serving system (SGLang) running the Qwen3-8B model with 100,000-token prompts, total output peaked at 897 tokens per second on B200. That is 170% higher than the earlier OSCAR 2-bit system. On H100, peak output was 506 tokens per second versus 115 for the 16-bit baseline, a 341% gain. Quiz-benchmark accuracy showed no measurable change.\n\n## Why it matters\nLong documents, agents and coding assistants all keep huge KV caches. This work shows compression only pays off if unpacking is cheap too. Providers could serve long prompts more cheaply. The kernel library is open source.\n\n## Caveats\nThe headline serving gains come from long contexts with very high prompt-reuse rates (99% and 95% of the prompt already cached). Only one 8-billion-parameter model was tested in serving, and accuracy over five runs does not prove formal equivalence. Formats beyond simple scale-plus-offset, like lookup tables, are not covered. The kernels are hand-built per GPU generation, and in some head configurations gains over 16-bit nearly vanish.\n\n## Key terms\n- **KV cache**: the model's stored notes about every token it has already read.\n- **Quantization**: storing numbers with fewer bits, using a shared scale and offset to rebuild them.\n- **Tensor Cores**: GPU units specialized for fast matrix multiplication.\n- **Affine folding**: applying a shared scale and offset once per group, outside the matrix product, instead of once per number.\n"
+     "abs_url": "https://arxiv.org/abs/2612.00427",
+     "pdf_url": "https://arxiv.org/pdf/2612.00427",
+     "summary_md": "## In one sentence\n\nWith an expert steering it, an AI coding agent built a fast Fourier transform library from an empty folder in about 60 hours of active work. The library runs on regular processors and on graphics chips, and on processors it beat the best existing libraries most of the time.\n\n## Background you need\n\nA **fast Fourier transform (FFT)** breaks a signal into its frequencies. MRI scanners, audio tools, weather models and many simulations depend on it. **FFTW** is the best-known FFT library. Making it fast took experts years of tuning for each kind of chip. Graphics chips (GPUs) have their own fast libraries, such as NVIDIA's **cuFFT** and the open-source **VkFFT**.\n\n## The problem\n\nFast numerical libraries are costly to build and maintain. Each chip family needs its own tuning, and graphics chips need separate code. Scientists end up juggling one library per chip. The paper asks a narrow question. Can a coding agent, guided by a domain expert, match libraries that experts tuned by hand?\n\n## The idea\n\nThe author treated benchmarks as the specification. He chose which rival libraries and which problem sizes to compare against. The agent then measured where it was slower and worked to close each gap. The expert mostly checked its claims. Think of a coach who picks the races and holds the stopwatch, while the athlete does the training. The author set three rules: use the MIT licence, never read FFTW's source code, and aim to beat FFTW.\n\n## How it works\n\n1. **Start from nothing.** Anthropic's Claude Code agent wrote the library, called FFTL, in the Julia language. Work took about 60 active hours over 7 days until public release.\n2. **One code base, many chips.** Processor code uses SIMD (instructions that handle several numbers at once) and several threads. Graphics chip code goes through KernelAbstractions.jl, a Julia layer that compiles one kernel for both NVIDIA CUDA and Apple Metal.\n3. **Measure the gaps.** The agent benchmarked FFTL against FFTW, ducc0, Apple vDSP, cuFFT, VkFFT and Apple MPSGraph. It then went after the cases where FFTL lost. It closed or narrowed 28 of 34 such gaps.\n4. **Ship a drop-in C library.** The same Julia code is compiled into a C library that offers FFTW's own C interface. Programs written for FFTW can switch to it.\n5. **Test on unseen sizes.** The author also measured problem sizes that were held out from tuning. This checks whether the agent tuned too narrowly to the benchmark.\n\n## Results\n\nVersion 0.2.0 was measured 9 days after release. Results give the share of cases where FFTL beat the fastest rival, plus the median speed-up.\n\n- **Apple M1 Max processor:** faster in 85% of cases on 1 thread (median 1.27x) and 82% on 8 threads (1.29x).\n- **AMD EPYC 7763 server processor:** faster in 76% of cases (median 1.26x).\n- **Apple M1 Max graphics chip:** faster in 73% of cases (median 1.29x).\n- **NVIDIA RTX A6000 graphics chip:** roughly on par with VkFFT, with a median ratio of 0.99x. It was faster in double precision (1.20x) and slower in single precision (0.91x).\n- **Accuracy:** errors stayed within a few rounding steps of the most precise answer.\n- **Cost:** model usage up to release would have cost about $450 to $500 at list prices.\n\n## Why it matters\n\nMost work on AI-written GPU kernels tests single kernels on a benchmark. This is a full, released library with outside contributors. It suggests an expert's job may shift from writing fast code to choosing the right measurements.\n\n## Caveats\n\nThis is one project, measured by its author with his own tools, and not yet peer reviewed. Graphics chip results held up less well on held-out sizes. On the A6000, the win rate fell from 49% to 34%. Users soon found a length running at about two-thirds of top speed. It is unclear whether a non-expert could repeat this, or how the code will age.\n\n## Key terms\n\n- **Fast Fourier transform (FFT):** a quick method to split a signal into its frequency parts.\n- **FFTW:** a widely used, heavily hand-tuned FFT library for regular processors.\n- **Coding agent:** an AI system that writes, runs and edits code by itself over many steps.\n- **Kernel:** a small program that runs in parallel across a graphics chip's many cores.\n- **Held-out sizes:** test cases kept out of tuning to check that gains carry over.\n"
     }
    ]
   },
@@ -208,23 +200,23 @@
    "color": "#fbbf24",
    "papers": [
     {
-     "id": "2611.32786",
-     "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+     "id": "2611.30550",
+     "title": "Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero",
      "authors": [
-      "Tingting Liao",
-      "Mingjia Huo",
-      "Hao Li",
-      "Zhengzhong Liu",
-      "Eric P. Xing",
-      "Guangyi Liu"
+      "Yihao Shen",
+      "Yuxuan Chen",
+      "Xuantong Liu",
+      "Jun Gao",
+      "Weijian Luo",
+      "Tianyang Hu"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A simple rule-based simulator sketches what a robot's actions do to objects, and a video model turns that sketch into realistic video, giving world-model clips that track commanded arm motion more closely and come with an explicit record of what happened.",
+     "tldr": "A general-purpose AI 'supervisor' that watches a frozen robot control model, rewords its instructions when it stalls, and briefly takes over only when needed, raising multi-step kitchen task success from 57.5% to 70.5% without retraining the robot model.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.32786",
-     "pdf_url": "https://arxiv.org/pdf/2611.32786",
-     "summary_md": "## In one sentence\nSimPWM builds a quick, rough simulation of a robot's planned actions from a single photo, then asks a video generator to \"paint over\" that rough draft so it looks real while still showing what the robot actually did to the objects.\n\n## Background you need\nA world model for robots is a program that predicts what will happen next when a robot takes certain actions, often as a generated video. Video world models are built on large video generators, the same kind of models that make clips from text prompts. Many systems also feed it a \"proxy\", a crude rendering such as a moving robot mesh (a 3D shape), and assume the video will match it.\n\n## The problem\nTeams want world models to test policies (the robot's decision software) without risking hardware. To be useful, the video must move the arm exactly as commanded and move an object only when the gripper really picks it up. End-to-end video models look realistic but drift from the commands. Physics simulators are reliable, but building an accurate simulated scene from a real photo is hard. Few had checked whether video models really follow their proxy.\n\n## The idea\nSplit the job like a film studio splits work between a storyboard artist and a painter. A simple simulator draws the storyboard: where the arm goes and which object gets lifted. A video model then paints the realistic frames on top. Because the storyboard is explicit, you can tamper with it, say by freezing an object, and see if the painter obeys.\n\n## How it works\n1. **Rebuild the scene from one frame.** From the first camera image, the system estimates depth (how far each pixel is), finds the table surface, and cuts out objects as clouds of 3D points.\n2. **Fix object depth using the gripper.** When the recorded gripper closes over an object, the system rescales that object so it sits where the gripper actually was.\n3. **Simulate with simple rules.** A rule-based simulator with no learned parts grasps the object between the jaws, carries it, and drops it on release.\n4. **Render a proxy.** Each frame shows the robot mesh, the object points, and the background.\n5. **Paint it realistic.** Three existing video generators are lightly fine-tuned on 3,000 robot episodes to turn the proxy into realistic video.\n\n## Results\nTests used 293 episodes from DROID, a large real robot dataset, from unseen setups. Arm tracking is measured by \"robot IoU\", the overlap between where the arm appears and where it should be (1.0 is perfect). SimPWM scored 0.75 to 0.78, versus at most 0.69 for end-to-end models such as Ctrl-World. On the same model family, the proxy nearly doubled overlap versus Cosmos-Predict 2.5 (0.754 versus 0.398).\n\nCompared with showing only the robot, adding simulated objects cut missed pick-ups from 54% to 38% of cases.\n\nThe freezing test revealed a split. With objects frozen, the 33-billion-parameter MiniMax-H3 version showed rigid objects lifted in only 10% of videos, down from 42%, so it obeys the simulation. The LTX-2.3 version only fell from 57% to 49%; it mostly infers grasps from arm motion.\n\n## Why it matters\nRobot teams get a world model whose video comes with an explicit record of events. The freezing test can check any proxy-based world model.\n\n## Caveats\nPushing, pouring, folding and opening doors are not simulated. Cloth is carried as if rigid, and only objects visible in the first frame exist. A gripper closing point a few pixels off can grab the wrong object, and the simulated grasp matches the real one in only about 70% of episodes. Actions are replayed open-loop, not reacting to outcomes. One clip takes several minutes to about half an hour on a data-center graphics card. Some scores rely on an AI judge.\n\n## Key terms\n- **World model**: software that predicts how a scene changes in response to actions.\n- **Proxy**: a rough rendering that tells the video generator what should happen.\n- **Robot IoU**: overlap between the generated and true arm silhouettes; higher is better.\n- **Fine-tuning**: briefly retraining an existing model on new, task-specific data.\n- **Open-loop**: replaying fixed actions without adjusting to what happens.\n"
+     "abs_url": "https://arxiv.org/abs/2611.30550",
+     "pdf_url": "https://arxiv.org/pdf/2611.30550",
+     "summary_md": "## In one sentence\n\nThe authors wrap an off-the-shelf robot control model in a general AI supervisor that watches its progress and steps in only when it gets stuck, and this makes long kitchen tasks succeed noticeably more often.\n\n## Background you need\n\nA **vision-language-action model** (VLA) is a neural network that looks at camera images, reads an instruction like \"put the mug in the sink,\" and outputs arm and gripper motions directly. A **vision-language model** (VLM) is a chatbot-style model that can look at images and reason in text, but does not move anything. VLAs excel at short physical skills; VLMs at planning and checking results.\n\n## The problem\n\nRobot models often have the hand skills a task needs and still fail the task. The authors audited 193 failed runs of a strong VLA called Xiaomi-Robotics-1. They estimate 43% involved a decision error, not a motor error. About 24% picked the wrong object, and 19% lost track of which step came next.\n\nRetraining the VLA is expensive and can break existing skills. Many supervisor systems need task scripts or a redesign for each new robot model.\n\n## The idea\n\nKeep the robot model frozen, and add a supervisor on top. Think of a learner driver with an instructor in the passenger seat. The learner drives by default. The instructor watches, gives clearer directions when the learner hesitates, and grabs the wheel only after repeated trouble. Then the learner drives again.\n\n## How it works\n\n1. **The VLA drives by default.** It gets the full instruction and runs normally. For Xiaomi-Robotics-1, the supervisor checks in every 160 control steps, about eight seconds of simulated motion.\n2. **The VLM makes its own plan.** From the instruction and the scene, it splits the task into stages and smaller phases, such as \"approach the cup,\" then \"grasp the cup.\" It uses no demonstrations or task scripts.\n3. **Progress is measured per phase.** The system uses camera views, robot state, and depth estimates. A phase earns credit when the gripper gets at least 2 cm closer to its target than before, or when the VLM confirms the phase is done.\n4. **Escalation is gradual.** If progress stalls, the VLM first rewords the instruction for the current step. After two verified physical failures on the same step, it may take bounded control using generic moves: shift the base, adjust torso height, or guide the gripper through waypoints. Then it hands control back.\n5. **New policies need only light calibration.** Each new VLA gets a thin adapter and an automatic profile. The profile runs the policy alone on 65 simple tasks, 15 times each. It records success rates, typical durations, and how long a normal pause lasts. The supervision rules stay fixed.\n\n## Results\n\nTests used RoboCasa365, a simulated home-kitchen benchmark, on 200 scenes covering 50 tasks.\n\n- Xiaomi-Robotics-1 alone succeeded in 57.5% of scenes. With the supervisor (using a VLM called GPT-6 Astra), it reached 70.5%.\n- The supervisor kept 90.4% of the scenes the policy already solved. It rescued 43.5% of the ones it had failed.\n- Gains were largest on multi-step tasks not seen in training: 32.8% rose to 53.1%. Simple single-skill tasks moved only from 81.9% to 86.1%.\n- A control that re-sent the instruction on a timer, with no VLM, scored 56.5%. So the VLM's judgment drives the gain, not just repetition.\n- On a 50-scene subset, four other frozen policies also improved by 8 to 10 points. GR00T N1.5 went from 26% to 34%, and pi-0.5 from 16% to 24%.\n- A competing supervisor, Harness VLA, changed Xiaomi's subset score by minus 2 points. This system added 8.\n\n## Why it matters\n\nIt separates \"thinking\" from \"moving.\" Teams can improve robot behavior by upgrading a general AI model, without retraining the robot model.\n\n## Caveats\n\n- All results are in simulation. No real robot was tested.\n- The design was tuned on Xiaomi-Robotics-1, which may explain its larger gain.\n- Other policies were tested on only 50 scenes each.\n- It is slow and costly. Episodes averaged 71 VLM requests, and waiting on the VLM took 87% of the run time.\n- Recovery is still weak. In one audit, 22 of 35 failed skill attempts stayed unfinished after intervention.\n- Components such as rewording and takeover were not tested separately.\n\n## Key terms\n\n- **Vision-language-action model (VLA):** A network that turns images plus an instruction directly into robot motions.\n- **Vision-language model (VLM):** A model that reads images and text and reasons in text, without controlling hardware.\n- **Frozen policy:** A robot control model used as-is, with no further training.\n- **Harness:** Software wrapped around a model to guide, monitor, and correct it during use.\n- **Takeover:** A short, limited period where the supervisor moves the robot itself before handing control back.\n- **Composite task:** A multi-step task built from several simple skills in sequence."
     }
    ]
   },
@@ -234,25 +226,25 @@
    "color": "#fb7185",
    "papers": [
     {
-     "id": "2611.24161",
-     "title": "AVTR: Adaptive Multimodal Reasoning with Visual Imagination",
+     "id": "2612.02442",
+     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
      "authors": [
-      "Xiaoqian Shen",
-      "Yunyang Xiong",
-      "Changsheng Zhao",
-      "Saksham Suri",
-      "Chong Zhou",
-      "Zechun Liu",
-      "Zhipeng Cai",
-      "Zhuang Liu"
+      "Zezi Zeng",
+      "Yuke Zhao",
+      "Muzhao Tian",
+      "Yifan Yang",
+      "Qi Dai",
+      "Bei Liu",
+      "Kai Qiu",
+      "Bohan Zhuang"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "A vision-language model learns to mentally zoom into the relevant part of an image and to choose per question whether to do that, reason in words, or answer directly, gaining accuracy while writing about one sixth as much text.",
-     "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.24161",
-     "pdf_url": "https://arxiv.org/pdf/2611.24161",
-     "summary_md": "## In one sentence\nAVTR teaches a vision-language model to \"picture\" the relevant part of an image in its head before answering, and to decide per question whether to picture, to think in words, to do both, or to just answer.\n\n## Background you need\nA vision-language model (VLM) reads images or video plus text and answers in text. Many now \"think\" in written steps before answering. Reinforcement learning (RL) here means letting the model try answers, scoring them right or wrong, and nudging it toward what scored well.\n\n## The problem\nThinking in words does not fix bad seeing. On MMSI-Bench, a spatial reasoning test, Qwen3.5-9B scores 34.7% while humans reach 97%. Turning on its written reasoning adds only 0.3 points. The model reasons fluently about evidence it never perceived well.\n\nWritten reasoning is also applied to every question, even easy ones. That wastes time and tokens. On video grounding tasks (finding when something happens), turning thinking on actually hurt: Charades-STA dropped from 61.8 to 55.2.\n\n## The idea\nThink of a person squinting at a photo. Before answering \"is the mug left of the laptop?\", they mentally zoom in on that corner. AVTR gives the model this kind of mental zoom, which the authors call visual imagination. It also adds a dispatcher that sends each question down the cheapest path likely to work.\n\n## How it works\n1. **Imagination slots.** The authors add 64 learnable \"query\" slots to the model's input. In training, an image generator must redraw a picture from these slots, forcing them to hold real visual detail. The generator is dropped at test time.\n2. **Learning to replay, then to reflect.** First the slots learn to reconstruct the whole input image, using about 5 million captioned images. Next they must reconstruct only the part that matters for the question: a key crop of an image, or a key frame of a video. About 178,000 such targets were checked by a larger model.\n3. **Fine-tuning with imagination.** On about 380,000 examples, the model learns to answer after an imagine step.\n4. **Learning to route.** Two switch tokens decide whether to imagine and whether to think in words. That gives four routes: direct, visual, textual, or both. In RL training, all four routes are tried per question and scored by accuracy minus a small cost (words cost most). The switches learn to favor routes that are both right and cheap.\n\n## Results\nTests used Qwen3.5-9B as the base model. Across 16 benchmarks, AVTR beat direct answering by 4.9 points on average and word-only reasoning by 4.5 points. It was also 33% faster than word-only reasoning.\n\nOn eight image and spatial tests, the average rose from 67.1 to 73.2. VSI-Bench, a spatial reasoning test on video, jumped from 57.2 to 71.0. MMSI-Bench rose from 34.7 to 39.8.\n\nCost dropped sharply. Word-only reasoning averaged 3,050 generated tokens per answer and 13.2 seconds. AVTR averaged 516 tokens and 8.9 seconds, while scoring higher (73.2 vs. 70.3).\n\nRouting mattered: always forcing the \"both\" route scored 70.7, below the adaptive 73.2.\n\n## Why it matters\nIt shows that \"more thinking\" for multimodal models need not mean more words. Products that answer questions about photos, screens or video could get more accurate and cheaper at once.\n\n## Caveats\nBuilding the training crops relies on a much larger Qwen3.5-27B model, which adds cost. Route prices are hand-set; only the word-reasoning price was tested for sensitivity. Imagination is not always better: on counting tasks, written reasoning helps more. The paper's claimed 6.3-point gain for the 2B model does not match its own table, which shows 3.0 points.\n\n## Key terms\n- **Vision-language model (VLM):** an AI model that takes images or video plus text and answers in text.\n- **Visual imagination:** here, a compact internal snapshot of the question-relevant image region, trained by asking a generator to redraw it.\n- **Routing gate:** a learned switch that picks which reasoning mode to use for a given question.\n- **GRPO:** an RL method that compares several answers to the same question and boosts the better ones.\n- **Token:** a chunk of text the model writes; fewer tokens means faster, cheaper answers.\n"
+     "source": "Hugging Face Trending",
+     "upvotes": 87,
+     "tldr": "Giving a frontier AI model just a shell, an editable memory file and a cost meter, instead of a detailed rulebook and toolkit, makes it score higher on agent tasks at about half the cost of the vendors' own agent software.",
+     "image": "https://microsoft.github.io/FreeHand/harness-overview.png",
+     "abs_url": "https://arxiv.org/abs/2612.02442",
+     "pdf_url": "https://arxiv.org/pdf/2612.02442",
+     "summary_md": "## In one sentence\n\nMicrosoft Research and university partners show that a stripped-down agent setup, which lets a strong AI model make its own decisions, beats the elaborate setups built by the model makers themselves.\n\n## Background you need\n\nAn **AI agent** is a language model that works in a loop: it looks at the situation, thinks, takes an action, and repeats. The **harness** is the software around the model that runs this loop. It supplies instructions, tools and memory handling. Coding agents like Codex, Claude Code and Gemini CLI are all harnesses. The **Bitter Lesson** is a famous AI essay arguing that hand-built human knowledge eventually loses to general methods that scale.\n\n## The problem\n\nToday's harnesses decide a lot before a task even starts. Long system prompts prescribe a workflow. Tool menus can hold dozens of tools. Commands get fixed time limits. Memory gets automatically squashed when it fills up.\n\nThese rules were written to help weaker models. The authors argue they now hold strong models back. One example: a fixed 30-second time limit forced a single run into 334 calls just to check whether a command had finished. Every extra call costs money and time.\n\n## The idea\n\nStop micromanaging. Give the model a shell, its own memory, and a meter, then let it decide the rest.\n\nThink of hiring a senior engineer. You would not hand them a 40-page checklist and a locked toolbox. You would give them a terminal, a notebook, and a budget. A trainee might need the checklist. An expert works faster without it.\n\n## How it works\n\n1. **A tiny prompt.** About 200 words explain how the loop runs and what information is available. It gives no workflow, coding rules or reminders.\n2. **One tool.** The model gets only a command-line shell. It chooses each command's time limit, from 1 second up to 24 hours, with a 2-minute default. If it needs a special tool, it writes a script.\n3. **Self-managed memory.** The conversation history is saved as an editable file. The model can prune, shorten or reorganize it instead of relying on automatic compression. It can even insert screenshots to look at.\n4. **A meter.** After each turn, a one-line status shows the turn number, memory size, tokens used, cost so far and time elapsed. It gives facts, not orders.\n\n## Results\n\nThe team tested five benchmarks covering terminal work, science tasks, computer screen control and business automation. They used three frontier model families: GPT-6-astra, Claude Opus 5.5 and Gemini 4 Carbon.\n\n- **Against the vendors' own harnesses:** Freehand scored higher in all 11 settings. The average gain was 5.1 percentage points. Mean cost per task fell 49%, from $7.34 to $3.73.\n- **Screen control (OSWorld 2.1):** With Opus 5.5, Freehand scored 80.1% at $2.09 versus Claude Code's 74.9% at $7.49.\n- **Case study:** On one screen task, Codex used 430 calls and $57.45 and still failed. Freehand used 139 calls and $9.95 and succeeded.\n- **Weaker models:** The picture flips. On Terminal-Bench 4, Claude Sonnet 5.5 scored 41.6% in Claude Code but only 34.9% in Freehand.\n- **Ablations:** Adding Codex's prompt and tools to Freehand cut accuracy and raised cost. Removing self-managed memory left accuracy flat but raised cost.\n\n## Why it matters\n\nAgent builders spend huge effort on prompts, tool menus and memory tricks. This paper suggests much of that effort becomes dead weight as models improve. Simpler harnesses can be cheaper, faster and better.\n\n## Caveats\n\n- The approach hurts weaker models, so it is not a universal recipe.\n- Lower-tier models were tested on only one benchmark, as was Gemini.\n- Some benchmarks have only 63 to 70 tasks. Several single comparisons are not statistically solid on their own.\n- Some baseline cost records were incomplete, and cost relies on list prices.\n- A raw shell gives the model broad power. The authors say it should run inside an isolated container or virtual machine.\n\n## Key terms\n\n- **Agent harness:** The software that runs an AI model's act-observe loop, supplying prompts, tools and memory.\n- **Shell:** A command-line interface where text commands run programs on a computer.\n- **Auto-compaction:** Automatically summarizing old conversation history when the model's memory window fills.\n- **Ablation:** An experiment that removes or swaps one part to see how much it matters.\n- **Percentage point:** The plain difference between two percentages, such as 54% to 59%."
     }
    ]
   }
