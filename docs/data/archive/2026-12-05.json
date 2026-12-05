@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T10:33:23+00:00",
+ "news": [
+  {
+   "title": "DeepSeek weighs keeping its most advanced models closed, citing safety",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+   "source": "Bloomberg",
+   "summary": "DeepSeek is reportedly considering limiting future open-source releases over misuse fears such as cyberattacks. A published tiered policy sets out when its top models would stay closed, a notable shift for one of the best-known open-weight labs.",
+   "image": null,
+   "ts": 1796349600
+  },
+  {
+   "title": "Congress moves closer to tougher China AI-chip curbs covering Nvidia and ASML",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+   "source": "Bloomberg",
+   "summary": "Lawmakers are working to attach new export restrictions on advanced Nvidia processors and ASML chipmaking equipment to the defense bill. Questioning of Jensen Huang this week also touched on AI chips being smuggled into China.",
+   "image": null,
+   "ts": 1796396400
+  },
+  {
+   "title": "Anthropic set to join the Nasdaq 100 at the annual index review",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+   "source": "Bloomberg",
+   "summary": "Anthropic is reportedly being added to the Nasdaq 100. Inclusion would force index-tracking funds to buy billions of dollars of its shares.",
+   "image": null,
+   "ts": 1796418000
+  },
+  {
+   "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
+   "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
+   "source": "TechNode",
+   "summary": "China's largest tech companies are said to be moving part of their AI accelerator spending to Chinese chipmakers. The shift comes as US export rules keep tightening.",
+   "image": null,
+   "ts": 1796346000
+  },
+  {
+   "title": "Amazon and Nvidia push open-weight models to win developers back from Chinese rivals",
+   "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+   "source": "CNBC",
+   "summary": "Amazon's new open-weight Ergo model and Nvidia's Nemotron 4 family are both aimed at developers building agents. The moves respond to fast adoption of free Chinese models.",
+   "image": null,
+   "ts": 1796392800
+  },
+  {
+   "title": "OpenAI's revenue reportedly flat at about $50 billion annualized",
+   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "source": "The Wall Street Journal",
+   "summary": "OpenAI ended November with roughly $50 billion in annualized revenue, about the same as two months earlier, according to the report. That puts it behind internal growth targets.",
+   "image": null,
+   "ts": 1796385600
+  },
+  {
+   "title": "White House AI task force sets first safety deadlines for frontier labs",
+   "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+   "source": "Semafor",
+   "summary": "The administration's AI task force gave frontier developers their first concrete deadlines for safety controls. The dates add specifics to a voluntary agreement signed with the major labs.",
+   "image": null,
+   "ts": 1796353200
+  },
+  {
+   "title": "GPT-6.2 Astra clears a hard UK cyber range in every run with safeguards off",
+   "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc",
+   "source": "The Next Web",
+   "summary": "The UK AI Security Institute reports that OpenAI's model completed a demanding simulated attack range in all 12 runs when safety filters were disabled. The NCSC urged organisations to reassess their cyber preparedness.",
+   "image": null,
+   "ts": 1796378400
+  },
+  {
+   "title": "Chinese open-weight models now trail the frontier by about six months",
+   "url": "https://theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+   "source": "The Register",
+   "summary": "Analyses citing Epoch AI put Chinese open-weight models roughly three to seven months behind the best closed systems. US open-weight models lag further, by nine to thirteen months.",
+   "image": null,
+   "ts": 1796382000
+  },
+  {
+   "title": "Alibaba releases Qwen4-35B-A3B, a small open multimodal model with a million-token context",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hugging Face",
+   "summary": "The new Qwen model is a mixture-of-experts with 35 billion total and 3 billion active parameters. It takes images and text and is free to download.",
+   "image": null,
+   "ts": 1796371200
+  },
+  {
+   "title": "NeurIPS swells to nearly 8,000 papers as frontier labs publish less",
+   "url": "https://nature.com/articles/d41586-026-02726-8",
+   "source": "Nature",
+   "summary": "Nature looks at this year's NeurIPS, the field's largest conference. Few accepted papers come from OpenAI or Anthropic, a sign that cutting-edge work is moving behind closed doors.",
+   "image": null,
+   "ts": 1796374800
+  },
+  {
+   "title": "Anthropic study: how people use AI matters more for wellbeing than how much",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "source": "Anthropic",
+   "summary": "A study of about 2,000 Claude users found that the way people approach their AI conversations tracked wellbeing more closely than usage frequency did.",
+   "image": null,
+   "ts": 1796400000
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2603.15583",
+     "title": "Grounding World Simulation Models in a Real-World Metropolis",
+     "authors": [
+      "Junyoung Seo",
+      "Hyunwook Choi",
+      "Minkyung Kwon",
+      "Jinhyeok Choi",
+      "Siyoon Jin",
+      "Gayoung Lee",
+      "Junho Kim",
+      "JoungBin Lee"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A city-scale video world model that stays faithful to the real streets of Seoul by retrieving nearby street-view photos while it generates.",
+     "image": "https://arxiv.org/html/2603.15583v1/fig_teaser.png",
+     "abs_url": "https://arxiv.org/abs/2603.15583",
+     "pdf_url": "https://arxiv.org/pdf/2603.15583",
+     "summary_md": "## In one sentence\nThe authors built a video \"world model\" that lets you drive or walk a virtual camera through the real city of Seoul, using millions of real street photos to keep what it generates true to the actual streets.\n\n## Background you need\nA world model is an AI that predicts what you would see next if you moved a camera in a certain way. It produces a video one chunk at a time, like a game engine that dreams up each frame. Such models are useful for testing self-driving cars and robots without putting them on real roads. Street-view images are the panoramic photos that mapping cars collect while driving every street.\n\n## The problem\nToday's world models invent their surroundings. Ask one to drive down a street and it produces a plausible street, not the real one. That is fine for games but weak for testing a car in a specific city. Static 3D scans of cities are faithful, but they are frozen and cannot show new traffic or weather. A second problem is drift: after a few hundred meters, generated video slowly falls apart because small errors pile up.\n\n## The idea\nThe model works like a tour guide who keeps checking a photo album of the route. Before drawing each new stretch of video, it looks up real photos taken near that spot. It then uses those photos as anchors, so the buildings and road layout match reality. A photo from just ahead on the route also acts as a \"landmark to aim for,\" which stops the video from wandering off.\n\n## How it works\n1. **Retrieve real photos.** Given a position, a camera movement and a text prompt, the system pulls nearby images from a database of 1.2 million Seoul panoramas. It filters them by checking that the scene geometry lines up.\n2. **Use them two ways.** First, the nearest photo is warped into the new camera's viewpoint using estimated depth, giving a rough sketch of the frame. Second, up to five reference photos are fed in as extra context so the model can copy details like signs and facades.\n3. **Train on mismatched times.** Reference photos are deliberately taken at a different time than the target video. This teaches the model to keep the permanent city (buildings) while ignoring passing cars and people in the photos.\n4. **Fill data gaps.** Real photos only come from car routes, so the team added 12,700 synthetic videos from a driving simulator with walking, driving and free-flying paths. They also interpolated between sparse street photos to make smooth training videos.\n5. **Look ahead.** For each new chunk, a real photo near where the camera will end up is placed \"in the future\" of the sequence. This \"virtual lookahead sink\" keeps long trips stable.\n\nThe base is an existing 2-billion-parameter video model, fine-tuned on 24 high-end GPUs.\n\n## Results\nTesting happened in Busan (South Korea) and Ann Arbor (USA), two cities the model never saw in training. Against six recent world models, it produced the most realistic video. Its FID score (a measure of how unrealistic images look; lower is better) was 28.4 in Busan, versus 49.6 for the best rival. Its camera tracking error was also lowest: position error of 0.015 versus at least 0.073 for others. That means the video actually moves where you tell it to. A faster version runs at about 15 frames per second on one GPU, close to real time. It holds up over trips of hundreds of meters. Removing the mismatched-time training hurt quality the most.\n\n## Why it matters\nSelf-driving and delivery-robot teams could replay tricky routes in a specific real city without sending a vehicle. City planners and mapping companies could preview places as video. More broadly, it shows that retrieval, a trick common in chatbots, also helps video generators stay factual.\n\n## Caveats\nIt only works where street-view photos exist, and quality depends on how dense they are. The faster version is less precise in Ann Arbor. The tests measure image quality and camera tracking, not whether a driving system trained in it performs better on real roads. Dynamic scenes (traffic, pedestrians) are still invented, not real.\n\n## Key terms\n- **World model:** an AI that predicts the next frames of a scene given an action, such as moving the camera.\n- **Street-view panorama:** a 360° photo captured by mapping vehicles along public roads.\n- **Retrieval:** looking up stored data at run time to guide what the model generates.\n- **FID / FVD:** standard scores of how realistic generated images or videos look; lower is better.\n- **Drift:** the gradual buildup of small errors that makes long generated videos fall apart.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2309.06180",
+     "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+     "authors": [
+      "Woosuk Kwon",
+      "Zhuohan Li",
+      "Siyuan Zhuang",
+      "Ying Sheng",
+      "Lianmin Zheng",
+      "Cody Hao Yu",
+      "Joseph E. Gonzalez",
+      "Hao Zhang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 79,
+     "tldr": "The vLLM paper: storing a chatbot's working memory in small pages, like an operating system does, lets one GPU serve 2–4× more requests.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2309.06180",
+     "pdf_url": "https://arxiv.org/pdf/2309.06180",
+     "summary_md": "## In one sentence\nThis paper shows that chatbot servers waste most of their GPU memory, and fixes it by borrowing the \"paging\" trick operating systems have used for decades, which became the open-source vLLM engine.\n\n## Background you need\nWhen a language model writes a reply, it keeps a KV cache: the model's short-term memory of every word it has already read or written. This cache lives on the GPU (the graphics chip that runs the model) and grows with every new word. A serving system tries to batch many users' requests together, because a GPU running one request at a time is mostly idle. The number of requests you can batch is limited by how much cache memory fits.\n\n## The problem\nOlder serving systems reserved one large, continuous slab of memory per request, sized for the longest possible reply (for example 2,048 words). Most replies are much shorter, so most of that slab sat empty. The authors measured that only 20% to 38% of cache memory actually held useful data. For a 13-billion-parameter model, one token's cache takes about 800 KB, so a single long request can need 1.6 GB. Waste on that scale caps how many users one expensive GPU can serve. Systems also stored duplicate copies when one prompt produced several candidate replies.\n\n## The idea\nThink of a parking garage. The old approach reserved an entire row of spaces for each arriving family, in case they brought ten cars. The new approach hands out one space at a time, wherever there is a free one, and keeps a ticket that says where each car is. Computers have managed RAM this way for decades; the authors apply it to the KV cache.\n\n## How it works\n1. **Split the cache into small blocks.** Each request's memory is broken into fixed-size blocks, each holding a handful of tokens. The blocks can sit anywhere on the GPU.\n2. **Keep a lookup table.** A \"block table\" per request records where each of its blocks physically lives. A new block is grabbed only when the previous one fills up, so at most one block per request is partly empty.\n3. **Rewrite attention to follow the table.** Attention (the step where the model looks back over earlier words) was rewritten to fetch blocks one by one via the table, rather than assuming one continuous chunk.\n4. **Share and copy only on change.** When several replies start from the same prompt, they point to the same blocks. A block is copied only when one reply needs to change it, just as operating systems do when processes share memory.\n5. **Swap or recompute when full.** If memory runs out, the system pauses some requests, either moving their blocks to regular computer memory or rebuilding them later.\n\n## Results\nThe resulting system, vLLM, served 2 to 4 times more requests per second than the strongest prior systems (FasterTransformer and Orca) at the same response time. On a realistic chat dataset, it handled up to 22 times the request rate of FasterTransformer. With a 13-billion-parameter model it fit 2.2 times as many simultaneous requests as an idealized version of Orca. Sharing memory during beam search (exploring several candidate replies at once) cut cache use by up to 55%. Waste dropped to nearly zero. Tests used several model sizes up to 175 billion parameters on standard data-center GPUs.\n\n## Why it matters\nServing cost is the biggest ongoing bill for any AI product. Doubling how many users a GPU can handle roughly halves that cost. vLLM became one of the most widely used open-source serving engines, and \"paged\" KV caches are now standard across the industry. Many later papers on faster inference build directly on this design.\n\n## Caveats\nThe custom attention code is a little slower per step than the old continuous version; the win comes from much larger batches. Picking the block size is a trade-off: bigger blocks are faster but waste more space. The authors had to reimplement Orca themselves because it was not public. Gains are smaller when a workload is limited by raw computation rather than memory.\n\n## Key terms\n- **KV cache:** stored intermediate results for past tokens, so the model does not recompute them for every new word.\n- **Paging:** splitting memory into small, fixed-size pieces tracked by a table, as operating systems do.\n- **Fragmentation:** memory that is reserved but unused, so nobody else can use it.\n- **Throughput:** how many requests a server completes per second.\n- **Copy-on-write:** sharing data until someone changes it, and only then making a private copy.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2610.40325",
+     "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
+     "authors": [
+      "Chanakya Ekbote",
+      "Artidoro Pagnoni",
+      "Devendra Singh Sachan",
+      "Shruti Bhosale",
+      "Mike Lewis",
+      "Maryam Fazel-Zarandi",
+      "Shashank Rajput",
+      "Sujan Kumar Gonugondla"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A controlled study of reusing transformer layers several times, showing which looping designs win under memory, training or decoding limits.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2610.40325",
+     "pdf_url": "https://arxiv.org/pdf/2610.40325",
+     "summary_md": "## In one sentence\nResearchers at Meta ran a large, controlled study of \"looped\" transformers (models that reuse the same layers several times) to find out where to loop, how much, and how to keep it fast when generating text.\n\n## Background you need\nA transformer, the design behind today's chatbots, is a stack of layers that each refine the model's understanding of the text. Normally every layer has its own weights (the learned numbers). A looped transformer runs the same layers more than once, so it acts deeper without storing more weights. A \"loop factor\" of 4 means the looped part runs four times.\n\n## The problem\nLooping is a popular idea, but past papers each tested a different version at a different scale. That made it impossible to tell which choices actually helped. Looping also has a hidden bill. It saves memory, but every extra pass costs computation. And when generating text, each word must wait for all loops to finish, one after another, which slows replies.\n\n## The idea\nImagine a student who rereads the same textbook chapter several times instead of buying more books. Rereading the whole book, or just the middle chapters, gives different benefits. Adding small margin notes for each reread helps the student notice new things each pass. The authors test all these \"study habits\" under the same budget so they can be compared fairly.\n\n## How it works\n1. **Compare seven looping designs.** They loop the whole stack, each layer on its own, only the middle third, or only parts of each layer, such as the attention or feed-forward pieces.\n2. **Train many models from scratch.** Sizes range from 70 million to 1 billion parameters, trained on up to 155 billion tokens with up to 32 loops. Quality is measured as bits per byte on a held-out web text set (lower means the model predicts text better).\n3. **Add per-loop specialization.** Each pass gets a tiny add-on called a low-rank adapter (a small set of extra weights that nudges the shared layers). Three ways of combining these adapters are tested.\n4. **Make loops run in parallel.** In an existing design called the Parallel Loop Transformer, each loop for the current word uses the previous word's result from the earlier loop. That lets all loops run at the same time. The authors add normalization (rescaling signals to a steady size) and a small learned gate, and always keep the current word's own embedding in the mix.\n\n## Results\nLooping helps up to a point. Raising the loop factor up to around 16 lowered error versus no looping, but gains shrank and later reversed, with some runs becoming unstable. When the number of stored parameters is the limit, looping the whole stack gave the best quality. When training compute is the limit, looping just the middle layers gave better value. Per-loop adapters added only 1.1% to 4.3% more parameters and helped more as loops increased. Still, simply doubling the real depth (51% more parameters) did better at the same compute. The improved parallel design, at 1 billion parameters with two loops, beat ordinary full-stack looping at every training budget shown. Two-loop models trained on half the data matched normal models trained on twice as much, using fewer total training operations.\n\n## Why it matters\nPhones, laptops and edge devices are often limited by memory, not compute. Looping offers a way to get a smarter model into the same memory. The parallel decoding trick could make that come without slower replies. The study also gives engineers a practical rulebook: the best design depends on which resource is scarce.\n\n## Caveats\nAll models are 1 billion parameters or smaller, far below frontier systems. Only standard dense models were tested, not mixture-of-experts models. The speed benefit of parallel loops is argued from theory; the paper does not report measured response times. Training still runs loops one after another, so it costs more compute. High loop counts were unstable.\n\n## Key terms\n- **Looped transformer:** a model that passes data through the same layers several times.\n- **Loop factor:** how many times the looped section repeats.\n- **Low-rank adapter:** a small, cheap set of extra weights that slightly adjusts a larger layer.\n- **Bits per byte:** a measure of how well a model predicts text; lower is better.\n- **Parallel decoding:** computing several steps for a word at once rather than one after another.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.04447",
+     "title": "Formalizing PTX in Lean to Prove GPU Kernel Correctness",
+     "authors": [
+      "Luk Koska",
+      "Tom Koska",
+      "Ben Koska"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A machine-checked model of NVIDIA's PTX language used to prove that kernels like FlashAttention and a Hopper matrix multiply are always correct.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.04447",
+     "pdf_url": "https://arxiv.org/pdf/2611.04447",
+     "summary_md": "## In one sentence\nThe authors wrote a precise mathematical model of NVIDIA's low-level GPU language in the Lean proof checker, then used it to prove that real GPU programs, including a FlashAttention kernel, always compute the right answer.\n\n## Background you need\nA GPU kernel is a small program that runs on thousands of GPU threads at once; AI models are built out of them. PTX is the assembly-like language that NVIDIA GPUs execute, one step above the raw hardware. Lean is a \"proof assistant\": software that checks a mathematical proof step by step, so a wrong proof is rejected. A race condition is a bug where threads read and write the same memory in an unlucky order.\n\n## The problem\nFast AI kernels are some of the hardest code in software. They juggle thousands of threads, asynchronous memory copies and special matrix units called tensor cores. Bugs can be silent: the model still runs but produces slightly wrong numbers. Increasingly, these kernels are written by AI coding tools, and no human fully reviews them. Existing checkers each cover only some kernel patterns, or need the control flow fixed in advance.\n\n## The idea\nInstead of testing a kernel on a few inputs, prove it correct for every possible ordering of thread events. It is like checking a building design by physics equations rather than by stacking weights on it. Because Lean checks every proof step, even a proof written by an AI can be trusted. What humans must trust shrinks to the specification and the model of PTX itself.\n\n## How it works\n1. **Start from NVIDIA's memory rules.** The authors build on a published formal model of how PTX threads see each other's memory writes. Where NVIDIA's documentation is unclear, they choose the more permissive reading, so the proofs stay safe.\n2. **Model each thread as a simple machine.** A parsed kernel is run step by step. Values from memory loads come from an \"oracle,\" and consistency with the memory rules is checked afterward.\n3. **Model the tricky features.** Barriers (where threads wait for each other), asynchronous copies, tensor-core matrix multiplies, warp shuffles and chains of kernels are all described.\n4. **Prove two theorems per kernel.** One says every valid execution leaves the correct result in memory. The other shows at least one valid execution exists, so the first theorem is not trivially true.\n\n## Results\nThey verified seven kernels: nine entry points, 454 PTX instructions in total. These include a basic matrix multiply, a tiled tensor-core version for Ampere GPUs, a Hopper matrix multiply using its newest asynchronous hardware, a FlashAttention kernel, and a three-kernel mixture-of-experts pipeline. The proofs total about 34,000 lines on top of a 2,629-line model, all accepted by Lean with no shortcuts or extra assumptions. The hardest, the Hopper kernel, took nearly 17,000 proof lines for 98 instructions. All kernels also passed tests against a reference on H100 and B200 GPUs.\n\n## Why it matters\nAs AI agents start writing and tuning their own kernels, \"it passed the tests\" is not enough. A machine-checked proof means a whole class of silent bugs is ruled out. Chip makers, compiler teams and AI labs could use such a model to certify critical kernels. It also gives AI coding agents a strict referee that cannot be fooled.\n\n## Caveats\nThe kernels are small, hand-written versions, not production compiler output. Proofs average roughly 75 lines per instruction, so larger kernels need more automation. Numbers are treated as exact real values, so rounding errors are not covered. The proofs do not show the kernel always finishes, and they assume no undefined behavior. Newest Blackwell instructions and multi-GPU communication are not yet modeled.\n\n## Key terms\n- **GPU kernel:** a small program run in parallel by many GPU threads.\n- **PTX:** NVIDIA's low-level instruction language for GPUs.\n- **Lean:** a proof assistant that mechanically checks mathematical proofs.\n- **Memory model:** the rules for when one thread can see another thread's writes.\n- **Tensor core:** a GPU unit specialized for fast matrix multiplication.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2611.32016",
+     "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+     "authors": [
+      "Liyang Li",
+      "Mingyu Liu",
+      "Xiaoman Li",
+      "Zhiyue Zhao",
+      "Jin-Chuan Shi",
+      "Canyu Zhao",
+      "Haokai Zhang",
+      "Jinyuan Tian"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Practice with rewards lets a small open 9B model drive a robot through tools far better than imitation alone, reaching 73% on LIBERO-Pro.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.32016",
+     "pdf_url": "https://arxiv.org/pdf/2611.32016",
+     "summary_md": "## In one sentence\nThis paper teaches a small, free vision-language model to control a robot arm through a set of tools, and shows that reinforcement learning on its own attempts makes it far better than copying examples alone.\n\n## Background you need\nA vision-language model (VLM) is an AI that reads images and text and replies in text. An agentic harness is the software around it: it gives the model tools, such as \"find this object,\" \"propose a grasp,\" or \"move the gripper here,\" and feeds results back. Reinforcement learning (RL) trains a model by letting it try tasks and rewarding success. Supervised fine-tuning (SFT) instead trains it to copy good examples.\n\n## The problem\nLarge commercial models already do well at robot tasks through such harnesses. Small open models, the kind you could run on a robot's own computer, do terribly. In randomized scenes on the RoboTwin 2.0 simulator, an existing harness succeeded 69.2% of the time with a strong model but only 6.8% with a 9-billion-parameter Qwen model. Copying a big model's demonstrations helps, but the student never learns from its own mistakes.\n\n## The idea\nIt is like learning to cook. First you follow a chef's recipes (imitation). Then you cook on your own, taste the result, and adjust (reinforcement). The second phase teaches things recipes never mention, like what to do when the pan is too hot. The authors also give the model a tidy notebook, so it remembers past failures without rereading everything.\n\n## How it works\n1. **A lean harness.** \"Look\" tools (segmenting objects, proposing grasps, measuring geometry) are kept separate from \"act\" tools (grasp, move, open gripper). Acting ends the turn, and a standard motion planner does the actual arm movement.\n2. **Layered memory.** The model sees a short summary of history, a list of past failures, and only the last few steps in full. This keeps prompts to about half the length of full history.\n3. **Stage one: imitation.** The 9-billion-parameter student copies successful runs from a much larger teacher model: 393 demos for RoboTwin and 781 for LIBERO-Pro.\n4. **Stage two: reinforcement learning.** The student tries tasks itself, 8 attempts per scene. It is rewarded for success and penalized for invalid tool calls or for endless looking without acting.\n5. **Smart practice schedule.** Tasks it has mastered are skipped for a while, and hopeless ones are dropped, so practice time goes to the useful middle.\n\nOnly small add-on weights are trained; the tools stay fixed.\n\n## Results\nOn LIBERO-Pro, success rose from 1.8% for the base model to 57.8% after imitation and 73.3% after RL. On RoboTwin, it went from 15.6% to 26.4% to 38.0% in randomized scenes, and to 44.0% in clean ones. That beats an untrained model three times larger (29.6%). RL roughly cut repeated, useless tool calls by three-quarters, and reduced model calls per task by about a third. After a failed action, the trained model recovered more often: 57.5% versus 42.5% on LIBERO-Pro. The layered memory mattered: with no history, success fell to 20.4% on RoboTwin.\n\n## Why it matters\nRobot makers want models that run locally, cheaply and privately, not through a costly cloud service. This shows small open models can close much of the gap through practice, without a separate action-generating network. The memory design and practice scheduling are simple ideas other robot-agent teams could reuse.\n\n## Caveats\nEverything ran in simulation; no real robot was tested. The small model still trails the best large-model harness by 31 points on randomized RoboTwin. Long, multi-step tasks remain weak, and it failed all clean three-block stacking trials. It depends on a big teacher model for its first stage and on fixed perception tools.\n\n## Key terms\n- **Vision-language model:** an AI that takes images and text as input and outputs text.\n- **Agentic harness:** software that gives a model tools and feeds back their results.\n- **Reinforcement learning:** training by trial, error and rewards.\n- **Supervised fine-tuning:** training a model to copy example answers.\n- **Motion planner:** software that computes a collision-free path for a robot arm.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2603.15386",
+     "title": "RieMind: Geometry-Grounded Spatial Agent for Scene Understanding",
+     "authors": [
+      "Fernando Ropero",
+      "Erkin Turkoz",
+      "Daniel Matos",
+      "Junqing Du",
+      "Antonio Ruiz",
+      "Yanfeng Zhang",
+      "Lu Liu",
+      "Mingwei Sun"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Giving a language model a 3D map of a room and exact measuring tools lifts its spatial-question accuracy from about 35% to 85%.",
+     "image": "https://arxiv.org/html/2603.15386v1/figures/entire_framework_figure.png",
+     "abs_url": "https://arxiv.org/abs/2603.15386",
+     "pdf_url": "https://arxiv.org/pdf/2603.15386",
+     "summary_md": "## In one sentence\nRieMind lets a language model answer questions about rooms, like \"how far is the sofa from the TV?\", by querying an explicit 3D map with measuring tools instead of guessing from video frames.\n\n## Background you need\nVision-language models (VLMs) answer questions about images and video. They are surprisingly bad at space: counting objects, judging distances or saying what is to the left. A 3D scene graph is a structured map of a place: rooms, floors and objects, each with a position and size, linked by relations like \"near.\" An agent is a model that solves a task by calling tools step by step.\n\n## The problem\nAsk a VLM how big a room is or how far apart two chairs are, and it often makes up a number. On the VSI-Bench test of indoor spatial questions, GPT-4o scores only 5.3 out of 100 on absolute distance. Current fixes either fine-tune models on huge amounts of spatial data, or bolt tools onto them in ways that blur seeing with reasoning. Either way, answers are hard to trust or explain. This matters for home robots, AR glasses and building inspection.\n\n## The idea\nInstead of asking someone to eyeball a room from a video, give them the floor plan and a tape measure. The authors split the job in two. Perception builds the floor plan once. Then the language model reasons only by calling exact geometry tools on that plan. Since rooms do not move, the video is just a way to collect data, not something to reason over.\n\n## How it works\n1. **Build the map.** A 3D scene graph is built with four layers: building, floor, room and object. Every item gets a permanent ID. In this paper the map comes from ground-truth labels, to test reasoning on its own.\n2. **Expose tools.** The model connects to tool servers grouped into memory, scene lookup, geometry (distances, sizes) and orientation. Tools are small, exact and always give the same answer for the same input.\n3. **Constrain the agent.** A system prompt explains the tools and rules, such as one tool call per reply. Answers must be returned in a fixed format.\n4. **Answer by chaining calls.** A question like \"which is closer to the door?\" becomes a short series of lookups and measurements. No training is involved.\n\n## Results\nOn 4,185 questions from VSI-Bench, the agent setup transformed scores. GPT-4o's average jumped from 35.3 to 85.2. Its distance score went from 5.3 to 93.2, and its object-size score from 43.8 to 96.5. A small open model, Qwen2.5-VL-7B, went from 31.2 to 64.1, beating most models specially fine-tuned for space. With GPT-4.1, the average reached 89.5, about 16 points above the best previous system (73.6). The weak spot is relative direction (\"is the lamp to my left?\"). Such questions need 4–6 tool calls, and the small model got slightly worse there.\n\n## Why it matters\nRobots, smart glasses and digital twins of buildings need answers that are right and checkable. Every answer here can be traced back to specific tool calls and object IDs. It also suggests a cheaper route than collecting huge spatial training sets: give the model a map and a ruler.\n\n## Caveats\nThe big caveat is that the 3D maps came from perfect human labels. Real maps built from cameras will have errors, so these scores are an upper bound. Only static indoor scenes were tested. Questions about order of appearance and route planning were excluded. Small models still struggle with long chains of reasoning.\n\n## Key terms\n- **Vision-language model:** an AI that answers questions about images or video in text.\n- **3D scene graph:** a structured map listing rooms and objects with positions, sizes and relationships.\n- **Agent:** a model that solves tasks by calling tools step by step.\n- **VSI-Bench:** a benchmark of spatial questions about indoor video scenes.\n- **Ground truth:** labels created by humans, assumed correct.\n"
+    }
+   ]
+  }
+ ]
+}
