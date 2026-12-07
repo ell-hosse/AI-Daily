@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T10:39:45+00:00",
+ "news": [
+  {
+   "title": "AI labs reportedly told the NSA their models could plausibly break today's encryption",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "source": "Axios",
+   "summary": "According to Axios, Anthropic, OpenAI and Google told the NSA that, given enough compute, their models could plausibly crack encryption in wide use today. The report adds pressure to the debate over slowing frontier model releases while defenses are upgraded.",
+   "image": null,
+   "ts": 1796582100
+  },
+  {
+   "title": "NSA weighs clearances and early access to AI labs' cryptography findings",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "source": "Reuters",
+   "summary": "Reuters reports the NSA is considering requiring security clearances for researchers working on AI-driven cryptography results and seeking early access to such findings. It follows last week's joint Anthropic–OpenAI statement about newly found weaknesses.",
+   "image": null,
+   "ts": 1796589600
+  },
+  {
+   "title": "OpenAI says its AI refuted the smooth 4D Poincaré conjecture",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "source": "Nature",
+   "summary": "Nature reports that OpenAI claims its system produced a counterexample to the smooth four-dimensional Poincaré conjecture, one of topology's best-known open problems. Like any such result, the claim will need careful checking by mathematicians.",
+   "image": null,
+   "ts": 1796610600
+  },
+  {
+   "title": "Greg Brockman is reportedly OpenAI's de facto No. 2 ahead of an IPO",
+   "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8",
+   "source": "Financial Times",
+   "summary": "The FT reports that president Greg Brockman now oversees more than half of OpenAI as the company prepares for a public listing. The shift makes him effectively second in command to Sam Altman.",
+   "image": null,
+   "ts": 1796626200
+  },
+  {
+   "title": "SoftBank's credit risk hits its highest level since 2009 on OpenAI worries",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+   "source": "Bloomberg",
+   "summary": "The cost of insuring SoftBank's debt against default has climbed to a level not seen since 2009. Investors are worried about slowing revenue growth at OpenAI, in which SoftBank has made huge bets.",
+   "image": null,
+   "ts": 1796621400
+  },
+  {
+   "title": "China's Moore Threads delivers 20,000 GPUs for an AI training cluster",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+   "source": "Bloomberg",
+   "summary": "Chinese chipmaker Moore Threads has shipped 20,000 of its GPUs to build a domestic AI training cluster. It is a sign of China's push to train large models on homegrown hardware under US export limits.",
+   "image": null,
+   "ts": 1796604900
+  },
+  {
+   "title": "Apple weighs an App Store for AI agents",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+   "source": "Bloomberg",
+   "summary": "Bloomberg's Mark Gurman reports Apple has discussed a dedicated store for AI agents as part of rethinking iOS for the AI era. Such a store would give outside developers a way to distribute agents to iPhone users.",
+   "image": null,
+   "ts": 1796574000
+  },
+  {
+   "title": "UK business secretary rejects calls for a new AI law",
+   "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+   "source": "The Guardian",
+   "summary": "Jonathan Reynolds said the UK does not need new AI-specific legislation, pushing back on campaigners and some lawmakers.",
+   "image": null,
+   "ts": 1796577000
+  },
+  {
+   "title": "Only 2.9% of US consumers were paying for AI services, study finds",
+   "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/",
+   "source": "Fortune",
+   "summary": "A Harvard study found that as of April just 2.9% of US consumers paid for AI services, mostly on basic plans. The finding feeds questions about how fast consumer AI revenue can grow.",
+   "image": null,
+   "ts": 1796626800
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "summary": "Anything, which let users build apps by describing them to an AI, is closing its product about a year after reaching a $100M valuation. It is one of the first notable shake-outs in the crowded vibe-coding market.",
+   "image": null,
+   "ts": 1796616600
+  },
+  {
+   "title": "Mint Security emerges with $27M to secure AI agents",
+   "url": "https://www.calcalistech.com/ctechnews/article/rydwox2jml",
+   "source": "CTech",
+   "summary": "Startup Mint Security came out of stealth with a $27M Series A. It builds tools to monitor and control what AI agents can do inside companies.",
+   "image": null,
+   "ts": 1796624700
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.05086",
+     "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+     "authors": [
+      "Geon Yeong Park",
+      "Gayoung Lee",
+      "Jungho Lee",
+      "Minhyeok Heo",
+      "Minkyung Kwon",
+      "Hyunwook Choi",
+      "Junho Kim",
+      "Jong Chul Ye"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 103,
+     "tldr": "An AI system takes a plain-language \"what if\" about a real place in Seoul, works out where and from what height to watch it, and generates a realistic video of it from street level or from the sky.",
+     "image": null,
+     "summary_md": "## In one sentence\nSeoul World Model 2 lets you type a question like \"what would a flood on this street look like?\" and get back a realistic video of that event in the real city of Seoul, filmed from the right place and height, automatically.\n\n## Background you need\nA world model is an AI that predicts how a scene will look as time passes and as a camera moves through it. A video world model does this by generating video frames. The first Seoul World Model (SWM1) grounded this in reality: instead of inventing a city, it built videos from real street-view photos of Seoul. An agent, here, means an AI system that plans and carries out several steps on its own rather than just answering once.\n\n## The problem\nSWM1 could render long, believable drives through real Seoul streets. But it needed a human to do the hard planning. The user had to write the text prompt and draw the exact camera path. It also only worked at street level.\n\nThat is a problem for the people who would actually use such a tool. Think of city planners, emergency managers or anyone training self-driving and drone systems. They want to ask about an event, such as a fire, a flood or a parade, and see it play out. They do not want to hand-craft camera trajectories. And many events are best understood from above, not from a car window.\n\n## The idea\nSWM2 adds a planner in front of the video generator. Think of a film director scouting a real location. Given a script (\"a flood reaches this neighborhood\"), the director checks a map, decides where the action happens and how far it spreads, picks a good vantage point (a rooftop? a helicopter?), and then films. SWM2 automates that director, using real city records instead of guesswork.\n\n## How it works\n1. **Read the question and look up the city.** The system takes a natural-language query. It then pulls constraints from geospatial records, such as terrain heights and building data, to work out where the event happens and how far it could extend.\n2. **Plan the shot.** It plans a camera route and chooses an observation altitude that suits the event. A street-level event gets a ground path; a large-area event may get an aerial view.\n3. **Make a draft of key moments.** It retrieves real reference images of the location and edits them to show the event at different stages. The edits change the event region but keep the surrounding buildings and streets intact. These drafts act like storyboard frames.\n4. **Fill in the motion.** A video world model generates the movement between those storyboard states, so the event unfolds smoothly over time.\n5. **Handle the sky as well as the street.** For aerial views, the team synthesized flight videos from sparse aerial panoramas (wide photos taken from above at only a few spots). They then trained one model on both aerial and street videos. Camera motion is rescaled to a shared unit, so \"move forward\" means a consistent thing whether you are walking or flying.\n\n## Results\nThe authors compare SWM2 against its predecessor, SWM1, and against other video world models and video editing models.\n- **Street-level video quality improved.** FVD (Fréchet Video Distance, a score of how far generated videos are from real ones; lower is better) dropped by 27.3% versus SWM1. Put simply, the street videos look noticeably closer to real footage.\n- **Aerial camera control got much more accurate.** Camera error from the air fell by 65.9% versus SWM1. That means when you ask the virtual drone to follow a path, it follows it far more faithfully.\n- The authors report the best simulation performance among all the video world and editing models they tested.\n\n## Why it matters\nMost video generators make pretty clips of places that do not exist. SWM2 points toward tools that simulate believable events in places that do. That could help with disaster planning, public communication about risks, and generating rare training scenarios for autonomous cars and drones. The agentic layer also matters: it moves the work from \"expert sets every camera keyframe\" to \"anyone asks a question.\"\n\n## Caveats\nThe system is built and tested on one city, Seoul, where rich street-view and building data exist. Many cities lack such data. A generated video looks plausible, but that is not the same as a physically accurate prediction of how a flood or fire would really spread. The headline numbers compare mainly against the team's own earlier model. At the time of writing, the code and models were announced but not yet released, so outside groups cannot yet reproduce the results.\n\n## Key terms\n- **World model:** an AI that predicts how a scene changes over time and as the viewpoint moves.\n- **Agentic:** able to plan and carry out several steps on its own from a single request.\n- **Geospatial records:** map data such as terrain height and building footprints.\n- **FVD (Fréchet Video Distance):** a score of how realistic generated videos look compared with real ones; lower is better.\n- **Panorama:** a very wide photo that captures much of the surroundings from one spot.\n",
+     "abs_url": "https://arxiv.org/abs/2612.05086",
+     "pdf_url": "https://arxiv.org/pdf/2612.05086"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.03029",
+     "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+     "authors": [
+      "Shrey Shah",
+      "Rohith Kukkala"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Squeezing a language model's working memory into 4 bits breaks some models but not others, and this paper traces much of the damage to a fixed offset hidden in the model's keys that can simply be subtracted out first.",
+     "image": null,
+     "summary_md": "## In one sentence\nThis paper explains why shrinking a language model's short-term memory to 4-bit numbers works fine for some models but wrecks others, and shows a simple fix for a common cause.\n\n## Background you need\nWhen a chatbot writes a reply, it keeps a KV cache: its short-term memory of everything it has already read, stored as \"keys\" and \"values\" for each word. Keys are what the model uses to decide which earlier words to pay attention to; values hold the content it then pulls in. Quantization means storing these numbers with fewer bits, for example 4 bits instead of 16, to save memory. \"Local\" or \"affine\" quantization stores each small group of numbers using its own shared minimum and range, a bit like describing a set of heights by \"starting at 150 cm, in steps of 2 cm.\"\n\n## The problem\nFor long conversations and documents, the KV cache becomes the main memory cost of running a model. Cutting it to 4 bits would let a GPU serve longer texts or more users at once. Engineers have found that 4-bit caches work well for some models but badly hurt others, and it has not been clear why. Without knowing the cause, each new model is a gamble.\n\n## The idea\nImagine measuring the heights of children standing on a tall stage. If you record \"height above the floor\" with a coarse ruler, most of your precision is wasted on the stage height, which is the same for everyone. Tiny rounding errors can then make one child look taller than another. If you first subtract the stage, the ruler's precision goes where it matters.\n\nThe authors find the same thing in keys. Some channels (individual number slots in each key) carry a large, persistent offset. In exact math, that offset cancels out in the attention calculation. But once the numbers are rounded, the offset eats up the shared range and turns into errors that differ from position to position. Those errors shift which earlier words the model attends to.\n\n## How it works\n1. **Survey eight models.** The authors quantize the KV cache of eight language models and measure where the damage comes from. Squashing values costs little. Sensitivity to squashing keys varies widely from model to model.\n2. **Find the offset.** They trace much of the key sensitivity to per-channel offsets that share a quantization range with other numbers. In two architectures whose key projections include a bias (a built-in constant added to every key), that bias, after the rotation models apply to encode word position, made up nearly all the measured key energy in the first layer.\n3. **Subtract, then squash.** The fix is to remove the bias before quantizing and add it back afterward. This \"centering\" step repaired severe 4-bit damage in those models. For one model, StableLM, tracking how the bias changes with position worked better than removing only its average.\n4. **Ask which errors actually matter.** They test which reconstructed numbers drive changes in the model's predictions. At 4 bits, fixing only the shifted channels recovered nearly everything for Qwen2.5. At 2 bits, neighboring channels mattered too.\n\n## Results\n- Value quantization was cheap across all eight models; key quantization was where models differed.\n- Centering the key bias repaired severe 4-bit degradation in the two biased-key architectures studied.\n- A surprising finding: lower local error and closer attention patterns did not always mean better predictions. Sometimes prediction loss got worse even as those proxy measures improved.\n- A practical limit: centering fixes a channel-grouped layout, but grouping by token instead gave lower loss for 2-bit keys in every model they tested.\n\n## Why it matters\nAnyone serving long-context models cares about KV cache memory. This work turns a mysterious \"it works on model A but not B\" into a concrete diagnosis that engineers can check for. It also warns that common shortcut metrics for judging quantization can mislead.\n\n## Caveats\nThis is an analysis paper, not a new end-to-end system. The fix targets models with biased key projections, so it will not help every architecture. Most of its findings concern 4-bit and 2-bit keys on a limited set of models. The paper does not report speed or memory gains from a full serving system.\n\n## Key terms\n- **KV cache:** the stored keys and values of earlier words that the model reuses when writing each new word.\n- **Quantization:** storing numbers with fewer bits to save memory, at the cost of rounding error.\n- **Affine (local) quantization:** rounding a small group of numbers using that group's own starting point and step size.\n- **Bias:** a constant that a layer adds to every output, regardless of input.\n- **Attention logits:** the raw scores that decide how much each earlier word influences the next one.\n",
+     "abs_url": "https://arxiv.org/abs/2612.03029",
+     "pdf_url": "https://arxiv.org/pdf/2612.03029"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2612.07395",
+     "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+     "authors": [
+      "Xunhao Lai",
+      "Vito Zhang",
+      "Yufeng Yang",
+      "Weiqi Xu",
+      "Xiaoyu He",
+      "Xiaolong Li",
+      "Yanxi Wu",
+      "Haichao Zhu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 17,
+     "tldr": "MiniMax redesigned how its large model skims long documents so the shortcut fits what GPUs are good at, cutting memory per word by 4x and running the attention step up to 8x faster than its previous design.",
+     "image": null,
+     "summary_md": "## In one sentence\nMiniMax rebuilt the \"skim-reading\" part of its large language model so that it matches how GPUs actually work, making very long documents much cheaper to process.\n\n## Background you need\nAttention is the step where a language model looks back over earlier words to decide what matters for the next word. Full attention compares every word with every earlier word, which gets very expensive for long texts. Sparse attention only looks at a selected subset, usually blocks of nearby words judged most relevant. The KV cache is the model's short-term memory of everything it has read, and it grows with the length of the text.\n\n## The problem\nSparse attention looks great on paper: fewer comparisons should mean less work. In practice, GPUs often fail to deliver the savings. GPUs are fastest when they do lots of math on data they have already loaded. Picking scattered blocks forces them to fetch data from memory instead, and memory traffic becomes the bottleneck. Meanwhile, the KV cache for a book-length input can fill a GPU's memory. For a company serving a frontier model to many users, this means higher cost per request and limits on how long inputs can be.\n\n## The idea\nThink of a researcher in a huge library. A naive approach sends a runner to fetch every book that might be useful, one by one, while the researcher waits. MSA2 does three things instead. It uses a quick, rough catalog to pick which shelves matter. It sends several readers to share the same pile of books, so each trip is worth more. And it orders the next shelves two steps ahead, so the books arrive just as they are needed.\n\n## How it works\n1. **A main branch shaped for GPUs.** The main attention uses \"shared-KV multi-query attention\": many query heads (the parts that ask \"what am I looking for?\") share one set of stored keys and values. MSA2 uses more query heads and larger head sizes. This raises arithmetic intensity, meaning more math per byte loaded, which is what GPUs like. It also allows choosing smaller, more precise blocks.\n2. **A cheap index branch.** A separate scoring branch decides which blocks are worth reading. It uses low-precision matrix math and simple maximum operations, and it compresses keys with a learned pooling step (a trained way to summarize a block into a short sketch).\n3. **Look two layers ahead.** A \"two-layer lookahead\" picks blocks and starts loading their data before the layer that needs them runs. That moves indexing and loading off the critical path, so computation does not wait.\n4. **Keep memory off the GPU.** Because loading is scheduled ahead of time, the full KV cache can be offloaded to slower, larger memory during text generation and streamed in when needed.\n5. **Training and deployment tooling.** The team wrote optimized GPU kernels and a training system called MagiSparse that splits long sequences across GPUs. The design is deployed in their MiniMax-M4 model.\n\n## Results\n- **4x smaller memory per word, per layer**, compared with their previous model MiniMax-M3. In practice, the same GPU memory can hold roughly four times as much context.\n- **4.48x faster sparse attention during prefill** (reading the input prompt) and **8.00x faster during decoding** (writing the reply), measured in TFLOP/s using 8-bit floating-point numbers, compared with the first version of MiniMax Sparse Attention.\n- It runs in a production frontier-scale model, not only in a small lab prototype.\n\n## Why it matters\nLong inputs, such as whole codebases, contracts or hours of transcripts, are where many real uses of language models live. Making long-context attention cheap and fast lowers serving cost and makes longer contexts practical. The broader lesson is that efficient model design must be co-designed with hardware: a method that saves math on paper but fights the GPU will not save money.\n\n## Caveats\nThe main comparisons are against MiniMax's own previous designs, so it is harder to judge against other labs' long-context methods. Speed figures measure the attention step, not the full end-to-end response time a user sees. The design is tuned to current GPU characteristics and 8-bit math, so gains may differ on other hardware. The headline numbers are about memory and speed; answer quality on long-context tasks should be checked in the paper itself.\n\n## Key terms\n- **Attention:** the step where the model weighs earlier words to decide what comes next.\n- **Sparse attention:** attention that only looks at a chosen subset of earlier words.\n- **KV cache:** stored keys and values for every word read so far; the model's working memory.\n- **Arithmetic intensity:** how much computation is done per byte of data moved; higher suits GPUs.\n- **Prefill vs. decoding:** reading the prompt all at once vs. generating the answer one word at a time.\n",
+     "abs_url": "https://arxiv.org/abs/2612.07395",
+     "pdf_url": "https://arxiv.org/pdf/2612.07395"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2606.20128",
+     "title": "The Correctness Illusion in LLM-Generated GPU Kernels",
+     "authors": [
+      "D. Sarkar"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 0,
+     "tldr": "Benchmarks that grade AI-written GPU code test too few input sizes with loose tolerances, and a stricter tester that varies shapes and uses a high-precision reference caught every planted bug the usual check would miss.",
+     "image": "https://arxiv.org/html/2606.20128v1/x1.png",
+     "summary_md": "## In one sentence\nThis paper shows that the usual way of checking AI-written GPU code is too easy to pass, and offers a stricter tester that catches bugs the standard check lets through.\n\n## Background you need\nA GPU kernel is a small, low-level program that runs one operation, like multiplying matrices, on a graphics chip. Fast kernels are what make AI models run quickly, and language models are now being asked to write them. Benchmarks such as KernelBench, TritonBench and GEAK score these AI-written kernels for speed and correctness. A tolerance is how far an answer may differ from the reference and still count as correct, since GPU math always has tiny rounding differences.\n\n## The problem\nMost benchmarks check correctness in a quick way. They run the kernel on one input shape, with one number format, and compare against a reference using a fairly loose tolerance. A kernel can pass that test and still be wrong. For example, it might break only when an input size is just above or below the chunk size the GPU works in. The author calls this the \"correctness illusion.\" It matters because a speed leaderboard is meaningless if the fast kernels are quietly wrong, and wrong kernels can silently corrupt model outputs.\n\n## The idea\nImagine testing a new elevator by riding it once, alone, to the second floor. It works, but you have learned little. A real inspection loads it with different weights and sends it to awkward floors, including the top and bottom. The paper's \"oracle\" (an automatic judge of right and wrong) does the same for kernels: many shapes, especially awkward edge sizes, several number formats, and a very precise reference answer.\n\n## How it works\n1. **Describe each kernel's inputs.** Every kernel gets a schema naming its dimensions, for example M, K and N for a matrix multiply. A fuzzer (a tool that generates many test inputs) then picks concrete sizes, deliberately including values right at block boundaries. A fixed random seed makes runs repeatable.\n2. **Compute a gold-standard answer.** The same operation is computed on the CPU in 64-bit precision, far more precise than the GPU's, then rounded to the format being tested.\n3. **Judge strictly.** Each output is compared using tolerances set per operation and number format. The validator also flags invalid numbers (NaN and infinity) and records error statistics.\n4. **Plant bugs to test the tester.** The author wrote 24 kernels: 15 correct and 9 with planted bugs modeled on known AI mistakes. Examples include a missing factor of 0.5 in GELU, a missing square root in RMSNorm, a missing scaling factor in attention, and softmax padding filled with zero instead of negative infinity.\n5. **Make failures replayable.** Every failure saves its inputs, so anyone can rerun it and get the same verdict.\n\n## Results\n- On one RTX 3060 GPU, across about 1,440 test cases, the oracle **caught all 9 buggy kernels** and **passed all 15 correct ones**, with no false alarms.\n- Input shape matters enormously. One buggy softmax kernel failed 13 of 30 random-shape tests, 0 of 10 \"regular\" shapes, and 6 of 10 boundary shapes. It broke at a size of 3 but looked fine at 256. A one-shape benchmark could easily miss it.\n- Some bugs showed up on tiny inputs, like a softmax of shape [1,1,3] in 16-bit format.\n- On an extended set of 26 kernels across five GPU types (RTX 3060, A10, A100, L40S and H100), the verdicts were identical: 10 of 10 hidden bugs caught and 16 of 16 correct kernels passed.\n\n## Why it matters\nLabs and startups increasingly use AI agents to write and tune GPU code, often judged by these benchmarks. A stricter, reproducible correctness check helps make sure reported speedups are real. The edge-shape idea is cheap to adopt and could be added to existing benchmarks.\n\n## Caveats\nThe buggy kernels were written by the author to mimic AI mistakes, not collected from real model outputs. So the paper shows which bug types the usual test misses, not how often real models make them. The tolerances are fixed in advance and not validated here. Testing of memory layouts and the bfloat16 format is limited. The study is small, with about two dozen kernels.\n\n## Key terms\n- **GPU kernel:** a small program that runs one operation on a graphics chip.\n- **Tolerance:** the allowed difference between an answer and the reference.\n- **Oracle:** an automatic judge that decides whether an output is correct.\n- **Fuzzing:** testing by generating many varied, often unusual, inputs.\n- **Block boundary:** the size where data stops fitting neatly into the chunks a GPU processes, a common source of bugs.\n",
+     "abs_url": "https://arxiv.org/abs/2606.20128",
+     "pdf_url": "https://arxiv.org/pdf/2606.20128"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.03411",
+     "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+     "authors": [
+      "Chuanrui Zhang",
+      "Duomin Wang",
+      "Zaijia Yang",
+      "Lu Shi",
+      "Daquan Zhou",
+      "Ruihua Zhang",
+      "Ziwei Wang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 47,
+     "tldr": "A coding agent builds everyday objects for robot simulators part by part, giving each part the right physics, and keeps a shared notebook of fixes so every new object it builds is more stable than the last.",
+     "image": null,
+     "summary_md": "## In one sentence\nUSDCraft v2 is a coding agent that builds realistic everyday objects for robot training simulators, and it gets better at this with every object because it remembers how it fixed past failures.\n\n## Background you need\nRobots are often trained in simulation, a virtual world with physics, because it is cheaper and safer than practicing in the real world. To learn useful skills, a robot needs realistic objects to handle: a towel, a backpack, a spray bottle. Many objects mix different materials. A backpack has stiff buckles, floppy fabric and stretchy straps. A physics solver is the engine that computes how each part moves, bends and collides.\n\n## The problem\nBuilding good simulation objects is slow, expert work. Existing automatic generators tend to treat a whole object with one kind of physics, so a fabric bag behaves like a rigid box. Even when the physics type is right, the simulation can blow up: parts jitter, pass through each other or fly apart. Earlier repair methods fixed each object one at a time. The lessons were then thrown away, so the next object hit the same problems. For teams training robots, that means hours of manual tuning and unreliable training data.\n\n## The idea\nPicture a workshop apprentice who keeps a shared notebook. Every time a build fails and they figure out why, they write down the rule: \"thin plastic needs a softer setting,\" \"this hinge needs a gap.\" The next build starts from that notebook. USDCraft v2 turns object building into writing a program, and every fix goes into a shared \"harness\" (the agent's reusable toolkit of rules and checks) that helps all future objects.\n\n## How it works\n1. **Write the object as a program.** The coding agent writes an executable \"part program.\" Each part is given a physics type: a rigid body (solid, like a buckle), a rod (like a cord), a shell (thin and bendy, like cloth) or a volume (soft and squishy, like a foam pad). Parts are joined by couplings, the connections between them.\n2. **Set physics settings from rules.** Stability rules choose each part's solver settings based on its material and shape, so the simulation is less likely to explode.\n3. **Check edits without simulating.** Quick checks validate each change before any expensive simulation runs, catching obvious mistakes early.\n4. **Test with everyday actions.** Objects are tested inside the simulator under a library of everyday actions, such as lifting, folding or pressing, to make sure they stay stable and work as intended.\n5. **Learn from failures.** When a test fails, the fix improves the shared rules, checks and tests, so the whole loop improves over time rather than one object at a time.\n\n## Results\nThe authors introduce DailyAct, a benchmark that tests whether objects stay stable and function properly under everyday actions. They report that USDCraft v2 produces more stable and more functional objects than earlier generators. Robot policies trained on its deformable (bendable) objects transferred to a real robot. The self-improving loop also worked for deformable objects and liquids. Improvements the agent learned carried over to objects it had not seen before. The team also released a dataset of objects, USDCraft-Daily-10K. Exact scores are reported in the paper.\n\n## Why it matters\nSimulation is only as useful as the objects in it. Robots trained only on rigid boxes struggle with the soft, floppy and mixed-material things found in homes. A tool that can mass-produce stable, physically varied objects could make household robot training cheaper and more realistic. The \"shared notebook\" design is also a general lesson for AI agents: storing fixes in a reusable toolkit lets progress compound.\n\n## Caveats\nSimulated physics is still an approximation, so behavior in the real world can differ, especially for liquids and very soft materials. The benchmark was created by the same team. The approach depends on a capable coding agent, which adds cost. Real-robot transfer was shown for policies trained on its deformable objects, but broader real-world testing across many tasks remains to be done.\n\n## Key terms\n- **Simulation:** a virtual world with physics where robots can practice safely.\n- **Physics solver:** the engine that calculates how objects move, bend and collide.\n- **Deformable object:** something that bends or squishes, like cloth or foam.\n- **Harness:** the agent's shared, reusable set of rules, checks and tests.\n- **Sim-to-real transfer:** a skill learned in simulation that still works on a real robot.\n",
+     "abs_url": "https://arxiv.org/abs/2612.03411",
+     "pdf_url": "https://arxiv.org/pdf/2612.03411"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.07890",
+     "title": "CodeV: Taming Video Generation via Agentic Coding",
+     "authors": [
+      "Longbin Ji",
+      "Wenxue Li",
+      "Kaifei Wang",
+      "Yujia Zhang",
+      "Jiaqi Xu",
+      "Songlian Li",
+      "Xiaodi Li",
+      "Le Wang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 12,
+     "tldr": "Instead of asking a video model to get precise motion right by itself, CodeV has a team of AI agents first write code that renders a simple 3D sketch of the scene, then uses that sketch to steer a photorealistic video generator.",
+     "image": null,
+     "summary_md": "## In one sentence\nCodeV makes AI-generated videos follow detailed instructions by first having language-model agents write code for a rough moving sketch of the scene, then turning that sketch into a realistic video.\n\n## Background you need\nText-to-video models create video clips from a written description. They use diffusion, a process that starts from random noise and gradually cleans it up into frames. These models look impressive but are weak at precise instructions, like \"the ball rolls left, then the camera pans up, then the light turns red.\" An agent here is a language model that plans steps and writes and runs code to reach a goal. A proxy is a simple stand-in: a basic 3D render with plain shapes that shows where things are and how they move.\n\n## The problem\nPeople who need video for ads, education, previews or simulation often care about specifics: which object moves where, when the camera turns, and how the scene changes. Today's video generators tend to ignore or mix up such constraints, especially when several happen at once. Users end up re-rolling generations again and again, which wastes time and computing cost. Existing tests also rarely check these combined constraints together.\n\n## The idea\nThink of how an animated film is made. First, a layout artist builds a crude 3D blockout: grey boxes moving along exact paths with a planned camera. Only after that is approved do the painters add realistic detail. CodeV copies this split. Code is precise about positions and timing, which video models are bad at. Diffusion is good at realistic looks, which code is bad at. Each does the part it is good at.\n\n## How it works\n1. **A team of agents plans the scene.** A \"hierarchical agent orchestration\" splits the job across specialists. One interprets the constraints in the request. One plans space and time. One models the motion. One writes the code.\n2. **Code renders a proxy video.** The written code produces a simple moving 3D sketch of the scene, with objects, motion and camera path.\n3. **Check by running, then fix.** \"Constraint-aware adaptive refinement\" executes the code and checks whether the result meets the requested constraints. If not, the agents revise it, over several rounds.\n4. **Turn the sketch into a real-looking video.** A \"generalized proxy renderer,\" a diffusion video model, takes the proxy and produces a photorealistic clip that follows it. It is trained to handle proxies from very rough to quite detailed, and to stay aligned with both the proxy and the text prompt.\n5. **Measure it properly.** The authors also built CodeVid-Bench, a test set where action, camera and scene-change constraints are tangled together.\n\n## Results\nOn CodeVid-Bench, the authors report that CodeV clearly outperforms the strongest open-source video generators. They also report it performs comparably to leading closed-source commercial models. The gains are on three fronts: satisfying the requested constraints, motion quality, and keeping the scene's state consistent over time. The exact scores are in the paper's tables.\n\n## Why it matters\nPrecise control is what turns video generation from a toy into a production tool. Splitting \"what happens\" (code) from \"how it looks\" (diffusion) makes edits easier too: change one number in the code to move an object, rather than rewriting a prompt and hoping. It also shows a broader pattern: language models are often more reliable when they write programs than when they produce the final output directly.\n\n## Caveats\nThe system has several moving parts, including multiple agents, repeated code runs and a large video model, so it is likely slower and more costly than a single generation. Scenes that are hard to describe in code, like crowds, fluids or subtle facial acting, may not suit the proxy approach. The main benchmark was created by the same authors. The comparison with closed models is described as \"comparable,\" not better.\n\n## Key terms\n- **Diffusion model:** a generator that turns random noise into images or video by removing noise step by step.\n- **Agent:** a language model that plans, writes and runs code to reach a goal.\n- **Proxy:** a simple 3D sketch with plain shapes that shows layout, motion and camera.\n- **Constraint:** a specific requirement in the request, such as an object's path or a camera move.\n- **Benchmark:** a standard test set used to compare methods.\n",
+     "abs_url": "https://arxiv.org/abs/2612.07890",
+     "pdf_url": "https://arxiv.org/pdf/2612.07890"
+    }
+   ]
+  }
+ ]
+}
