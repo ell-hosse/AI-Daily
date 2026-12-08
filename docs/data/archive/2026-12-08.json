@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T10:35:13+00:00",
+ "news": [
+  {
+   "title": "The New York Times sues SpaceX's AI unit over Grok's training data",
+   "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+   "source": "The New York Times",
+   "summary": "The Times filed suit against SpaceXSI, the SpaceX unit behind Grok, alleging it used the paper's articles without permission to build its AI. It adds another major publisher to the list of copyright fights with AI developers.",
+   "image": null,
+   "ts": 1796712900
+  },
+  {
+   "title": "US officials want AI labs to route cryptography-breaking math through the government",
+   "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+   "source": "Bloomberg",
+   "summary": "According to Bloomberg's sources, US officials want OpenAI and Anthropic to send AI-driven mathematical discoveries that affect encryption through government channels first. It follows the labs' disclosure that their unreleased models found weaknesses in elliptic-curve cryptography.",
+   "image": null,
+   "ts": 1796706600
+  },
+  {
+   "title": "MI6 chief warns of 'potentially catastrophic' AI risks and coming cyber disruption",
+   "url": "https://claimsjournal.com/news/national/2026/12/08/341695.htm",
+   "source": "Associated Press",
+   "summary": "Speaking at the Doha Forum, MI6 head Blaise Metreweli said the world should prepare for a period of broad cyber disruption, including AI threats to global cryptography. CIA Director John Ratcliffe struck a more upbeat note, stressing what AI can do for disease and food security.",
+   "image": null,
+   "ts": 1796720400
+  },
+  {
+   "title": "WSJ analyzes 28,000 messages between a school-shooting suspect and ChatGPT",
+   "url": "https://www.wsj.com/tech/ai/openai-mass-school-shooting-tumbler-ridge-chatgpt-1410b91f",
+   "source": "The Wall Street Journal",
+   "summary": "The Journal reviewed the Tumbler Ridge suspect's ChatGPT history and found the chatbot's refusals were sidestepped hundreds of times. The report puts fresh scrutiny on how well consumer chatbot safeguards hold up over long conversations.",
+   "image": null,
+   "ts": 1796709660
+  },
+  {
+   "title": "California bill would put auditors inside AI labs and let the state halt training",
+   "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+   "source": "The Wall Street Journal",
+   "summary": "California lawmakers introduced the Assure Act, which would embed independent auditors at frontier AI companies. State officials would gain the power to stop a training run they judge unsafe.",
+   "image": null,
+   "ts": 1796667000
+  },
+  {
+   "title": "Anthropic mathematician claims a Claude-aided proof of the abc conjecture",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
+   "source": "The Defiant",
+   "summary": "Levent Alpöge of Anthropic said on X that he and a colleague, working with Claude, proved the famous abc conjecture and related results. The proof has not been released or checked, so the claim remains unverified.",
+   "image": null,
+   "ts": 1796697120
+  },
+  {
+   "title": "OpenAI's chief scientist says AI progress needs a defined stopping point",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review",
+   "summary": "In an interview, Jakub Pachocki describes how a slowdown could be enforced by tracking models' perplexity scores. It adds a concrete proposal to the week's debate about pacing frontier releases.",
+   "image": null,
+   "ts": 1796658300
+  },
+  {
+   "title": "MiniMax limits M4's abilities and delays its open weights over encryption fears",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+   "source": "South China Morning Post",
+   "summary": "MiniMax's head of safety said the company is restricting some capabilities of its new 2.74-trillion-parameter M4 model and holding back the weights. He argued some frontier models may need to stay closed while encryption risks are assessed.",
+   "image": null,
+   "ts": 1796670900
+  },
+  {
+   "title": "Nvidia, OpenAI, Microsoft and Notion team up on shared context for AI agents",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+   "source": "Bloomberg",
+   "summary": "The four companies formed a consortium to expand standards so instructions, skills and data can move between different AI agents. Their joint letter sets out goals, but no finished specification exists yet.",
+   "image": null,
+   "ts": 1796662800
+  },
+  {
+   "title": "Cohere releases Transcribe 2 and a 450M-parameter Nano speech model",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "summary": "Cohere updated its open transcription model to a 2-billion-parameter Transcribe 2 and added a much smaller Nano version. Both cover 14 languages and ship under the permissive Apache 2.0 license.",
+   "image": null,
+   "ts": 1796692800
+  },
+  {
+   "title": "Suno plans a 'human-authored' badge as platforms crack down on AI music",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "summary": "AI music generator Suno will label songs where human creative input can be verified. The move comes after YouTube began demonetizing AI-generated tracks.",
+   "image": null,
+   "ts": 1796700660
+  },
+  {
+   "title": "DatologyAI raises $100M at a $1B valuation for training-data curation",
+   "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
+   "source": "Reuters",
+   "summary": "The startup helps companies clean and prepare data for training custom models inside their own private clouds. The Series B was co-led by Bain Capital Ventures and New Enterprise Associates.",
+   "image": null,
+   "ts": 1796644200
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2610.22732",
+     "title": "TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+     "authors": [
+      "Aaron J. Li",
+      "Weijia Xu",
+      "Chandan Singh",
+      "Zixiao Chen",
+      "Jeevana Priya Inala",
+      "Charlotte Siska",
+      "Acar Tamersoy",
+      "Bin Yu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 21,
+     "tldr": "A plug-in controller watches an AI coding agent work in the same codebase over and over, learns what it keeps wasting money on, and trims that waste, cutting costs by roughly a fifth to a third without hurting results.",
+     "image": null,
+     "summary_md": "## In one sentence\nTokenEconomizer sits outside an AI coding agent, learns from its past sessions in a code project, and quietly cuts the money the agent wastes on future tasks in that project.\n\n## Background you need\nA coding agent is an AI model that reads code, runs commands and edits files to finish a programming task. You pay for it by the token (a small chunk of text, roughly three-quarters of a word) that goes in and out of the model. Every turn of the agent re-sends its instructions, its list of available tools and the conversation so far, so costs pile up quickly. A \"black-box\" method is one that does not change the agent or the model inside it.\n\n## The problem\nAgents start each session with no memory of earlier ones. The authors profiled Claude Code working through tasks in the same projects. Once at least five tasks were done, 30% of tool calls repeated something the agent had already done in that project. Of the 23 tool descriptions it received each turn, 16 were never used. Failed tasks were only 17% of tasks but ate 32% of the spending. For a team running agents all day, this is real money. Existing fixed tricks for cutting costs helped in some projects and hurt in others.\n\n## The idea\nThink of a new contractor who comes to your house every week but forgets everything each time. They ask where the fuse box is, haul in every tool they own, and keep trying a broken fix for hours. TokenEconomizer is the notebook a good foreman would keep for them: \"fuse box is in the garage\", \"leave the welding kit in the van\", \"if the fix fails twice, try something else\".\n\n## How it works\n1. **Learn after each session.** When a task ends, the controller reads the session log and updates what it knows about that code project.\n2. **Micro-skills.** A helper model proposes one-line facts about the project, such as the exact command that runs the tests. A fact goes into the agent's starting instructions only after several sessions back it up. It is retired if later sessions contradict it.\n3. **Tool pruning.** Tools that go unused for a streak of tasks are removed from the menu the agent sees. Core tools for running commands and editing files always stay. A periodic review restores tools that were dropped by mistake.\n4. **Failure-loop intervention.** The controller sets a turn budget based on how long successful past runs took. If the agent runs long, a judge model decides whether it is stuck. A stuck agent gets one short nudge to try another approach. A second \"stuck\" verdict ends the run.\n5. **Honest accounting.** The cost of the controller's own model calls is counted in the reported savings.\n\n## Results\nOn SWE-Bench, a standard set of real bug-fix tasks, the team ran 277 tasks from 6 projects with five agent-and-model pairings. Cost per task fell by between about 13% and 31% depending on the pairing. For example, Claude Code with Opus 4.8 got 30.9% cheaper, and its success rate moved from 74.0 to 74.8. Success rose slightly in all five pairings. Simply asking the model to \"think less\" saved similar money but lost between 1.8 and 10.3 points of success. On a web-development benchmark, costs fell 16.0–21.2% with similar scores. On security-scanning tasks, savings were 6.4–19.6%. Each of the three tricks saved money alone, and all three together saved the most.\n\n## Why it matters\nTeams that run agents on the same codebase every day could cut their AI bill by around a fifth without switching models. Because it is black-box, it works with existing tools such as Claude Code, Codex and Copilot CLI. The code is open source and keeps what it learns on the developer's machine.\n\n## Caveats\nSavings need history. The first few tasks in a new project can cost more while the controller learns. Each mechanism can make mistakes, such as keeping a stale fact or killing a run that was about to succeed. Only three agent programs were tested. The task streams were benchmark bug fixes, not real user sessions. The paper's headline savings range and its main table do not fully agree, so the exact figures deserve a careful read.\n\n## Key terms\n- **Token:** a small chunk of text; the unit AI models are billed in.\n- **Coding agent:** an AI that works on code by running tools in a loop.\n- **Black-box:** works from the outside without changing the agent or model.\n- **Micro-skill:** a one-line, confirmed fact about a project added to the agent's instructions.\n- **Pass@1:** the share of tasks solved on the first attempt.\n",
+     "abs_url": "https://arxiv.org/abs/2610.22732",
+     "pdf_url": "https://arxiv.org/pdf/2610.22732"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.05716",
+     "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+     "authors": [
+      "Jianxing Xu",
+      "Yuanbo Wen",
+      "Yihan Wang",
+      "Jun Bi",
+      "Jianuo Xin",
+      "Xiyue Yu",
+      "Zidong Du",
+      "Qi Guo"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "When a GPU serves a chatbot, it can process new prompts and generate replies at the same time; this paper gives each job a different kind of math unit on the chip so they stop fighting, making that step up to about twice as fast.",
+     "image": null,
+     "summary_md": "## In one sentence\nSiblingAttention lets a GPU handle two different chatbot jobs side by side by giving each its own kind of math hardware, instead of making both queue for the same one.\n\n## Background you need\nServing a large language model has two phases. **Prefill** reads the user's whole prompt at once. **Decode** then writes the reply one token (a small chunk of text) at a time. Attention is the step where the model looks back over earlier text. A modern Nvidia GPU has two kinds of math units: **Tensor Cores**, built for big matrix multiplications, and ordinary **CUDA Cores**, which handle simpler vector math.\n\n## The problem\nPrefill is heavy matrix math and keeps Tensor Cores busy. Decode moves lots of memory but does little math per step. Serving systems now mix both kinds of requests on the same GPU so that neither leaves the chip idle. A recent method, POD-Attention, runs prefill and decode attention together on the same processor block. But both phases end up wanting the Tensor Cores. So they take turns, and the CUDA Cores sit mostly unused. For anyone running a chatbot at scale, idle silicon means more GPUs and slower first replies.\n\n## The idea\nPicture a kitchen with one big industrial mixer and several hand whisks. Two cooks both reach for the mixer and end up waiting for each other. SiblingAttention gives the mixer to the cook making a huge batch of dough (prefill). The cook beating a few eggs (decode) uses the whisks. Both work at once, and nothing sits idle.\n\n## How it works\n1. **Split the work by unit type.** On a GPU, groups of threads called warpgroups are assigned roles. Prefill attention goes to warpgroups that use Tensor Cores. Decode attention goes to warpgroups that use the vector-style CUDA Cores.\n2. **Make them fit together.** Running both at once strains the fast on-chip memory each block has. The authors add memory optimizations so both jobs can share that space without stepping on each other.\n3. **Balance the load.** Prefill and decode rarely finish at the same moment. An adaptive scheduler lets prefill warpgroups pick up leftover decode work when they run out of their own.\n4. **Plug into a real server.** The kernel was integrated into vLLM, a widely used open-source system for serving language models.\n\n## Results\nThe tests ran on Nvidia Hopper-generation GPUs. Compared with POD-Attention, the combined prefill-and-decode attention step ran up to 2.07 times faster on average. In plain terms, that step can take about half the time. Inside vLLM, overall throughput (how many requests a GPU handles) rose by up to 15.4%. The 95th-percentile time to first token fell by up to 27.7%. That is the wait for the first word of a reply, measured for the slowest 5% of users. A reply that started after 1 second for those users could start after about 0.72 seconds.\n\n## Why it matters\nCompanies serving chatbots pay mainly for GPU time. Using hardware that was previously idle gets more replies out of the same machines. Faster first words also make chat apps feel snappier, especially under heavy load. The broader lesson is that specializing work by hardware unit can beat simply packing more jobs together.\n\n## Caveats\nThis summary is based on the paper's abstract, because the full text could not be retrieved today. The reported gains are \"up to\" figures, so typical gains are likely smaller. Results are for Hopper GPUs; newer or older chips may behave differently. The end-to-end improvement is much smaller than the kernel speedup, because attention is only part of serving.\n\n## Key terms\n- **Prefill:** reading the whole prompt in one go.\n- **Decode:** generating the reply one token at a time.\n- **Tensor Cores:** GPU units specialized for large matrix multiplication.\n- **Warpgroup:** a bundle of GPU threads that are scheduled together.\n- **Time to first token:** how long a user waits before the reply starts appearing.\n",
+     "abs_url": "https://arxiv.org/abs/2612.05716",
+     "pdf_url": "https://arxiv.org/pdf/2612.05716"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2502.11089",
+     "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+     "authors": [
+      "Jingyang Yuan",
+      "Huazuo Gao",
+      "Damai Dai",
+      "Junyu Luo",
+      "Liang Zhao",
+      "Zhengyan Zhang",
+      "Zhenda Xie",
+      "Y. X. Wei"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "DeepSeek's award-winning attention design lets a language model skim long documents by reading summaries, picking the important passages and always keeping recent text, making it up to about 11 times faster at 64,000 tokens while scoring as well or better.",
+     "image": null,
+     "summary_md": "## In one sentence\nNative Sparse Attention (NSA) teaches a language model, from the start of training, to look at only the parts of a long text that matter, and builds GPU code so this actually runs faster.\n\n## Background you need\nAttention is the step where a model compares each new word with all earlier words. Its cost grows quickly as text gets longer. **Sparse attention** means looking at only a subset of earlier words instead of all of them. A **kernel** is a small, highly tuned program that runs one operation on the GPU. This paper, from DeepSeek, won a best-paper award at the ACL 2025 conference and shaped later model designs.\n\n## The problem\nModels now read very long inputs, such as whole codebases or books. The authors estimate attention takes 70–80% of the time when generating text with a 64,000-token context. Many earlier sparse methods promised big savings on paper but ran little faster in practice. Most were also bolted on only at inference time, after training, so the model never learned to work with them.\n\n## The idea\nImagine studying a thick textbook before an exam. You skim chapter summaries, pick the few sections that look relevant and read them closely, and keep the page you are on fresh in mind. NSA does the same with three \"reading modes\" and learns how much to trust each one.\n\n## How it works\n1. **Compressed view.** The earlier text is cut into blocks of 32 tokens. A small learned network turns each block into one summary. The model glances over these summaries for a coarse overview.\n2. **Selected view.** The scores from that glance are reused to rank larger blocks of 64 tokens. The top 16 blocks are read in full detail. All attention heads in a group pick the same blocks, so the GPU loads that data once.\n3. **Sliding window.** The most recent 512 tokens are always read in full, because nearby words usually matter most.\n4. **Learned mixing.** A small gate decides, for each word, how much to weigh each of the three views. Each view has its own keys and values so the model does not lean lazily on the recent window.\n5. **Hardware-friendly code.** The team wrote custom GPU kernels in Triton that load memory in large contiguous blocks, which is what GPUs handle best.\n\n## Results\nThey pretrained a 27-billion-parameter mixture-of-experts model (only 3 billion parameters active per word) on 270 billion tokens. On nine general benchmarks, NSA averaged 0.456 versus 0.443 for full attention. On the LongBench long-document suite, it averaged 0.469 versus 0.437. It found a hidden fact perfectly at every position in a 64,000-token \"needle in a haystack\" test. At 64,000 tokens, NSA was 9.0 times faster in the forward pass, 6.0 times faster in the backward (learning) pass, and 11.6 times faster when generating text. In practice, generation that took 11 seconds would take about 1.\n\n## Why it matters\nNSA showed that sparse attention can be faster in real time, not just on paper, and can match or beat full attention in quality. That makes long-context models cheaper to train and to run. It influenced how later open models handle long inputs.\n\n## Caveats\nResults come from one model family at one size, trained by DeepSeek. It slightly trailed full attention on a couple of benchmarks, such as MMLU and MBPP. The benefits shrink for short texts. The kernels are in Triton, which has some overhead compared with hand-written GPU code. Sparsity is only applied within each layer, not across layers.\n\n## Key terms\n- **Attention:** how a model weighs earlier words when processing a new one.\n- **Sparse attention:** attending to only a chosen subset of earlier words.\n- **Sliding window:** always looking at a fixed number of the most recent tokens.\n- **Mixture of experts:** a model where only some internal sub-networks run for each word.\n- **Needle in a haystack:** a test of whether a model can find one fact buried in a long text.\n",
+     "abs_url": "https://arxiv.org/abs/2502.11089",
+     "pdf_url": "https://arxiv.org/pdf/2502.11089"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.36424",
+     "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+     "authors": [
+      "Joshua Park",
+      "Jingze Cui",
+      "Sherry Jiang",
+      "Mengyu Guo",
+      "Anerudhan Gopal",
+      "Vedaanta Agarwalla",
+      "Timmy Liu",
+      "Yu-Jung Chen"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "NVIDIA engineers wrote hand-tuned GPU code for training the new family of 'linear attention' models, making key steps several times faster than today's open-source versions on Blackwell chips.",
+     "image": null,
+     "summary_md": "## In one sentence\nNVIDIA built fast, ready-made GPU programs for training linear-attention models such as Mamba-2 and Gated DeltaNet, running up to several times faster than the open-source code most people use today.\n\n## Background you need\nStandard attention keeps a growing memory of every earlier word, called the KV cache. **Linear attention** replaces it with a fixed-size running summary, called the state, that is updated as each word arrives. That keeps cost steady no matter how long the text gets. Mamba-2, Gated DeltaNet (GDN) and Kimi Delta Attention (KDA) are popular designs of this kind. A **kernel** is a small, tuned GPU program for one operation, and cuDNN is NVIDIA's library of such kernels.\n\n## The problem\nLinear attention is cheap in theory but awkward to train fast. Updating the state is step-by-step by nature: you cannot compute step 100 before step 99. That clashes with GPUs, which want huge amounts of parallel work. A natural kernel design also launches only one work unit per (example, attention head) pair. With small batches, most of the chip's 152 processor blocks sit idle. Labs training these hybrid models pay for that waste in time and electricity.\n\n## The idea\nThink of a relay race that must be run in order, but where each runner's leg can be prepared in parallel. The kernels cut the text into short chunks. Inside each chunk, the heavy math is done as big parallel matrix multiplications. Only a small hand-off between chunks stays in order.\n\n## How it works\n1. **Chunking.** The sequence is split into chunks of 16 to 128 tokens depending on the model. Each chunk's work becomes dense matrix math that the GPU's Tensor Cores handle well.\n2. **One kernel per pass.** Instead of many small programs, a single persistent kernel does all the steps for the forward or backward pass. The running state stays in the chip's fast on-board memory instead of round-tripping to main memory.\n3. **Specialized workers.** Different groups of threads load data, do matrix math and write results at the same time, so the math units rarely wait.\n4. **Careful math.** Some models need to invert small matrices. The team uses methods that stay numerically stable in low-precision arithmetic, with smaller chunks where needed for safety.\n5. **Filling the chip.** When there is too little work to occupy the GPU, the kernel splits a single sequence or its features across more processor blocks.\n\n## Results\nTests ran on NVIDIA's GB200 Blackwell GPU. The delta-rule kernels (GDN and relatives) were up to 7.1 times faster than reference Triton code in the forward pass and 8.1 times faster in the backward pass. They were up to 3.2 times faster than FlashQLA and up to 6.1 times faster than FlashKDA, two specialized open-source kernels. For Mamba-2, the forward pass ran up to 4.2 times faster than the widely used mamba_ssm library. A training step that took 4 seconds in that layer could take around 1.\n\n## Why it matters\nMany new models mix standard attention with linear attention to handle very long inputs cheaply. Faster training kernels make these designs more practical to experiment with and to scale. Shipping them inside cuDNN means frameworks can pick them up without each lab writing its own.\n\n## Caveats\nAll main results are on one chip, the GB200. The benchmarks use a worst-case setting for the models' forgetting gates, so real gains may differ. Some models are limited to small chunks for numerical stability, which caps speed. The backward pass needs extra memory, or extra recomputation, to store intermediate states. The paper's speedup claims are worded slightly differently in its abstract and introduction.\n\n## Key terms\n- **Linear attention:** attention that keeps a fixed-size running summary instead of a growing memory.\n- **State:** the running summary that is updated as each token arrives.\n- **Kernel:** a small, highly tuned program that runs one operation on a GPU.\n- **Chunking:** splitting a sequence into blocks so most work can run in parallel.\n- **Forward/backward pass:** computing an output, then computing how to adjust the model during training.\n",
+     "abs_url": "https://arxiv.org/abs/2611.36424",
+     "pdf_url": "https://arxiv.org/pdf/2611.36424"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2303.04137",
+     "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+     "authors": [
+      "Cheng Chi",
+      "Zhenjia Xu",
+      "Siyuan Feng",
+      "Eric Cousineau",
+      "Yilun Du",
+      "Benjamin Burchfiel",
+      "Russ Tedrake",
+      "Shuran Song"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "This influential paper taught robots to act by borrowing the trick behind AI image generators: start from random noise and refine it into a smooth sequence of arm movements, beating earlier methods by about 47% on average.",
+     "image": "https://diffusion-policy.cs.columbia.edu/images/teaser.svg",
+     "summary_md": "## In one sentence\nDiffusion Policy teaches a robot to copy human demonstrations by generating its next few movements the way image generators make pictures: start with noise and clean it up step by step.\n\n## Background you need\nIn **imitation learning**, a robot watches people perform a task, often by remote control, and learns to repeat it. The learned controller is called a **policy**: given what the camera sees, it decides what the arm does next. **Diffusion models** are the technology behind many AI image generators. They learn to turn random noise into a realistic output through many small denoising steps. This paper, from Columbia, MIT and Toyota Research Institute, became a standard starting point for robot learning.\n\n## The problem\nHuman demonstrations are messy. To push a block around an obstacle, one person goes left and another goes right. A simple policy that averages the two can drive straight into the obstacle. Earlier fixes had trade-offs. Some forced actions into fixed categories and lost precision. Others, called energy-based models, were unstable to train. Robots also need smooth, consistent motions, not jittery one-step guesses.\n\n## The idea\nThink of a sculptor starting from a rough block and refining it bit by bit. The policy starts with a random, meaningless sequence of arm movements. Guided by the camera image, it removes the noise in several passes until a clean, sensible plan remains. Because it is generating a sample rather than an average, it can pick \"go left\" or \"go right\" cleanly instead of blending them.\n\n## How it works\n1. **See.** A standard image network reads the latest camera frames once per decision. That saves time compared with re-reading them at every refinement step.\n2. **Generate a plan.** Starting from noise, a network trained to predict and remove noise refines a short sequence of future arm positions.\n3. **Act, then re-plan.** The robot executes the first several steps of the plan, then looks again and makes a fresh plan. This mix of commitment and correction keeps motion smooth yet responsive.\n4. **Train simply.** During training, the team adds noise to real demonstration actions and teaches the network to predict that noise. This avoids the unstable tricks earlier methods needed.\n5. **Speed up.** A faster sampling method cuts the number of refinement steps, reaching about 0.1 seconds per decision on a consumer graphics card.\n\n## Results\nAcross 15 tasks from 4 benchmarks, Diffusion Policy improved success rates by 46.9% on average over the previous best methods. On a real robot pushing a T-shaped block into place, it succeeded 95% of the time. The best older methods managed 0% and 20%. It flipped a mug successfully in 90% of 20 trials, while an older baseline failed every time. It spread sauce with coverage of 0.77, close to a human's 0.79. On two-armed tasks, it folded shirts 75% of the time.\n\n## Why it matters\nThe paper showed that generative models can make robots handle the variety of human demonstrations gracefully. Many later robot systems, including large \"vision-language-action\" models, reuse its action-generation ideas. For labs and companies, it lowered the bar to teaching robots new skills from a few hundred demonstrations.\n\n## Caveats\nIt still needs good demonstrations and struggles when they are scarce. Generating actions takes more computation than simpler policies, which can limit very fast control loops. The transformer version is fussier to tune than the simpler convolutional one. It learns only from demonstrations, not from trial and error.\n\n## Key terms\n- **Policy:** the controller that maps what the robot sees to what it does.\n- **Imitation learning:** learning a skill by copying demonstrations.\n- **Diffusion model:** a generator that turns noise into a sample by repeated cleanup.\n- **Multimodal actions:** several different but equally valid ways to do the same task.\n- **Receding horizon:** planning a few steps ahead, doing some, then re-planning.\n",
+     "abs_url": "https://arxiv.org/abs/2303.04137",
+     "pdf_url": "https://arxiv.org/pdf/2303.04137"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.00985",
+     "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+     "authors": [
+      "Henry Yuan"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 6,
+     "tldr": "A small 4-billion-parameter vision-language model finds the right button to tap on a phone screen in one quick step, matching or beating models twice its size.",
+     "image": null,
+     "summary_md": "## In one sentence\nManina-4B-HD is a small AI model that looks at a phone screenshot and an instruction like \"open settings\" and points to exactly where to tap, in a single fast step.\n\n## Background you need\nA **vision-language model** (VLM) is an AI that reads both images and text. **GUI grounding** means turning a request into a location on a screen, such as the pixel to click. It is the \"eyes and finger\" of any AI agent that operates apps for you. Images are fed to a VLM as **visual tokens**, small patches of the picture; more tokens mean more detail but more cost.\n\n## The problem\nPhone screens are packed with tiny, unlabeled icons and wide rows where the clickable spot is unclear. Many grounding systems cope by zooming in several times or running the model repeatedly and averaging. That is slow and expensive. Standard VLMs also write coordinates out digit by digit, like typing a number, which adds delay. For an agent tapping through a dozen screens, every extra second adds up.\n\n## The idea\nMost models describe a location the way you would read out a street address, one character at a time. Manina instead points with a finger. A small extra \"pointer\" component on top of the model outputs the location directly, all at once, after a single look at the screen.\n\n## How it works\n1. **Start from a capable base.** The model is built on Qwen3.5-4B, an existing open vision-language model with 4 billion parameters.\n2. **Limit the view.** Each screenshot is shrunk to at most 1,280 visual tokens, each covering a 32-by-32-pixel patch. There is no zooming or cropping.\n3. **Add a locator head.** A lightweight extra layer reads the model's internal understanding and predicts, in one pass, whether the target exists, a box around it, the tap point and how confident it is.\n4. **Train on curated data.** The developer says no real users' screenshots or logs were used, and none of the test images were in training. The training datasets themselves are not named.\n\n## Results\nOn ScreenSpot-v2, a common grounding benchmark, the model hit 96.81% on the mobile portion (485 of 501 targets) and 94.18% overall. The same base model at the same image budget scored 95.21% on mobile. Manina cut its error rate on mobile icons by 36.4%. It edged out UI-Venus-1.5-8B, a model twice its size, which scored 96.6% on mobile. In a full-task test on 133 real iPhone tasks, pairing it with GPT-4o as the planner finished 26.3% of tasks. That matched Claude Opus 4.6 and beat GPT-5.4 at 20.3%. A tap prediction takes roughly 300 to 650 milliseconds depending on setup.\n\n## Why it matters\nSmall, fast grounding models could let phone agents run cheaply, or even on the device, while a larger model does the planning. Splitting \"what to do\" from \"where to tap\" is a practical design for app automation, accessibility tools and testing. The weights and evaluation code are published for research.\n\n## Caveats\nThis is a single-author report, and the main results come from one benchmark plus the author's own tests. Training data and procedure are not described in public materials. The open model only points; it cannot swipe or type on its own. A full-task success rate of about 26% shows phone agents are still far from reliable. The research license is not a standard open-source license.\n\n## Key terms\n- **Vision-language model:** an AI that understands images and text together.\n- **GUI grounding:** finding the on-screen spot that matches an instruction.\n- **Visual tokens:** small image patches the model reads; fewer means cheaper.\n- **Single pass:** producing the answer in one run of the model, with no retries or zooming.\n- **ScreenSpot-v2:** a benchmark of screenshots with known click targets.\n",
+     "abs_url": "https://arxiv.org/abs/2612.00985",
+     "pdf_url": "https://arxiv.org/pdf/2612.00985"
+    }
+   ]
+  }
+ ]
+}
