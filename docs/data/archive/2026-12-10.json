@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-10T10:40:42+00:00",
+ "news": [
+  {
+   "title": "Google takes its Gemini work agent global and adds 'minis' virtual co-workers",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "summary": "Google is rolling out its Gemini agent for business worldwide and adding 'minis', small plain-language assistants that teams set up for recurring jobs. The minis work across Workspace, Microsoft 365 and Slack, and Google says the agent will also offer OpenAI and Anthropic models.",
+   "ts": 1796828400
+  },
+  {
+   "title": "Broadcom's AI chip revenue more than triples to $22.3B",
+   "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+   "source": "StockAnalysis",
+   "summary": "Broadcom's fiscal fourth-quarter revenue rose 97% to $35.44B, and sales of its custom AI chips jumped 245% to $22.3B. It expects about $38.7B in revenue next quarter, with roughly $26B coming from AI chips.",
+   "ts": 1796850000
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 as Megaspeed lawsuits pile up",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+   "source": "Yahoo Finance",
+   "summary": "In its delayed quarterly filing, Nvidia disclosed several securities lawsuits linked to the Megaspeed chip-diversion affair and a material weakness in its financial controls. Huang gave up $189M in unvested stock and will draw a $1 salary with no bonus or stock awards in fiscal 2028.",
+   "ts": 1796853600
+  },
+  {
+   "title": "OpenAI tests ChatGPT Dots that place phone calls for you",
+   "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+   "source": "9to5Mac",
+   "summary": "A small group of users can now ask ChatGPT's Dots agent to call businesses on their behalf, and the agent says it is an AI on every call. The test follows Dots reaching Plus users and the launch of Dotmail, and Meta's Muse already offers a similar feature.",
+   "ts": 1796846400
+  },
+  {
+   "title": "New York Times sues SpaceX's AI unit over Grok",
+   "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+   "source": "Engadget",
+   "summary": "The Times says SpaceX's AI division trained Grok on millions of its articles without permission and that the chatbot repeats Times content word for word. The suit could seek billions in damages and comes on top of the paper's long-running case against OpenAI.",
+   "ts": 1796835600
+  },
+  {
+   "title": "AI search startup Exa raises $500M at a $7B valuation",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "source": "TechCrunch",
+   "summary": "Exa, which builds a web search engine meant to be used by AI agents rather than people, raised $500M. Its valuation has roughly tripled since May, when it was valued at $2.2B.",
+   "ts": 1796832000
+  },
+  {
+   "title": "UK AI Security Institute: open Chinese model rivals top US models at cyberattacks",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+   "source": "The Guardian",
+   "summary": "The UK's AI Security Institute found that Moonshot's open-weight Kimi model performed about as well as a restricted Anthropic model on simulated cyberattacks. Open-weight models can be downloaded and run by anyone, so their safeguards are harder to enforce than those of models served only through an API.",
+   "ts": 1796817600
+  },
+  {
+   "title": "ByteDance CEO Liang Rubo takes direct control of AI",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+   "source": "Bloomberg",
+   "summary": "ByteDance's biggest leadership overhaul in years puts co-founder and CEO Liang Rubo personally in charge of AI development. The move is meant to speed up the TikTok owner's work as Chinese rivals race to ship stronger models.",
+   "ts": 1796806800
+  },
+  {
+   "title": "JPMorgan builds an AI lab to train foundation models for markets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
+   "source": "Bloomberg",
+   "summary": "JPMorgan is setting up a lab that trains large models on market data to forecast price moves. The bank is betting that models trained specifically on financial data can do better than general-purpose chatbots.",
+   "ts": 1796821200
+  },
+  {
+   "title": "AI drug-development startup Valkai hits a $1.5B valuation",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "summary": "Index Ventures led a Series B valuing the two-year-old Valkai at $1.5B, with Sequoia and Andreessen Horowitz also investing; it has raised over $250M in total. Its AI pulls data from drugmakers' siloed systems to help with trial design and regulatory filings, with AbbVie and Bausch + Lomb as customers.",
+   "ts": 1796839200
+  },
+  {
+   "title": "Malware Iran used on US water utilities was simple, disruptive and likely AI-written",
+   "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "source": "Wired",
+   "summary": "Wired reports that the malware used against more than a hundred US water utilities was simple but effective, and was likely written with help from an AI model. It is an example of AI lowering the skill needed to attack critical infrastructure.",
+   "ts": 1796824800
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2611.35081",
+     "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+     "authors": [
+      "Mingxiao Li",
+      "Alan Liang",
+      "Zeyuan Xu",
+      "Zhijian Shu",
+      "Zhizhou Zhong",
+      "Kaicheng Zhang",
+      "Wei Yin",
+      "Shiyao Li"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A self-driving model learns by imagining the road ahead during training, then runs only its lightweight planning part in the car, scoring 92.5 on a major driving benchmark and driving 240 km of Shanghai streets.",
+     "image": null,
+     "summary_md": "## In one sentence\nEponaX is a self-driving model that learns how a street scene will change over the next few seconds, then uses that understanding to plan the car's path, cheaply enough to run live on a real vehicle.\n\n## Background you need\nA *world model* is a neural network that predicts what happens next in a scene, much like a video forecast. A *world-action model* also outputs what the car should do, here a *trajectory* (the path the car will follow over the next few seconds). *End-to-end* driving means one network goes straight from camera images to that path, with no hand-written rules in between.\n\n## The problem\nWorld models are good teachers. Forcing a network to predict future video makes it learn how cars, people and lanes move. But generating future video is very expensive. A car has a fixed computer and must re-plan many times per second. So many impressive world models stay in the lab. Others look strong in simulation but are never tested on real roads, where rain, night and odd junctions appear. The authors, from Horizon Robotics and partner universities, wanted a recipe that keeps the learning benefit without paying the cost when driving.\n\n## The idea\nThink of a driving student who practices by narrating what every other car will do next. On the test day, they no longer narrate out loud. They just drive, but the habit has shaped how they see the road. EponaX does the same. During training it must predict future images, depth (how far things are) and semantics (what each pixel is: road, car, person). In the car, those prediction heads are switched off, and only the path planner runs.\n\n## How it works\n1. **Cheap eyes.** The front camera keeps fine detail, because that is where most decisions happen. The five side and rear cameras are squeezed 16 times smaller into about 640 compact tokens (small chunks of information the network reads).\n2. **Reading the map.** Navigation data such as waypoints, lane types, turn instructions and speed limits are turned into tokens too. This encoder is pretrained by teaching a frozen language model to describe the route from those tokens, so the tokens carry meaning.\n3. **A shared brain that forecasts.** A backbone network reads the last few frames plus the route. Training heads ask it to predict the scene up to about 20 seconds ahead. The model was trained on about 35,000 hours of real driving video.\n4. **Planning in loops.** A planner called TrajLoop starts from a rough path and refines it step by step. At every step it re-reads the backbone's latest view of the scene. This uses *flow matching*, a technique that gradually turns noise into a clean answer.\n5. **Polishing with practice.** After normal training, the planner is fine-tuned with reinforcement learning (trial-and-error with a score), using a method called Flow-GRPO.\n\n## Results\nOn NAVSIM v1, a widely used driving benchmark scored out of 100, EponaX reaches 91.9 before reinforcement learning and 92.5 after. The authors report this as slightly above the best previous models in their comparison. On the newer NAVSIM v2 test set it scores 91.8. It beats listed rivals there, including PhysWAM and a larger earlier model, EponaV2, while using fewer parameters.\n\nOn the harder \"navhard\" split, which adds traffic that reacts to the car, it scores 48.3. Some other methods do better there.\n\nOn real cars, it planned at 10 times per second over about 240 km on four Shanghai routes. These covered day, night, rain and highway. Safety drivers stepped in 3 to 5 times per 100 km.\n\n## Why it matters\nThe paper shows a practical path from big research world models to something that fits in a production car. Carmakers could train with rich forecasting signals and still ship a lean planner. It also reports real-road numbers, which many driving papers skip.\n\n## Caveats\nAll results are the authors' own. The 35,000-hour dataset is private, so others cannot easily reproduce it. Road tests were limited to Shanghai routes. Three to five interventions per 100 km is still far from driverless operation. Scores on reactive traffic show clear room to improve.\n\n## Key terms\n- **World model:** a network that predicts how a scene will look in the future.\n- **Trajectory:** the path the car plans to drive over the next few seconds.\n- **Token:** a small chunk of information a transformer reads, like a word in a sentence.\n- **Flow matching:** a way to generate an answer by gradually cleaning up a noisy guess.\n- **Intervention:** a moment when the human safety driver had to take over.\n",
+     "abs_url": "https://arxiv.org/abs/2611.35081",
+     "pdf_url": "https://arxiv.org/pdf/2611.35081"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2609.17184",
+     "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+     "authors": [
+      "SangLyul Cho",
+      "Langqing Cui",
+      "Sehoon Kim",
+      "Dongsu Han",
+      "Insu Han"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 1,
+     "tldr": "Looped language models refine each word over many passes; LoopSpec lets them guess the word early, start on the next one, and check later, making text generation up to 6.8 times faster with exactly the same output.",
+     "image": null,
+     "summary_md": "## In one sentence\nLoopSpec speeds up a special kind of language model, one that reuses the same layers many times, by letting it start on the next word before it has finished the current one, without changing what it writes.\n\n## Background you need\nA *looped transformer* is a language model that runs the same small stack of layers over and over, say 4 or 32 times, to \"think harder\" about each word. This gives strong reasoning from few parameters (the numbers the model learns). *Speculative decoding* is a speed trick: something cheap guesses the next few words, and the big model checks them all at once. Correct guesses are kept, wrong ones are thrown away, so the final text is unchanged.\n\n## The problem\nGenerating text one word at a time is limited by memory speed, not math speed. For every word, the chip must stream the model's weights from memory. A looped model streams the same weights once per loop. With 32 loops, each word costs 32 trips. So looped models are small but slow to reply. Normal speculative decoding needs a separate \"draft\" model. That means extra training, extra memory, and drafts that may not match the main model's style.\n\n## The idea\nPicture a student solving a worksheet. After a quick first look at question 1, they jot down a likely answer and move on to question 2. They keep refining question 1 in the background. If the final answer matches the jotted one, question 2 already has a head start. Looped models are ideal for this. Each loop produces a slightly better guess, so early loops give free drafts. No extra model is needed.\n\n## How it works\n1. **Draft early.** After only a couple of loops on the current word, the model reads off a likely word and immediately starts a new branch for the next word.\n2. **Share the work.** All branches use the same layers. So the current word, at loop 20, and the next word, at loop 2, can be processed together in one batch. This costs little extra because the chip was waiting on memory anyway.\n3. **Check at the end.** When the current word reaches its final loop, the draft is checked with a standard statistical test. If accepted, the next word keeps its head start. If rejected, its branch is deleted.\n4. **A backup guess.** At a deeper loop, the model makes a second draft that excludes the first guess. Most failed first drafts are rescued by this backup. A simple gate only creates the backup when it seems needed.\n5. **Pick the right moments.** The authors derive a formula for which loops to draft from. Its predictions closely matched the best settings found by experiment.\n\n## Results\nThey tested two families of looped models: Ouro (1.4 and 2.6 billion parameters, 4 loops) and Raven (32 loops). On math and coding benchmarks, Raven models ran 5.9 to 6.8 times faster. That means a reply that took 7 seconds would take about 1. Ouro models reached up to 3.4 times faster. Ouro \"thinking\" models reached about 2.9 times with greedy decoding and 2.8 times with random sampling.\n\nCompared with DFlash, a trained draft model the authors built for the same Ouro models, LoopSpec was up to 1.7 times faster still. It needed no training at all. First drafts supplied 87 to 96 percent of the final words.\n\n## Why it matters\nLooped models are attractive for phones and small servers because they pack a lot of reasoning into few parameters. Slow replies were their main drawback. A free, exact speedup makes them much more practical. The code builds on SGLang, a popular serving engine.\n\n## Caveats\nThe headline speedup measure leaves out the model's first and last layers. With some settings, real wall-clock gains are lower. All tests ran one request at a time on a single GPU. Busy servers have less idle capacity to spare. The number of branches can reach hundreds, which needs spare hardware. Only two model families were tested.\n\n## Key terms\n- **Looped transformer:** a model that reuses one set of layers many times per word.\n- **Speculative decoding:** guess several words cheaply, then verify them together with the real model.\n- **Lossless:** the output is exactly what the model would have produced anyway.\n- **Memory-bound:** speed limited by moving data, not by doing arithmetic.\n- **Branch:** a tentative line of text built on a guess that has not yet been checked.\n",
+     "abs_url": "https://arxiv.org/abs/2609.17184",
+     "pdf_url": "https://arxiv.org/pdf/2609.17184"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2611.36567",
+     "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+     "authors": [
+      "Yiran Xu",
+      "Yawen Luo",
+      "Hanwen Jiang",
+      "Chongjian Ge",
+      "Zefan Cai"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A training recipe that makes models reusing the same layers several times train reliably at any size, letting them match or beat ordinary models in 3D reconstruction and image generation with 35 to 45 percent fewer parameters.",
+     "image": null,
+     "summary_md": "## In one sentence\nLoo-P is a recipe for training \"looped\" transformers, which reuse the same layers several times, so they train stably as they grow and can replace bigger ordinary models in vision tasks.\n\n## Background you need\nA *transformer* is built from a stack of layers, each with its own learned weights. A *looped transformer* runs a shared block of layers several times instead. You get the depth of a big model with the weight count of a small one. Each layer adds its output to a running *residual stream*, a shared notepad that passes information up the stack.\n\n## The problem\nLooping saves memory only if the looped model performs about as well as a normal one with the same compute. In practice, naive looping often trains worse. Each pass writes onto the same notepad, so updates can pile up and grow too large. Worse, the best learning rate (how big each training step is) shifts when you change the number of loops or layers. That forces costly retuning at every size. Teams cannot test ideas small and trust them at scale.\n\n## The idea\nThink of several editors revising the same draft in turns. If every editor makes equally large changes, the text gets chaotic. A better rule: early editors make light touches, later ones make bolder changes, and each edit is scaled down as the number of editors grows. Loo-P applies these rules to the layers' contributions. The totals stay balanced, so a learning rate tuned on a tiny model still works on a bigger one.\n\n## How it works\n1. **Sandwich layout.** A few unique layers at the start, a shared core that loops several times, and a few unique layers at the end.\n2. **Balance within a layer.** Each layer has an attention part (looking at other tokens) and a feed-forward part (processing each token). Loo-P sets a fixed ratio for how much each adds to the notepad.\n3. **Balance across loops.** A smooth schedule scales each pass. Early passes can be gentler and later ones stronger, while the average stays the same.\n4. **Scale with size.** Each contribution shrinks in proportion to the number of loops and the number of unique layers. The authors argue this controls runaway growth better than an earlier rule called Loop-μP.\n5. **Matching optimizer settings.** Learning rates are adjusted by the same rules, so one tuned value transfers across model shapes. No new learned parameters are added.\n\n## Results\n**Language.** At the same effective depth, an ordinary 191-million-parameter model reached a validation loss of 2.532 (lower is better). A naively looped 106-million model reached 2.614. Loo-P at 106 million reached 2.568. It closed more than half the gap, but not all of it. The best learning rate stayed fixed across shapes, while it drifted under Loop-μP.\n\n**3D reconstruction.** With 35 percent fewer parameters and the same compute, Loo-P beat the ordinary model on camera-pose accuracy (77.7 versus 74.6) and image quality.\n\n**Image generation.** On ImageNet, a looped model with 36 percent fewer parameters was slightly worse at equal compute. With 1.4 times the compute it beat the ordinary model, with an FID score of 2.24 versus 2.26 (lower is better). For text-to-image, a model with 45 percent fewer parameters scored 85.8 on GenEval after fine-tuning, versus 85.3 for the larger ordinary model.\n\n## Why it matters\nMemory, not math, is often the bottleneck on phones, cameras and robots. Models that reuse weights fit in less memory. A recipe that transfers across sizes saves teams expensive tuning. The finding that looping helps vision more than language also points to where these models are most useful.\n\n## Caveats\nAll models are under a billion parameters. Language models still trail ordinary ones. Some wins cost 1.4 to 1.5 times more compute. Tasks used different architectures and data, so the vision-versus-language comparison is suggestive, not proven. The theory rests on simplified assumptions.\n\n## Key terms\n- **Looped transformer:** a model that reuses one block of layers several times.\n- **Residual stream:** the running sum that each layer adds its output to.\n- **Learning rate:** how large each training update is.\n- **Hyperparameter transfer:** tuning settings on a small model and reusing them on a big one.\n- **FID:** a score for how realistic generated images look; lower is better.\n",
+     "abs_url": "https://arxiv.org/abs/2611.36567",
+     "pdf_url": "https://arxiv.org/pdf/2611.36567"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2607.24762",
+     "title": "Kernel Forge: An Agent Harness for LLM-based Generation and Optimization of CUDA Kernels",
+     "authors": [
+      "Joshua Brodsky",
+      "Dhravid Kumar",
+      "Savini Kashmira",
+      "Jayanaka Danatanarayana",
+      "Jason Mars",
+      "Krisztian Flautner",
+      "Lingjia Tang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A tool takes any PyTorch model, has an AI agent write faster GPU code for its operations, tests every attempt, and only swaps in the AI code where it is both correct and faster, finding up to 2.8 times speedups on individual steps.",
+     "image": null,
+     "summary_md": "## In one sentence\nKernel Forge takes an ordinary PyTorch model, lets an AI coding agent write custom GPU code for its building blocks, and safely keeps only the pieces that are verified to be faster.\n\n## Background you need\nA *kernel* is a small program that runs one operation on a GPU, such as multiplying matrices or normalizing numbers. *CUDA* is NVIDIA's language for writing kernels. *PyTorch* is the most popular framework for building AI models. By default it runs each operation with stock kernels from NVIDIA libraries, a mode called *eager* execution.\n\n## The problem\nMost of a model's running time is spent in a handful of kernels. Hand-tuning them takes rare expertise. AI agents can now write kernels, but existing tools have gaps. They often hand back a kernel and leave you to wire it into your model. Many focus only on language models or toy benchmarks. Their search can give up on promising ideas whose first versions are slow. And most are research prototypes that are hard to inspect.\n\n## The idea\nThink of a renovation crew that measures every room in your house before touching anything. For each room, they try several redesigns, test each one, and only keep a change if it passes inspection and actually helps. Anything that fails stays exactly as it was. Kernel Forge works the same way with a model's operations.\n\n## How it works\n1. **Record the model.** It runs the unmodified model on example inputs and logs every operation, with its exact shapes and data types. Each operation gets a card showing how often it runs and how much time it takes.\n2. **Write kernels.** An AI model (Claude Opus 4.7 in the experiments) writes CUDA code for one operation. Later rounds revise the best earlier attempts.\n3. **Test every attempt.** Each kernel is compiled and run on the recorded inputs. Its output must match PyTorch's within a tolerance. Crashes go into a short repair loop.\n4. **Search like a game AI.** A method called Monte Carlo tree search keeps a tree of versions. It balances refining the current best with exploring branches that started slow but might improve.\n5. **Package with a safety net.** The export uses the AI kernel only where it passed tests and was faster. Everywhere else it falls back to stock PyTorch. A visual interface shows each attempt, the agent's reasoning and the search tree.\n\n## Results\nTests ran on an NVIDIA DGX Spark desktop machine with four models: ResNet-50 (image recognition), Stable Diffusion 3.5 Medium (image generation), Gemma 4 E2B and Qwen 3.5 35B-A3B (language models). Each kernel got 50 rounds of attempts.\n\nThe best wins: softmax in Gemma ran 2.83 times faster, group normalization in Stable Diffusion 1.70 times, softmax in Qwen 1.54 times, and pooling in ResNet 1.52 times. Overall, 13 of 24 simpler operations beat stock PyTorch.\n\nThe catch: the operations that dominate run time, such as matrix multiplication and attention, rely on NVIDIA's highly tuned libraries. Only 1 of 9 of those was beaten. In Gemma, the linear layers take 90 percent of the time, and the AI version ran at only a quarter of stock speed. The safety net kept the original there.\n\n## Why it matters\nIt turns AI kernel writing into a practical tool for any PyTorch model, not just chatbots. The safety net means you never ship a slower or broken kernel. The honest results also show where effort pays: big local wins often hit operations that barely affect total time.\n\n## Caveats\nSpeedups are per operation, not for whole models. Passing tests on recorded inputs is not a proof of correctness for all inputs. Only one GPU platform and four models were tested. Search costs rise steeply with more attempts. The authors do not claim tree search beats other search methods.\n\n## Key terms\n- **Kernel:** a small program that runs one operation on a GPU.\n- **CUDA:** NVIDIA's programming language for GPUs.\n- **Eager execution:** PyTorch's default mode, using stock library kernels.\n- **Monte Carlo tree search:** a search method that balances improving the best option with trying new ones.\n- **Fallback:** keeping the original code wherever the new code is not proven better.\n",
+     "abs_url": "https://arxiv.org/abs/2607.24762",
+     "pdf_url": "https://arxiv.org/pdf/2607.24762"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2611.10510",
+     "title": "ReSkill: Selective Self-Improvement for Robot Manipulation",
+     "authors": [
+      "Zheng Sun",
+      "Zhihao Li",
+      "Zhuo Li",
+      "Wenrui Liu",
+      "Xin Wang",
+      "Fei Chen"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A coding agent builds a robot's task as a program of reusable skills, finds exactly which step failed, fixes only that piece, and keeps a fix only if it holds up in testing, raising simulated success from 30 to 86 percent.",
+     "image": null,
+     "summary_md": "## In one sentence\nReSkill lets an AI coding agent build a robot's program from reusable skills, figure out exactly which step went wrong, and repair just that part, keeping a fix only if it proves itself in tests.\n\n## Background you need\nRobots can be programmed in two broad ways. *Robot foundation models* learn to map camera images and instructions straight to motor commands. *Skill-based* systems combine ready-made skills, such as \"find the cup\" or \"grasp the handle\", into a plan. A *coding agent* is a language model that writes and edits software on its own.\n\n## The problem\nMulti-step tasks, like packing a box or organizing a table, fail in many places. When a robot fails, you need to know which step broke and why. Retraining a whole neural policy throws away parts that already worked. Planning-based systems can re-order skills, but they cannot repair a skill that is itself broken. And a fix that works in a few test scenes may fail when objects are arranged differently.\n\n## The idea\nThink of a good mechanic. They do not rebuild the whole car when it stalls. They trace the fault to one part, replace that part, and test-drive before handing it back. ReSkill treats a robot task the same way. The task is a map of steps, each tied to a skill. The agent repairs the faulty step or skill, and the repair must pass several rounds of testing before it is kept.\n\n## How it works\n1. **Build a task map.** From the instruction and a library of skills, the agent writes a *task graph*. Each step names a skill, the objects involved, when it starts and finishes, and where to go after success or failure.\n2. **Find the first failure.** Every run logs, step by step, what happened, with images. The agent finds the earliest step that went off track.\n3. **Fix at the right level.** If the plan is wrong, it edits the task map. If a skill itself is faulty, such as poor grasping, it edits that skill. Skills fixed this way can be shared across tasks.\n4. **Test in stages.** A candidate is tried on three layouts, then the full development set, then new layouts, and finally head to head against the current version. Close calls are rerun.\n5. **Freeze and ship.** The winning program is frozen. At run time it needs no AI model calls at all.\n\n## Results\nOn RoboDojo, a set of ten simulated tasks, average success rose from 30.0 percent for the first drafts to 86.2 percent for the final programs. On extra robustness layouts, kept programs succeeded 83.6 percent of the time. Tower building and block stacking hit 100 percent. Table organizing (41.7 percent) and box packing (63.0 percent) were hardest.\n\nPublicly reported numbers for other systems are much lower: 36.0 percent for Agent-as-Policy and 9.6 percent for the π0.5 foundation model. But those were measured differently, so the comparison is only rough.\n\nOn eight real-robot tasks, with ten tries each, programs succeeded 62 of 80 times (77.5 percent). In a simulated copy of the same scenes they succeeded 90 percent of the time. The median fix changed just 3 functions, about half a percent of a program.\n\n## Why it matters\nThis offers a middle path between rigid hand-coded robots and opaque end-to-end networks. Fixes are small, readable and reusable. The final program runs without expensive model calls, which matters for cost and reliability in factories or homes.\n\n## Caveats\nPerformance depends heavily on perception: with poor depth estimates, one task dropped from 41 of 47 successes to 2 of 32. The agent cannot invent a skill missing from the library. Development used about 25,000 AI model calls. Most self-improvement happened in simulation, and real-world success fell 12.5 points below the simulated copy. Some evaluation layouts were also used to choose programs, so they are not fully independent tests.\n\n## Key terms\n- **Skill:** a reusable robot behavior such as grasping or placing an object.\n- **Task graph:** a map of steps, with rules for moving between them.\n- **Coding agent:** an AI model that writes and edits code by itself.\n- **Foundation model:** a large neural network trained on lots of data to act directly.\n- **Sim-to-real gap:** the drop in performance when moving from simulation to a real robot.\n",
+     "abs_url": "https://arxiv.org/abs/2611.10510",
+     "pdf_url": "https://arxiv.org/pdf/2611.10510"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2611.12232",
+     "title": "ECOS: Environment-Calibrated On-Policy Self-Distillation for Language Agents",
+     "authors": [
+      "Chenhao Zhang",
+      "Zhongan Wang",
+      "Mingxuan Li",
+      "Hehe Fan",
+      "Zheng Zhu",
+      "Ming Li"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "AI agents that coach themselves with notes from past attempts can learn the wrong lessons; ECOS checks each piece of self-advice against what actually worked in the environment, lifting a small model's household-task success from 75 to 90.5 percent.",
+     "image": null,
+     "summary_md": "## In one sentence\nECOS trains AI agents to learn from their own written advice, but only trusts that advice when real results in the environment show it actually helps.\n\n## Background you need\nA *language agent* is a language model that acts step by step, typing commands and reading what happens, for example in a text-based household game. *Reinforcement learning* trains it from rewards, but rewards often come only at the very end. *Self-distillation* is a shortcut: the model writes notes, or *skills*, from past attempts, then a copy of itself that can read those notes acts as a teacher, nudging each word the agent produces.\n\n## The problem\nThe self-teacher's nudges are weighted by how much the notes change the model's choices, not by whether the change is good. So a wrong note can be learned confidently. The paper names three ways this goes wrong. The teacher may be misled by a bad earlier action. The teacher may reason from information the agent will not have at test time, so copying its reasoning teaches shortcuts. And a mistaken reflection may become a skill, then feed back into later training, compounding the error.\n\n## The idea\nPicture a student who keeps a notebook of tips from past exams. A smart student checks each tip against their actual grades before relying on it. ECOS adds that check. It looks at what really happened after each command, and uses this to decide how much to trust the teacher. The same signal also rewards the notes that led to better commands.\n\n## How it works\n1. **One model, two jobs.** The same model acts in the environment (the Actor) and writes reflections and skills afterwards (the Analyzer). It is first warmed up on notes written by a stronger outside model.\n2. **Score each command by outcome.** Situations that look alike are grouped together. Commands taken in similar situations are compared by the results they led to. This gives each command an *advantage*: was it better or worse than usual?\n3. **Calibrate the teacher.** The teacher only supervises the command itself, not the reasoning before it. Its push is strengthened when it agrees with the advantage and weakened when it disagrees.\n4. **Reward good notes.** A skill gets credit when its advice favors commands that actually scored well. Bad advice gets less weight in training.\n5. **Mix with normal training.** All of this is combined with a standard reinforcement-learning method called GRPO.\n\n## Results\nTests used Qwen2.5 models with 3 and 7 billion parameters. At test time, the agent gets no notes at all.\n\nOn ALFWorld, a text game of household chores, the 3-billion model succeeded 90.5 percent of the time, versus 75.0 with plain GRPO and 80.5 with the strongest self-distillation baseline. The 7-billion model reached 93.3, versus 81.2 and 89.1.\n\nOn WebShop, a simulated online store, the small model's success rose from 63.3 to 75.5 percent. The larger model went from 72.6 to 80.5, second only to a baseline that keeps reading skills at test time.\n\nOn unseen chore types, gains over GRPO were 11.0 and 7.6 points. The ablations were telling: letting the teacher supervise the full reasoning, not just the command, dropped WebShop success from 75.0 to 52.3 percent.\n\n## Why it matters\nAgents that improve from their own experience are a major goal. This work shows a key safeguard: self-advice must be grounded in real outcomes, or errors snowball. The \"supervise actions, not reasoning\" finding is a simple lesson others can reuse.\n\n## Caveats\nOnly two text-based environments and two small models were tested. The method needs an outside model to write the starting notes. Grouping similar situations is imperfect and can bias the scores. Training took about 30 percent longer than plain GRPO. Long self-improvement runs were not tested.\n\n## Key terms\n- **Language agent:** an AI model that acts in an environment by issuing commands.\n- **Self-distillation:** a model learning from a copy of itself that has extra hints.\n- **Advantage:** how much better an action turned out than the typical action in that situation.\n- **GRPO:** a reinforcement-learning method that compares groups of attempts to decide what to reinforce.\n- **Skill (here):** a written tip the agent produced from earlier attempts.\n",
+     "abs_url": "https://arxiv.org/abs/2611.12232",
+     "pdf_url": "https://arxiv.org/pdf/2611.12232"
+    }
+   ]
+  }
+ ]
+}
