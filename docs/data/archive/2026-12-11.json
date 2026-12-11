@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T10:29:39+00:00",
+ "news": [
+  {
+   "title": "Nscale pauses the West Virginia campus meant to supply Anthropic",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
+   "summary": "Nscale has halted construction at its 8-gigawatt Monarch campus in West Virginia until it lines up financing, likely into 2027. Anthropic had committed up to $45 billion to rent compute there, and the pause comes as Nvidia steps back from backstopping data-center deals.",
+   "image": null,
+   "ts": 1796914800
+  },
+  {
+   "title": "AI-assisted attacks hit unemployment systems in at least 17 US states",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "source": "SecurityWeek",
+   "summary": "An AP source says AI-linked attacks struck at least 17 state unemployment systems over six days, knocking at least seven portals offline. Officials saw spikes in claims filed for dead people and suspicious changes to claimants' email and bank details.",
+   "image": null,
+   "ts": 1796925600
+  },
+  {
+   "title": "DeepSeek targets a $250B valuation for its Shanghai IPO",
+   "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-targets-250-billion-valuation-154000553.html",
+   "source": "Yahoo Finance",
+   "summary": "Citing Reuters, the report says DeepSeek wants roughly $250 billion in a STAR Market listing, nearly triple its $90 billion October round. Listing documents could be filed by early February with a debut around mid-2027, though terms may change.",
+   "image": null,
+   "ts": 1796914800
+  },
+  {
+   "title": "UK appeal court rules Stable Diffusion's weights are not an infringing copy",
+   "url": "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/",
+   "source": "Unite.AI",
+   "summary": "The Court of Appeal unanimously rejected Getty Images' appeal against Stability AI, holding that model weights sent electronically are not 'articles' under UK secondary-infringement law. Getty had conceded the model stores no copies of its photos; a separate US case is still pending.",
+   "image": null,
+   "ts": 1796911200
+  },
+  {
+   "title": "Anthropic opens its Claude Duet work agent in 150+ countries",
+   "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+   "source": "9to5Mac",
+   "summary": "Claude Duet, an agent that runs on its own cloud computer across email, calendar and other apps, has dropped its waitlist for paid plans in over 150 countries. It now finishes more steps on its own and asks for approval about a third less often, while still checking before payments or deletions.",
+   "image": null,
+   "ts": 1796922000
+  },
+  {
+   "title": "Black Forest Labs buys Zurich robotics startup Mimic",
+   "url": "https://www.handelsblatt.com/technik/ki/ki-mega-uebernahme-fuer-black-forest-labs-ki-firma-baut-roboterproduktion-aus/100274869.html",
+   "source": "Handelsblatt",
+   "summary": "The German maker of the FLUX image models is acquiring Mimic, whose robot hands already work at Audi, for a nine-figure sum. It is the lab's first acquisition and its entry into physical AI.",
+   "image": null,
+   "ts": 1796889600
+  },
+  {
+   "title": "DeepMind's AlphaFold Kinome maps which enzymes tag which proteins",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "summary": "Built on AlphaFold 3, the model predicts which kinases add phosphate tags to which proteins, a key part of cell signaling. More than 150 million predictions across six species are going into the AlphaFold Database, free for non-commercial research.",
+   "image": null,
+   "ts": 1796911200
+  },
+  {
+   "title": "Nvidia will keep ownership of systems it supplies to regional clouds",
+   "url": "https://itdaily.com/news/cloud/nvidia-owned-systems-regional-cloud-providers",
+   "source": "ITdaily",
+   "summary": "Following a Financial Times report, Nvidia says it will stop selling standalone GPUs to regional cloud providers and instead supply complete systems it continues to own and track. The aim is to stop chips being smuggled to China through local resellers.",
+   "image": null,
+   "ts": 1796983200
+  },
+  {
+   "title": "ChatGPT adds warnings and 24-hour pauses for persistent violent talk",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+   "source": "OpenAI",
+   "summary": "Built with violence-prevention group Moonshot, the new interventions range from in-chat warnings to ending conversations and pausing accounts for a day. OpenAI says accounts with the protections sent 43% fewer messages signalling potential harm to others.",
+   "image": null,
+   "ts": 1796839200
+  },
+  {
+   "title": "Anthropic finds pretraining data drives rare misaligned behavior",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "source": "Anthropic",
+   "summary": "Anthropic reports that 'spontaneous misalignment' in base models rises from under 1% in weak models to about 25% in the strongest unfiltered ones. Filtering out about 3% of high-risk pretraining tokens cut it substantially, though the gap narrows after post-training.",
+   "image": null,
+   "ts": 1796846400
+  },
+  {
+   "title": "Magic quits frontier models and becomes Longrun, an alignment lab",
+   "url": "https://www.trendingtopics.eu/magic-longrun-alignment-pivot-en/",
+   "source": "Trending Topics",
+   "summary": "Eric Steinberger's Magic, which raised about $515 million without shipping a public product, is rebranding to focus on AI alignment research. It turned down a $10 billion funding offer, and about a third of staff are leaving.",
+   "image": null,
+   "ts": 1796846400
+  },
+  {
+   "title": "Senator Hawley proposes a one-year pause on big AI data centers",
+   "url": "https://www.unite.ai/hawley-proposes-conditional-one-year-pause-on-ai-data-center-projects/",
+   "source": "Unite.AI",
+   "summary": "The draft bill would freeze construction at AI data centers of 20 MW or more for a year unless projects guarantee no residential power-rate hikes and meet audit, disclosure and community-hearing conditions. It is the first such proposal from a Republican.",
+   "image": null,
+   "ts": 1796853600
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.11222",
+     "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+     "authors": [
+      "Hyunwook Choi",
+      "Jungho Lee",
+      "Hyunsung Kim",
+      "Dahyun Chung",
+      "Geon Yeong Park",
+      "Seungryong Kim",
+      "Jin-Hwa Kim",
+      "Dongyoon Han"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 117,
+     "tldr": "Ask a plain-English what-if question about a real Seoul street, and the system simulates how real traffic would respond and renders it as realistic driving video from any car's viewpoint.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.11222",
+     "pdf_url": "https://arxiv.org/pdf/2612.11222",
+     "summary_md": "## In one sentence\nThe Seoul Drive Model lets you ask a \"what if\" question about a real Seoul street, like \"what if an ambulance comes up behind me?\", and get a realistic video of how traffic would react.\n\n## Background you need\nA world model is an AI that predicts how a scene will change, often by generating video. Self-driving teams use them to create safe practice scenes. A video diffusion model (the engine behind most video generators) builds a clip by starting from noise and cleaning it up step by step.\n\n## The problem\nRecent \"city\" world models copy street-view photos, so their videos look like real streets. But a photo shows how a street looks, not how its traffic behaves. Signal timing and drivers reacting to each other never appear in a still image. So these models can't credibly answer \"how would drivers here yield to an ambulance?\" Staging crashes on real roads is not an option.\n\n## The idea\nSplit the job between a planner and a painter. A traffic simulator, fed real Seoul maps and traffic data, decides what happens. A video model then paints that plan to look like the real street. Think of a film shoot: the director blocks every car's movement on a real set before the camera rolls.\n\n## How it works\n1. **Rebuild the street in a simulator.** It loads lane-level maps, building outlines, signal data, and measured traffic for the chosen place and hour.\n2. **Turn the request into code.** A large language model (Claude Opus), the \"server agent,\" writes a program that stages the event. It checks a run report and fixes the program up to five times.\n3. **Let AI drivers react.** Up to 12 nearby cars are each run by a separate language model (Gemma-4-31B). Each sees only its surroundings, never the request, and chooses to yield, brake, honk, or change lanes.\n4. **Render the video.** A video model built on NVIDIA's Cosmos3-Nano takes a simple drawing of lanes and car boxes, plus real street-view images. It outputs 77 or 149 frames at 1280×720, from any vehicle's viewpoint.\n5. **Keep views consistent.** A \"Consensus Cache\" stores each car's look and a shared scene image. So a red truck looks the same from every viewpoint.\n\n## Results\nOn 240 new Seoul what-if scenarios, an AI judge answered yes/no questions about each video. The requested event happened 78.1% of the time, versus 52.9% for the best plain video generator, Cosmos3-Nano. Cause and effect made sense 76.2% of the time (versus 59.4%). Motion and collisions looked physically plausible 63.3% of the time (versus 38.3%).\n\nOn real nuScenes driving clips, it scored an FVD of 132.9 versus 205.9 for the strongest baseline, HorizonDrive. Removing the Consensus Cache cut pixel accuracy (PSNR) from 18.85 to 15.88 dB.\n\nSeparate AI drivers matter too: one central model controlling every car reached only 65.6% on the event test.\n\n## Why it matters\nSelf-driving software must handle rare, dangerous moments: crashes, ambulances, sudden closures. This system can stage them on real street layouts, from many camera angles, on demand. Planners could preview how a tunnel crash ripples through traffic.\n\n## Caveats\nIt needs rich city data: lane maps, signal feeds, traffic counts, and nearby street-view photos. Most cities lack some of these, and other cities were not tested. The scenario benchmark was built by the authors and graded by AI models, not humans. Some cars pop in or vanish. HorizonDrive still places cars more accurately. Generation time isn't reported, and code was not yet released. The authors also urge labeling such videos as simulated.\n\n## Key terms\n- **World model:** an AI that predicts how a scene changes over time.\n- **Server agent:** the language model that turns a request into simulator code and checks the outcome.\n- **Client agent:** a language model driving one simulated car from its own view.\n- **Consensus Cache:** shared memory of how cars and the scene look, so all views agree.\n- **FVD:** a realism gap between generated and real videos; lower is better.\n- **PSNR:** a pixel-match score in decibels; higher is closer to real footage."
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2611.40037",
+     "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+     "authors": [
+      "Ziyang Ma",
+      "Zihong Zhang",
+      "Tinghao Dong",
+      "Zuchao Li",
+      "Lefei Zhang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "LoopAhead speeds up looped language models 3.75-7.97x without training by drafting whole chunks of text from the model's own early-loop guesses and finishing them together.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.40037",
+     "pdf_url": "https://arxiv.org/pdf/2611.40037",
+     "summary_md": "## In one sentence\nThe paper presents LoopAhead, a training-free trick that makes \"looped\" language models write text several times faster. It drafts whole chunks of words from the model's own early guesses, then checks them.\n\n## Background you need\nA looped transformer is a language model that runs the same small stack of layers several times in a row for each word, instead of having many distinct layers. Speculative decoding is a speed-up method: cheaply guess several upcoming words (the draft), then confirm them all at once with the full model, keeping only the guesses it agrees with. The KV cache is the model's short-term memory of text it has already processed, so it does not have to reread it.\n\n## The problem\nLooped models are slow to generate text. Every word must pass through all the loops one after another, and the next word cannot start until the previous one is done. So a small looped model can respond slower than a normal model of equal size. Earlier speed-ups such as LoopSpec pipeline the work, but they look ahead only one word at a time. That caps how far ahead the system can usefully guess.\n\n## The idea\nAfter only the first few loops, a looped model already has a decent hunch about what comes next. LoopAhead treats that hunch as a free drafter. Think of a relay of editors polishing a sentence. The first editor sketches a whole phrase, later editors refine it together, and only what the final editor approves gets published.\n\n## How it works\n1. **Draft from early guesses and history.** After the first group of loops, the model reads off its top few predictions. Mixed with word patterns already seen in the text, they form a small tree of possible continuations.\n2. **Cheap first check.** The draft tree runs only through the first few loops. LoopAhead follows the branch that matches the early prediction to form one continuous block. Its in-progress state is kept, so nothing is recomputed.\n3. **Advance blocks together.** The chosen block moves through the remaining loops as a group, like a wave. New blocks enter the pipeline while older ones are still being finished.\n4. **Commit in order.** When a block reaches the final loop, its words are accepted up to the first mismatch with the model's final answer. Rejected words are dropped, and compatible later work is kept. Nothing is trained, and no helper model is needed.\n\n## Results\nThe authors tested six looped models, including Ouro-1.4B, Ouro-2.6B and Recurrent-OLMo-2. They used five coding, math and reasoning benchmarks, mostly on one consumer RTX 3090 graphics card. The comparison point is ordinary one-word-at-a-time generation in SGLang, a popular serving engine.\n\n- Average speed-ups ranged from 3.75x (Ouro-1.4B) to 7.97x (Recurrent-TinyLlama-3T). At 7.97x, a reply that took 8 seconds would take about 1 second.\n- The tuned LoopSpec baseline reached 2.94x to 7.09x on the same models. LoopAhead beat it in all 30 model-and-task pairs, by 1.12x to 1.43x per model.\n- On a data-center A800 card, the mean was 6.31x versus 4.03x for LoopSpec.\n- With 8 users at once, total throughput rose 1.15x to 2.49x, and slow-tail response time fell by about 52% to 61%.\n\n## Why it matters\nLooped models promise more reasoning per parameter, which suits phones, laptops and cheap servers. A plug-in method that needs no training and runs on one consumer card makes these models more practical to deploy.\n\n## Caveats\nOutputs were identical to normal decoding for most models, but not all. Ouro-1.4B scored differently on two benchmarks, for example 75.78 versus 79.69 on GSM8K. The draft tree uses a fixed small budget, although the useful draft length varies by model and context. The authors did not measure energy use. Gains on large production models remain untested.\n\n## Key terms\n- **Looped transformer:** a model that reuses the same layers several times per word to think deeper without growing.\n- **Speculative decoding:** guessing several words cheaply, then verifying them in one pass with the full model.\n- **Draft tree:** a branching set of candidate continuations checked at once.\n- **KV cache:** stored memory of earlier text so the model does not reprocess it."
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2612.11698",
+     "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+     "authors": [
+      "Chih-Hao Lin",
+      "Jin Huang",
+      "Haoxiang Li",
+      "Shenlong Wang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 27,
+     "tldr": "Revelio predicts which few image tokens an edit really needs to change, regenerates only those and copies the rest, cutting diffusion-transformer editing compute by 2.8-3.9x without drift.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.11698",
+     "pdf_url": "https://arxiv.org/pdf/2612.11698",
+     "summary_md": "## In one sentence\nRevelio makes AI image and video editors redraw only the small patch an edit touches and copy the rest from the original, so edits cost about 3 times less and nothing else changes.\n\n## Background you need\nMany modern image editors are diffusion transformers. They build a picture by starting from noise and cleaning it up over several steps, with a transformer network doing each step. The picture is cut into tokens (small patches stored as compact codes called latents), and every token is processed each step.\n\n## The problem\nAsk today's editors to \"put a hat on the dog\" and they redraw the whole image. That causes drift: backgrounds and faces change slightly where nobody asked, and ten edits in a row pile those changes up. It also wastes compute: a tiny edit costs as much as a new image. Earlier region-skipping methods, RegionE and SpotEdit, skip some areas, but the authors find they preserve untouched content less well.\n\n## The idea\nThe authors noticed that a local edit lives in a few tokens. Pasting only the changed tokens from a normal edit back into the original kept the edit intact. Outside the edited box, the result differed from the input about as much as a plain compress-and-decompress round trip. Think of a restorer fixing a stained corner of a painting: they mark the corner and leave the canvas alone.\n\n## How it works\n1. **Predict an edit map.** A map predictor reads the image and the instruction. In one pass it outputs a sparse edit map: a mask of tokens that should change. It is repurposed from the editing transformer itself, so it already understands images and instructions.\n2. **Edit only marked tokens.** A sparse editor, fine-tuned from the same model, runs the usual cleaning steps on marked tokens only. That is where the saving comes from.\n3. **Copy the rest.** Unmarked tokens are copied unchanged from the input, so they cannot drift.\n4. **Optional user maps.** Because the map is explicit, a user can supply one to steer where the edit happens.\n\nThe team tested it on the FLUX.2 [klein] 9B and FLUX.1 Kontext [dev] image editors and the EditAnything video editor.\n\n## Results\n- **Compute:** Across few-step and many-step image editors and the video editor, transformer compute drops 2.8 to 3.9 times versus regenerating everything. An edit that needed a full image's worth of work now needs roughly a quarter to a third.\n- **Quality and preservation:** The authors report high-quality edits and better preservation of unedited content than RegionE and SpotEdit, the prior region-skipping methods.\n- **Multi-turn editing:** They ran 10 sessions of 20 local edits each on Kontext-Bench images, scoring quality and preservation with GPT-4o. Since untouched tokens are copied every turn, editing stays drift-free.\n- **Map accuracy:** Predicted maps are checked against human annotations on the MagicBrush benchmark.\n\nThe sources I could read gave only these headline numbers, not per-model scores.\n\n## Why it matters\nPhoto and video apps run many small edits in long sessions. Cheaper edits mean faster replies and lower server bills. Drift-free edits build trust: fixing a sleeve should not alter a face. The wider lesson for transformer efficiency: many tasks only need a few tokens recomputed, and a learned map finds them.\n\n## Caveats\nEach new base model needs two extra trained parts: the map predictor and the sparse editor. Savings depend on edits being local; a global change like \"make it a watercolor\" touches most tokens and should save little. A wrong map could miss part of the change. I could not access the full paper text, so training data and stated limitations are not covered here.\n\n## Key terms\n- **Diffusion transformer:** an image generator that removes noise step by step, using a transformer network at each step.\n- **Token / latent:** a small compressed patch of the image that the model processes as one unit.\n- **Edit map:** a mask marking which tokens should change for a given instruction.\n- **Drift:** unwanted changes to parts of an image that the user did not ask to edit.\n- **Region skipping:** earlier speed-up tricks that avoid recomputing some image areas during editing.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2612.11567",
+     "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "authors": [
+      "Xingyu Yi",
+      "Chen Zhao",
+      "Yunshen Zhou",
+      "Xin Guo"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 37,
+     "tldr": "An AI model speeds up its own GPU kernels and serving stack about 10x, while a separate, untouchable checker blocks fast-but-wrong kernels that ordinary benchmark tests let through.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.11567",
+     "pdf_url": "https://arxiv.org/pdf/2612.11567",
+     "summary_md": "## In one sentence\nArmil lets an AI model speed up the very software it runs on, its GPU kernels and serving code, while an independent checker it cannot touch blocks any \"faster\" change that quietly computes the wrong numbers.\n\n## Background you need\nA GPU kernel is a small program that does one math job, such as a matrix multiply, on a graphics chip. Serving and training AI models depends on thousands of these. Recursive self-improvement means a model improves the system it lives on, then runs on that improved system. A \"promotion\" accepts a change into the live system.\n\n## The problem\nLanguage models now write fast kernels well. The hard part is knowing a fast kernel is also correct. Most loops accept a change if overall metrics look fine, such as replayed outputs staying close to old ones. Silent numerical bugs slip through, appearing only under many simultaneous requests or unusual memory layouts. Worse, once a buggy kernel becomes the baseline, a correct fix can look \"worse\" and get rejected. The authors call this lock-in. In their training test it raised final loss by about 9 to 9.5 percent.\n\n## The idea\nThink of a chef allowed to redesign the kitchen for speed. An inspector checks every dish against a fixed recipe book. The chef cannot rewrite the recipe book or bribe the inspector. Armil plays the chef. Its checker, called Aritheia, is the inspector. Speed only counts once the inspector signs off.\n\n## How it works\n1. **One model, three jobs.** A single self-hosted model acts as Optimizer, Verifier and Scheduler. The Optimizer profiles the live service, uses a Roofline model (a chart of the speed limit set by compute or memory) to find slow spots, and proposes kernel patches or runtime settings.\n2. **A locked trust boundary.** Test templates, reference answers and acceptance thresholds live in a separate trusted area that patches cannot edit.\n3. **Operator-level checks.** Aritheia tests each changed operation alone: bit-exact matches, proven error limits, math identities, repeatability and cross-device agreement.\n4. **A controller decides.** The Scheduler weighs gain against downtime, risk and budget. An automated controller promotes or rolls back, reverting on crashes, memory exhaustion, any benchmark accuracy drop, or under 98 percent agreement on the top predicted next word.\n\n## Results\nOn an eight-GPU serving stack for a large open model, the system promoted 11 versions. Throughput at 128 simultaneous requests rose from 75.40 to 766.51 correct answers per minute, about 10 times more. Replaying 128 of the optimizer's own tasks fell from 493.3 to 56.7 seconds. Prompt processing sped up about 14 times; token generation about 2.8 times.\n\nIn training, two of four TPU workloads became 1.61 to 1.64 times faster while passing loss checks. On A100 GPUs, small mixture-of-experts models reached median speedups up to 2.79 times.\n\nCorrectness is the headline. Four deliberately faulty candidates passed replay or output-tolerance tests but failed Aritheia, which still accepted a valid fused kernel. In a text-to-speech test, both setups reached a 1.72 times speedup. But simple one-request screening let errors through at 3,007 of 3,072 held-out positions; Aritheia allowed none.\n\n## Why it matters\nTeams already let AI agents tune kernels. This paper shows \"looks fine on the benchmark\" is not a safe gate. Its design separates who proposes from who checks, and checks each operation. Serving and training teams could cut costs without hidden accuracy damage.\n\n## Caveats\nSeveral findings rely on bugs the authors planted on purpose and a small set of workloads. Each operation needs a written spec and reference, so new operators need new templates. Gains were much larger for prompt processing than token generation. Results depended on hardware: a TPU defect ruled out some faster candidates.\n\n## Key terms\n- **Kernel:** a small GPU program doing one math step.\n- **Promotion:** accepting a candidate change into the live system.\n- **Replay screening:** rerunning past tasks and accepting a change if results stay close.\n- **Lock-in:** a buggy change becomes the baseline, so real fixes get rejected.\n- **Roofline model:** a quick estimate of whether code is limited by compute or by memory speed.\n- **Trust boundary:** the line the model's code changes may not cross.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.00978",
+     "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+     "authors": [
+      "Kairos Team (ACE Robotics)"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 31,
+     "tldr": "A 15-billion-parameter robot model pretrained on 200,000 hours of first-person human video learns to follow instructions at any level of detail, lifting real humanoid success from 46.4% to 75.0% as data scales.",
+     "image": "https://arxiv.org/html/2612.00978v1/kairos32_teaser.png",
+     "abs_url": "https://arxiv.org/abs/2612.00978",
+     "pdf_url": "https://arxiv.org/pdf/2612.00978",
+     "summary_md": "## In one sentence\nKairos 3.2 is a robot \"brain\" trained on 200,000 hours of first-person human video so that it does exactly what it is told, at any level of detail, even when the instruction changes mid-task.\n\n## Background you need\nA world-action model is a neural network that predicts both what the scene will look like next and which motor commands the robot should send. Egocentric video is footage filmed from a person's own point of view, such as from a head-mounted camera. Many robots pair a slow planner (System 2) with a fast executor that moves the body (System 1). This paper builds a better executor.\n\n## The problem\nA robot may know how to pick up a cup and still ignore an instruction like \"clear the table, but leave the glass.\" The authors call the missing ability steerability: the executor must follow the current instruction, whether that is a whole goal, a subtask, or a small nudge like \"a bit to the left.\" Two things block this. Training videos usually have one caption per clip, so fine-grained instructions are never learned. And human videos contain no robot motor commands.\n\n## The idea\nTreat steerability as something to learn during pretraining, not to patch in afterwards. It's like training a kitchen assistant by narrating every level, \"make dinner,\" \"chop the onion,\" \"smaller pieces,\" while they watch you, even though their hands differ from yours.\n\n## How it works\n1. **Instruction trees.** Each video is cut into nested segments: long-horizon task, subtasks and single atomic actions. Every segment gets several reworded instructions of varying detail.\n2. **Two kinds of action labels.** A separate model turns frame-to-frame changes into compact 32-number \"latent actions\" (a summary of how things moved). Where real motion is known, it goes into OmniUAS, a shared 256-number format for human hands, robot hands and whole-body motion.\n3. **Latent2Real.** A diffusion model (a network that builds an output by gradually cleaning up noise) predicts both action types at once. The two share attention but keep separate feed-forward layers, so they don't interfere. It also predicts future video in a single pass and uses that as context for acting.\n4. **Agent loop.** In deployment, the executor runs alone and calls a large cloud planner (GPT-6 Astra) only at critical moments. A learned world model can also imagine the outcome of candidate actions and pick the best.\n\n## Results\nOn a Unitree G1 humanoid robot with dexterous hands, few-shot success across 10 tasks rose from 46.4% to 75.0% as pretraining grew from 50,000 to 200,000 hours. Training on real robot actions alone reached 50.0%; latent actions alone scored 0%. With no task-specific demonstrations, the model reached 62% on picking and placing unfamiliar objects and 54% on wiping spilled water. One human demonstration video lifted coffee pouring from 0% to 70%.\n\nOn simulated benchmarks with the agent loop, it scored 96.5% on LIBERO-Plus and 84.2% on RoboCasa50. On RoboTwin 2.0 it scored 90.6%, or 91.3% with world-model action selection. A full-episode GPT-6 Astra agent scored 90.6% on LIBERO-Plus and 88.4% on RoboTwin. The planner was called in only 23.6% of episodes, about 1.09 times on average.\n\n## Why it matters\nHuman video is cheap and plentiful, while robot demonstrations are slow and costly to collect. This work shows a way to turn that video into robot skill that keeps improving with scale. A steerable executor also means expensive cloud planner calls are needed only rarely.\n\n## Caveats\nScaling was tested only up to 200,000 hours, so it is unclear whether gains continue. The demonstration-video results cover just two tasks. One policy call takes about 162 milliseconds on an NVIDIA Jetson AGX Thor, not counting language-model encoding. Some zero-shot tasks stay weak, like banana sweeping at 10%. Outside replication is still pending.\n\n## Key terms\n- **Steerability:** following the current instruction at any level of detail, even when it changes.\n- **World-action model:** a network that predicts future scenes and robot actions together.\n- **Latent action:** a compact learned summary of motion, extracted from unlabeled video.\n- **OmniUAS:** a shared 256-number format for human, hand and whole-body robot motion.\n- **Zero-shot:** doing a task with no examples of it.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.09310",
+     "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+     "authors": [
+      "Chengxiang Huang",
+      "Haopeng Zhang",
+      "Rui Dai",
+      "Kaikui Liu",
+      "Xiangxiang Chu",
+      "Piotr Koniusz"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 86,
+     "tldr": "ECOS stabilizes language-model self-distillation by detecting training targets that would make the model abruptly stop exploring and toning them down, giving higher and far more consistent accuracy across runs.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.09310",
+     "pdf_url": "https://arxiv.org/pdf/2612.09310",
+     "summary_md": "## In one sentence\nECOS makes a popular way of training language models on their own answers more reliable, by spotting and softening training signals that would make the model suddenly stop exploring and collapse.\n\n## Background you need\nIn self-distillation, a model learns from a slightly better copy of itself, called the teacher. Here the teacher is a smoothed average of the student's recent weights, and it also gets to see the verified correct answer. \"On-policy\" means the student is graded on text it wrote itself, word by word. Entropy measures how spread out the model's choices are: high entropy means it still considers several next words, low entropy means it always picks the same one.\n\n## The problem\nPlain on-policy self-distillation gives rich feedback on every word, but the signal can be weak. A trick called reward extrapolation pushes the student further than the teacher suggests, widening the gap between them to sharpen learning. That extra push is risky. Across different random seeds (the starting dice rolls of a training run), some runs train fine while others collapse within a few steps. Collapsed runs show the same signature: entropy drops sharply, sampling becomes almost fixed, and answers become short and broken. The result is wasted compute and results that depend on luck.\n\n## The idea\nCollapse is really a loss of exploration. So before using each sharpened target, ECOS asks how much it would shrink the model's entropy. Think of a driving instructor who lets a student brake firmly, but grabs the wheel if the braking is far harsher than the instructor's own.\n\n## How it works\n1. The student writes complete answers to problems. The teacher scores the same text word by word.\n2. As in earlier work, the training target is extrapolated: pushed past the teacher's view to sharpen the lesson.\n3. For each answer, ECOS computes an \"entropy-flux\" score from that single sample. It predicts how much the target would lower entropy, including knock-on effects on later words.\n4. The teacher's own score sets a budget for how much entropy loss is acceptable, scaled by the extrapolation strength. Targets within budget pass unchanged.\n5. Targets over budget are replaced by the closest target that fits. This needs no extra model passes or extra samples.\n\n## Results\nThe team tested Qwen3 student models at 1.7, 4 and 8 billion parameters on five tasks with checkable answers: four science reasoning subjects and one tool-use task. Baselines were plain and extrapolated self-distillation, with matched budgets and seeds.\n\n- ECOS had the best average accuracy at every model size. It ranked first or tied for first in 12 of 15 settings, and in the top two in all 15.\n- It matched or beat the extrapolated baseline in 14 of 15 settings. Average gains reached 3.2 points, with a best case of 7.8. The one loss was 0.3 points.\n- Stability improved most where training was fragile. On physics with the 1.7B model, ECOS averaged 52.2% with a seed-to-seed spread of 4.7 points. The extrapolated baseline averaged 40.5% with a spread of 13.3, and its worst seed scored just 25%.\n- As an early warning, the entropy-flux score flagged all ten collapsing physics runs first. The teacher-student gap flagged none.\n- Removing the knock-on-effect term dropped physics accuracy from 54.6% to 29.2%.\n\n## Why it matters\nTeams fine-tuning reasoning or tool-using models want methods that work on the first run, not the third. ECOS adds a cheap safety check without extra compute.\n\n## Caveats\nOnly Qwen3 models and five tasks were tested. The best extrapolation strength still varies by task and model size, so tuning remains. Several key ablations used only the fragile physics 1.7B setting. Gains were not universal, with one small drop.\n\n## Key terms\n- **Self-distillation**: a model learning from a slightly improved copy of itself.\n- **On-policy**: training on outputs the model itself just produced.\n- **Reward extrapolation**: pushing the training target beyond the teacher's view to sharpen learning.\n- **Entropy**: how varied the model's word choices are; low means near-fixed output.\n- **Collapse**: a run where the model abruptly degrades into short, repetitive answers."
+    }
+   ]
+  }
+ ]
+}
