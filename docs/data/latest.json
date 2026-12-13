@@ -1,102 +1,78 @@
 {
- "date": "2026-12-12",
- "generated": "2026-12-12T10:46:34+00:00",
+ "date": "2026-12-13",
+ "generated": "2026-12-13T10:42:05Z",
  "news": [
   {
-   "title": "OpenAI ships GPT-6.3 Astra with native audio and video understanding",
-   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-   "source": "VentureBeat",
-   "summary": "OpenAI's new flagship reads audio and video directly and adds a Persistent mode that can work on its own for more than a day. It keeps GPT-6.2 Astra's API price, runs about 25% faster, and arrives three weeks after developers criticised the previous release.",
+   "title": "Two-thirds of Texas's planned data centers have no customer yet, ERCOT audit finds",
+   "url": "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
+   "source": "Fortune",
+   "summary": "An ERCOT survey found 286 of 429 proposed large sites have no buyer for the computing they plan to sell. Together the projects want 177.4 GW, almost twice the most the Texas grid has ever delivered at once, and the separate audit removed 18 of 362 projects from the queue.",
    "image": null,
    "ts": 1797012000
   },
   {
-   "title": "Anthropic raises its misalignment risk rating and delays its next pretraining run",
-   "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
-   "source": "Interesting Engineering",
-   "summary": "An update to Anthropic's Risk Report moves misalignment risk from \"very low\" to \"low\" and automated AI research risk to \"uncertain\", citing its internal Model 7. Pretraining of the next frontier model is pushed to January, with new security and sign-off safeguards.",
+   "title": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on entry-level work",
+   "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/",
+   "source": "TechStartups (via Bloomberg)",
+   "summary": "Bloomberg reports the bank may hire fewer bankers from rivals and offer fewer 2028 summer internship spots. No final decision has been made, and a spokesperson said overall summer hiring plans have not changed much.",
    "image": null,
-   "ts": 1796932800
+   "ts": 1797019200
   },
   {
-   "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-   "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
-   "source": "The Next Web",
-   "summary": "The pick comes three weeks after Anthropic's stock market debut. Time's profile covers his decision to hold back the Mythos model and includes critics who warn about the race toward superintelligence.",
+   "title": "Army awards Carnegie Robotics $606M to make logistics trucks drive themselves",
+   "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+   "source": "Breaking Defense",
+   "summary": "The first production contract for the Autonomy Transport Vehicle System runs through 2036. Carnegie will supply kits that let Palletized Load System trucks drive autonomously, so convoys need fewer soldiers.",
    "image": null,
-   "ts": 1796911200
+   "ts": 1797004800
   },
   {
-   "title": "TRACE Act would make Hugging Face and GitHub verify who downloads some AI models",
-   "url": "https://www.androidheadlines.com/2026/12/open-source-ai-models-real-name-id-checks-bill.html",
-   "source": "Android Headlines",
-   "summary": "A bipartisan House bill from Reps. Gottheimer and Moolenaar would require identity checks for people who upload or download covered foreign-adversary or high-capability models. Fines could reach $50,000 for platforms and $10,000 for users; the bill still needs committee review.",
-   "image": null,
-   "ts": 1796940000
-  },
-  {
-   "title": "House vote stalls defense bill carrying AI chip export curbs",
-   "url": "https://fourweekmba.com/ai-house-stalls-ndaa-chip-curbs-197-224-14-republicans-defect/",
-   "source": "FourWeekMBA",
-   "summary": "The House rejected the rule to bring the FY2027 defense bill to the floor, 197 to 224, with 14 Republicans voting no. That leaves bundled measures restricting advanced AI chips and remote compute access for China in limbo.",
-   "image": null,
-   "ts": 1796943600
-  },
-  {
-   "title": "Nvidia researchers: 1 in 17 AI-written CUDA kernels that pass tests are still unsafe",
-   "url": "https://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels",
+   "title": "Decoy video games slow down AI hacking agents in a cloud test",
+   "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
    "source": "Help Net Security",
-   "summary": "Of 2,876 AI-generated GPU kernels that passed their tests, about 5.9% had hidden memory or thread-safety bugs. Sanitizers and in-loop LLM auditing caught far more than output tests did (see today's GPU Kernels paper, KernelArmor).",
+   "summary": "Tracebit planted games like Tetris and Pong in a deliberately weak AWS account, with a fake high-privilege key as the prize. Seven frontier attack agents completed 21% fewer goals and took 2.7 times longer, though most still reached at least one goal.",
+   "image": null,
+   "ts": 1796997600
+  },
+  {
+   "title": "AI agent finds HDCP 2.x private keys in the firmware of 303 monitor models",
+   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+   "source": "Binary Ninja",
+   "summary": "An AI agent scanning public firmware recovered 12 receiver keys across 31 brands, including Samsung, LG and ASUS. With one more secret pulled from a phone, the researcher built a board that decrypts protected HDMI video.",
+   "image": null,
+   "ts": 1796925600
+  },
+  {
+   "title": "Alibaba's Qwen-SVG writes images, animation, text and sound as a single SVG code file",
+   "url": "https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875",
+   "source": "Alibaba Cloud Blog",
+   "summary": "The Qwen team represents pictures as SVG paths, text as text elements and audio as coefficients that a small JavaScript decoder plays back. Every output is editable code, though the team admits SVG limits how detailed results can be.",
+   "image": null,
+   "ts": 1796976000
+  },
+  {
+   "title": "UK AI Security Institute drafts its first technical best practices for frontier labs",
+   "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "source": "UK AI Security Institute",
+   "summary": "The three draft practices cover monitoring risky internal deployments, being open about automating AI research, and documenting risk for high-stakes work. They were written with frontier developers and experts, and AISI is asking for comments over the coming months.",
    "image": null,
    "ts": 1796904000
   },
   {
-   "title": "Google launches Gemini Transcribe models for live and long recordings",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "source": "Google",
-   "summary": "Gemini Transcribe Live 1 streams speech-to-text for voice agents and noisy calls, while Gemini Transcribe 1 handles recordings up to eight hours with timestamps and speaker labels. Both accept up to 1,000 custom terms and are available in the Gemini API.",
+   "title": "YouTube stops paying subscription royalties on fully AI-generated music",
+   "url": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
+   "source": "9to5Google",
+   "summary": "AI-made tracks no longer share in YouTube and YouTube Music Premium payouts. A new detector flags AI vocals that imitate a real artist, and flagged tracks stay demonetized even without a takedown request.",
    "image": null,
    "ts": 1796922000
   },
   {
-   "title": "Midjourney V9 adds live previews, a 4K upscaler and a thinking mode",
-   "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
-   "source": "AlphaSignal",
-   "summary": "Midjourney's new default image model shows previews as you type, renders text better and can reason through complex prompts. It is available to subscribers on web and Discord, with no API or open weights, and standard generations cost about 20% more.",
+   "title": "Brain-decoding startup Kaon launches with $265M from a16z and UC Investments",
+   "url": "https://www.fiercebiotech.com/medtech/kaon-emerges-stealth-265m-decipher-brains-neural-code",
+   "source": "Fierce Biotech",
+   "summary": "Co-founded by UCSF neurosurgeon Eddie Chang, Kaon builds AI models of brain activity to restore speech to people who cannot talk. It expects first clinical studies next year and is also studying signals tied to depression, pain and OCD.",
    "image": null,
-   "ts": 1796868000
-  },
-  {
-   "title": "DeepMind veterans' Latent Labs unveils Latent-X3 and signs AbbVie deal",
-   "url": "https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/",
-   "source": "Fortune",
-   "summary": "Latent-X3 designs antibodies with finer control over what they bind to, and AbbVie will use it across immunology, neuroscience and oncology. Early lab tests are promising, but the designs have not yet been tested in living organisms.",
-   "image": null,
-   "ts": 1796907600
-  },
-  {
-   "title": "AI fintech Rogo raises $400M at a $3.75B valuation",
-   "url": "https://www.unite.ai/rogo-raises-400m-series-e-at-3-75b-valuation-to-expand-financial-ai/",
-   "source": "Unite.AI",
-   "summary": "Bessemer and General Catalyst co-led the Series E for Rogo, whose AI builds research, models and memos for banks and investors. The company says annual recurring revenue passed $100 million, nearly six times its level at the start of 2026.",
-   "image": null,
-   "ts": 1796918400
-  },
-  {
-   "title": "Google DeepMind engineer Robert O'Callahan quits over the pace of AI",
-   "url": "https://officechai.com/ai/google-engineer-robert-ocallahan-quits-says-his-team-was-working-on-faster-and-cheaper-ai-chips-while-ai-is-already-progressing-too-fast/",
-   "source": "OfficeChai",
-   "summary": "The longtime engineer said his team's chip-design tools would make AI cheaper and faster, which he no longer thinks is good for people right now. He plans to return to open-source debugging projects.",
-   "image": null,
-   "ts": 1796936400
-  },
-  {
-   "title": "TensorFlow 2.22 ships as Google limits the framework to critical fixes",
-   "url": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
-   "source": "Help Net Security",
-   "summary": "The release adds Python 3.14 support and stops installing TensorBoard by default. Google says it will now spend TensorFlow resources only on critical bugs and dependency updates, steering new work toward Keras 3 and JAX.",
-   "image": null,
-   "ts": 1796893200
+   "ts": 1796914800
   }
  ],
  "tracks": [
@@ -106,25 +82,25 @@
    "color": "#22d3ee",
    "papers": [
     {
-     "id": "2612.04217",
-     "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+     "id": "2612.16984",
+     "title": "Can Coding Agents Build Search Engines?",
      "authors": [
-      "Kangjia Zhao",
-      "Chenglong Li",
-      "Xingwei Qu",
-      "Wei Chow",
-      "Haozhan Shen",
-      "Yuhao Xia",
-      "Jiajun Li",
-      "Lingdong Kong"
+      "Jianlyu Chen",
+      "Bingyu Yan",
+      "Haoran Jin",
+      "Niklas Muennighoff",
+      "Jianjin Zhang",
+      "Nan Wang",
+      "Jiahao Wang",
+      "Lei Xiong"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "A new 207-task benchmark shows that AI assistants working on a computer already in use usually fail to notice on-screen context the user leaves unsaid; even the best model succeeds only 59.9% of the time.",
-     "image": "https://arxiv.org/html/2612.04217v1/registration-outcomes.png",
-     "abs_url": "https://arxiv.org/abs/2612.04217",
-     "pdf_url": "https://arxiv.org/pdf/2612.04217",
-     "summary_md": "## In one sentence\nThe authors built a test of 207 everyday chores on a computer that is already being used. It checks whether AI assistants notice what is on the screen before acting, and most of today's best models fail more often than they succeed.\n\n## Background you need\nA computer-use agent is an AI model that operates a computer for you. It can type commands into the shell (the text window where programs run by typed instructions) or click around the screen like a person would. A personal assistant agent works on *your* machine, where your apps, files and meetings are already open. People rarely spell everything out. They assume the assistant can see what they see.\n\n## The problem\nMost agent tests start from a clean, empty desktop and give a complete instruction. Real requests are not like that. \"Send Sam the report\" may mean the half-finished draft open in the editor, not the old file on disk. \"Share my screen\" is risky if a private chat window is visible. An agent that follows the words literally can do something valid but wrong. It might set a calendar event in the wrong timezone or email a file that is still copying. Today's agents also pick shell or screen by fixed habit, not by looking at the situation.\n\n## The idea\nThink of a new house-sitter told to \"water the plants.\" A good one notices that one pot is already soaking, and that the owner is on a video call in the next room. The benchmark, called ShellOrScreen, hides the key context only in the computer's current state. The request never mentions it. To succeed, the agent must look around first, work out what the user really means, and then choose what to do, when to do it, and which channel to use.\n\n## How it works\n1. **A lived-in computer.** Each task runs in an Ubuntu virtual machine (a simulated computer) set to the same prepared state. Open windows, running downloads, ongoing calls and settings hold the hidden context.\n2. **Four kinds of situations.** The 207 tasks come from 61 templates. They cover current content (83 tasks), accounts and settings (28), uses and agreements (47), and ongoing activities (49).\n3. **Realistic tools and limits.** The agent can click, run shell commands, view files, take screenshots, wait, or ask the user. If it asks, the user replies that they are busy and it should use its own judgment.\n4. **Strict grading.** Automatic checks inspect output files, app state, event logs and the final reply. A second score also penalizes runs that take far more steps than needed.\n\n## Results\nThe team tested 15 models. The best, Claude Opus 5.5, finished 59.9% of tasks. GPT-6 Astra reached 52.2% and GPT-6.1 Sol 48.8%. Thirteen of the 15 models passed fewer than half. No model passed even 40% of the \"ongoing activities\" tasks, such as a sync or a screen share already in progress.\n\nTwo published rules for choosing between shell and screen barely helped. One moved success up by 1.6 points; the other dropped it by 3.5 points. Better information helped a lot, though. On a 61-task subset with seven models, average success was 37.5%. Giving the relevant facts raised it to 67.9%. Also stating what the user meant raised it to 82.2%, and every model then passed at least three in four tasks. So the main bottleneck is noticing context, not carrying out the clicks.\n\n## Why it matters\nCompanies are shipping assistants that act on people's real desktops. This benchmark measures the failure that users will actually feel: the assistant did what you said, not what you meant. It also suggests where to invest. Better ways to gather and surface on-screen context may pay off more than new routing rules.\n\n## Caveats\nThe prompt experiments cover only 61 tasks and seven models. Only nine tasks include a follow-up request, and few runs were repeated, so small score gaps may be noise. Everything runs in one Linux virtual machine, not on Windows or macOS. The top model also used many more steps and tokens than its rivals, which costs time and money.\n\n## Key terms\n- **Computer-use agent:** an AI model that operates a computer by clicking, typing and running commands.\n- **Shell:** a text window where you control the computer by typing commands.\n- **Common ground:** the shared context people assume without saying it.\n- **Virtual machine:** a simulated computer running inside another computer, easy to reset.\n- **Benchmark:** a fixed set of tasks used to compare systems fairly.\n"
+     "source": "Hugging Face Trending",
+     "upvotes": 31,
+     "tldr": "A 47-task benchmark shows that coding agents can usually ship a working search system but struggle with hidden test queries, speed limits and using feedback, with the best setup scoring 52.7 out of 100.",
+     "image": "https://arxiv.org/html/2612.16984v1/leaderboard.png",
+     "abs_url": "https://arxiv.org/abs/2612.16984",
+     "pdf_url": "https://arxiv.org/pdf/2612.16984",
+     "summary_md": "## In one sentence\nThe authors built a test of 47 realistic jobs to see whether AI coding agents can build and tune working search engines on their own, and found that even the best agent earns only about half the available points.\n\n## Background you need\nA coding agent is a language model that works in a software environment. It writes files, runs commands and retries without human help. A harness is the program that wraps the model and gives it those tools; Claude Code and Codex CLI are two examples. Retrieval-augmented generation (RAG) means a system first searches for relevant documents, then has a model write an answer based on them.\n\n## The problem\nBuilding a good search system for a specific job is still expert work. Think of search over legal documents, tuned and kept fast. Existing coding benchmarks mostly ask whether code runs or passes unit tests. They rarely test unseen questions or speed and memory limits.\n\n## The idea\nTreat the agent like a contractor who gets the keys to a workshop and some sample questions, then hands over the finished product. The client then judges it on a secret set of questions the contractor never saw. Acing the samples is not enough.\n\n## How it works\n1. **Tasks.** The benchmark, called Search-Engine Bench, has 47 tasks. 31 are core search pipelines, 8 involve training a model, and 8 are RAG systems. Data ranges from text and tables to code and embedding vectors (lists of numbers that stand for meaning), across fields like law and biomedicine.\n2. **Development stage.** Each agent works in an isolated container (a sealed-off computer) with restricted network access and public validation data. It gets roughly 1 to 6 hours, depending on the task.\n3. **Evaluation stage.** A fresh container grades the delivered system on private held-out queries. Some tasks also set memory and speed limits.\n4. **Scoring.** Each task scores from 0 to 1. Cheating, such as hard-coding answers or tampering with the grader, forces a zero. The overall score is the average across all 47 tasks, shown on a 0–100 scale.\n5. **Analysis.** The authors ran 14 model–harness combinations, each trying every task once, for 658 runs in total.\n\n## Results\nThe top setup, Claude Fable 5.2 inside Claude Code, scored 52.7. Claude Opus 5.5 scored 48.4, GPT-6.1 Sol 46.4 and GPT-6 Astra 45.9. Fable's lead over Opus was not statistically significant (p = 0.187). All eight open-weight models (models whose weights anyone can download) scored below 30. The best of them was DeepSeek V4.1 Flash at 27.6.\n\nAgents usually ship something that runs. 82.2% of runs earned some points, but only 21.4% reached 50 and just 2.3% earned a perfect score. Of the 17.8% that scored zero, most missed a quality threshold (38 runs), crashed or broke the interface (30), or exceeded time or memory limits (27).\n\nOn one biomedical task, one model answered all 8 public questions correctly but matched zero of the 20 private ones. GPT-6.1 Sol matched 13. In a speed-limited nearest-neighbor search task, Kimi K3 found the right results but broke the 15-millisecond limit on all 30 queries. Agents also often ignored their own validation feedback or left known bugs unfixed.\n\n## Why it matters\nTeams hoping to hand search work to agents learn that agents draft well but are not yet reliable engineers here. The public-versus-private split also shows that agents optimizing only what they see will overfit.\n\n## Caveats\nEach task ran once, so the scores do not capture run-to-run variance. Models and harnesses are bundled together: GPT models used Codex CLI and everything else used Claude Code. Part of any gap may come from the harness. The failure analysis used a sample of 42 runs, labeled with help from model judges.\n\n## Key terms\n- **Coding agent:** a language model that writes and runs code in a loop to finish a task on its own.\n- **Harness:** the software around the model that provides its tools, such as a terminal and file editing.\n- **Held-out queries:** test questions hidden during development.\n- **Overfitting:** doing well on the examples you tuned on but poorly on new ones.\n- **RAG:** search for relevant documents first, then generate an answer grounded in them.\n"
     }
    ]
   },
@@ -134,21 +110,21 @@
    "color": "#a78bfa",
    "papers": [
     {
-     "id": "2612.12957",
-     "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+     "id": "2612.16478",
+     "title": "Outlier-Preserved Quantization for Speculative Decoding",
      "authors": [
-      "Jeffrey T. H. Wong",
-      "Cheng Zhang",
-      "Wayne Luk",
-      "Yiren Zhao"
+      "Ziyang Ma",
+      "Zihong Zhang",
+      "Zuchao Li",
+      "Baoyuan Qi"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A team of AI coding agents searches for model-compression recipes and matching GPU code tailored to one chip, beating hand-designed methods by about 1.2 to 1.3 times in speed at equal accuracy after a 4-hour search.",
-     "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.12957",
-     "pdf_url": "https://arxiv.org/pdf/2612.12957",
-     "summary_md": "## In one sentence\nThe authors let a team of AI coding agents spend a few hours finding the best way to compress a language model for one specific graphics card. The custom recipes they found ran faster than hand-designed methods at the same accuracy.\n\n## Background you need\nQuantization stores a model's numbers with fewer bits, like rounding prices to the nearest dollar. It shrinks memory use and speeds up text generation, at some cost in accuracy. A GPU kernel is the small low-level program that actually does the math on the graphics card. Decoding is the step where the model writes its answer one token (word piece) at a time.\n\n## The problem\nResearchers usually propose one quantization method and try to show it wins everywhere. But the best choice depends on the exact model and chip. For example, NVIDIA's 4-bit format, NVFP4, reaches only 48% of its theoretical speed limit on the H200 GPU. Newer Blackwell chips have built-in instructions for 4-bit numbers that the H200 lacks. Tuning a recipe and its kernels by hand for every pairing takes rare expert time, so most deployments settle for a generic option.\n\n## The idea\nThink of a tailor versus an off-the-rack shop. Off-the-rack fits most people roughly. A tailor measures you and adjusts each seam. QScientist is an automated tailor: AI agents propose a compression recipe and the matching kernels, measure them on the real chip, keep what works, and try again.\n\n## How it works\n1. **A small agent team.** A supervisor reviews progress and rewrites stuck instructions. Three workers, each on its own GPU, focus on different parts of the model: the main matrix layers, the KV cache (the model's short-term memory of what it has read) and attention, and the model's recurrent layers. An integrator merges wins, and a research agent searches the literature. All of them run Claude Code with Opus 5.5.\n2. **What they may change.** Bit widths, number formats, how scaling is grouped, which parts get higher precision, and the kernels themselves. They cannot touch the scoring code, which is hidden from them.\n3. **Fast stand-in tests.** Testing the full model takes about 40 minutes per idea. Instead, agents test one repeating block of the model in about 2.8 minutes. These block scores predicted full-model quality and speed closely.\n4. **Three quality budgets.** \"Tight,\" \"Mid\" and \"Loose\" allow error just above existing 8-bit, NVFP4 and MACaQ methods. The search keeps the best speed for each budget.\n\n## Results\nThe main test model was Qwen3.8-27B. On an RTX PRO 6000 card, a 4-hour search produced a \"Loose\" recipe 3.15 times faster than the uncompressed model, with 88.8% average accuracy. MACaQ, a strong prior method, reached 2.50 times at 88.5%. That makes the new recipe 1.26 times faster at matched accuracy. On the H200, the 4-hour recipe ran 2.16 times faster than uncompressed at 89.6%, versus NVFP4's 1.76 times at the same accuracy.\n\nLonger searches kept improving. After 60 hours on the H200, the \"Loose\" recipe hit 3.35 times speed at 87.4% accuracy. In practice, a reply that took 10 seconds would take about 3. A 4-hour search cost roughly $42 to $59; the 60-hour search cost $583. The agents also found hardware-specific tricks. One 3-bit format sped things up 1.95% on the RTX card but slowed them 5.5% on the H200.\n\n## Why it matters\nTeams running models on their own GPUs could get a recipe tailored to their hardware for the price of a dinner. The work also shows AI agents doing real systems engineering, including kernel writing, under a controlled scoring setup.\n\n## Caveats\nThe quick block-level test cannot see errors that pile up across many layers. The setup targets single-user, small-batch local use, not busy data-center servers. Only two models from one family were tested, on two GPUs. Accuracy drops of one to three points still matter for some uses.\n\n## Key terms\n- **Quantization:** storing model numbers with fewer bits to save memory and time.\n- **GPU kernel:** a small program that runs one math operation on the graphics card.\n- **KV cache:** the model's stored memory of earlier text, reused while writing.\n- **Proxy:** a quick, cheap test used to estimate a slow, expensive one.\n- **Pareto frontier:** the set of options where you cannot gain speed without losing accuracy.\n"
+     "tldr": "OPQSpec compresses the small helper model in speculative decoding so it stays cheap without losing agreement with the big model, reaching up to 6.06x faster generation than normal decoding.",
+     "image": "https://arxiv.org/html/2612.16478v1/Improvement.png",
+     "abs_url": "https://arxiv.org/abs/2612.16478",
+     "pdf_url": "https://arxiv.org/pdf/2612.16478",
+     "summary_md": "## In one sentence\nThe authors shrink the small helper model used to speed up a large language model, and they do it so the helper keeps guessing the big model's next words correctly. The result is up to 6.06x faster text generation.\n\n## Background you need\nLarge language models write one token (a word or word piece) at a time, and each step is slow. Speculative decoding speeds this up. A small \"draft\" model quickly guesses several tokens ahead, and the big \"target\" model checks all the guesses in one pass. Quantization means storing a model's numbers with fewer bits, for example 3 or 4 bits instead of 16, so it runs faster and uses less memory.\n\n## The problem\nThe speedup depends on two things: how cheap the draft model is, and how many of its guesses the big model accepts. Quantizing the draft makes it cheaper. But it can also make it disagree with the big model more often. Every rejected guess is wasted work.\n\nStandard tools such as GPTQ and AWQ try to keep the small model's own output quality high. The authors argue this is the wrong target. A quantized draft can still write sensible text while ranking its candidate tokens differently, so the big model rejects more guesses. They call this the \"Speculative Gap\".\n\n## The idea\nThink of an assistant who drafts emails for a boss. A cheaper assistant helps only if the boss still signs most drafts unchanged. The drafts must sound like the boss, not just be good. OPQSpec compresses the draft while checking that it still \"thinks like\" its uncompressed self. It focuses on outliers: rare, very large internal values that strongly shape which token wins.\n\n## How it works\n1. **Measure what matters.** Sample text runs through the model. Each compressed candidate is scored against the full-precision draft. The score mixes an error measure that stresses large activations (internal signals between layers) at 60%, a direction-similarity check at 30%, and a distribution-similarity check at 10%.\n2. **Spend bits where they help.** Parts of each layer can get different bit-widths. A trial-and-error search (simulated annealing) picks this mix under a fixed memory budget.\n3. **Rebuild the weights.** The compressed weights are adjusted, guided by how sensitive each one is.\n4. **Overlap checking and drafting.** The big model starts checking the first guesses (for example 2 of 6) while the draft writes the rest. If an early guess fails, leftover drafting is cancelled.\n\n## Results\nTests used Llama-2-Chat, CodeLlama-Instruct and Vicuna, with 7B-parameter drafts and 13B to 70B targets. Tasks covered code (HumanEval), math (GSM8K) and chat (MT-Bench). Baselines were Lookahead, Ouroboros and PEARL.\n\n- Best case: CodeLlama 7B to 34B on HumanEval ran 6.06x faster than normal decoding. A 60-second reply would take about 10.\n- Across tasks, speedups were mostly 2.1x to 5.3x; baselines mostly sat between 1x and 3.8x.\n- For a 70B target with PEARL, accepted tokens per round rose from 5.76 (EXL2 quantization) to 6.48.\n- At 4 bits on a 7B to 13B pair, OPQSpec reached 2.87x. GPTQ reached 1.65x, AWQ 1.96x and EXL2 2.67x.\n\n## Why it matters\nSpeculative decoding is already common in serving systems. This work shows a quantized draft should be judged by agreement with the big model, not standalone quality. That could let teams run drafts on cheaper GPUs without losing speed.\n\n## Caveats\nThe models are Llama-2 era, so newer models are untested. Very low bits backfired: 2-bit drafts made generation about twice as slow as normal decoding; 3-bit worked best. The search cost is not reported, and there is no 3-bit GPTQ or AWQ comparison. On MT-Bench, a rival method (QSpec) was faster in one comparison, 2.96x against 2.54x.\n\n## Key terms\n- **Speculative decoding**: a small model guesses ahead; a big model checks the guesses at once.\n- **Draft model**: the small, fast guessing model.\n- **Quantization**: storing model numbers with fewer bits.\n- **Acceptance length**: guessed tokens kept per round; higher means more speedup.\n- **Mixed precision**: giving model parts different bit-widths."
     }
    ]
   },
@@ -158,20 +134,20 @@
    "color": "#f472b6",
    "papers": [
     {
-     "id": "2611.29664",
-     "title": "Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long",
+     "id": "2605.16579",
+     "title": "Attend Locally, Remember Linearly: Linear Attention as Cross-Frame Memory for Autoregressive Video Diffusion",
      "authors": [
-      "Fu Dai",
-      "Haodi Quan",
-      "Kamal Taha"
+      "Kunyang Li",
+      "Mubarak Shah",
+      "Yuzhang Shang"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "By randomly jumping position numbers during training, a sparse-attention token picker trained on short 8K texts works at 64K and beyond, cutting training cost several-fold.",
+     "tldr": "Swapping half of a video model's cross-frame attention for a fixed-size memory keeps quality while making 900-frame videos up to 2.26x faster with less than half the memory.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2611.29664",
-     "pdf_url": "https://arxiv.org/pdf/2611.29664",
-     "summary_md": "## In one sentence\nThe authors show how to train the small \"picker\" inside sparse-attention language models on short, cheap text snippets so that it still picks the right words when the model later reads very long documents.\n\n## Background you need\nLanguage models use attention: for each new word, they look back over everything already read. Sparse attention saves work by looking at only the top few thousand earlier tokens (word pieces) instead of all of them. A small extra network, called an indexer, scores every earlier token and chooses which ones get looked at. Models also need to know where each token sits; most use rotary position encoding (RoPE), which bakes each token's position into its numbers.\n\n## The problem\nThe indexer is usually trained by copying the choices of the full model, a process called distillation. To work at a long context, it is normally trained on equally long text. DeepSeek reportedly used batches of 128K-token sequences, which is costly. Training on short text is much cheaper, but it breaks badly. An indexer trained on 8K-token text worked fine at 8K on DeepSeek-V2-Lite. At 16K, it found only 13% of the right tokens, and the model's error on text (perplexity) rose by more than 1,000%.\n\n## The idea\nThe authors traced the failure to position, not meaning. The indexer had simply never seen large position numbers, so it got confused by them. Their fix is like teaching someone to read house numbers on a long street by walking a short block. You skip ahead partway, so the numbers jump from 2,000 to 50,000. The walk stays short, but the learner sees both small and huge numbers.\n\n## How it works\n1. Take a short training text, for example 8K tokens. Pick a random cut point near the middle and add a random jump to every position after it. The words stay the same; only their position labels change, covering distances up to a target range such as 64K.\n2. Run the frozen full model with dense attention on the same shifted labels. Its attention pattern is the target.\n3. Train only the indexer to match that target. The large model itself is never changed.\n4. If the real input is longer than the trained range, squeeze the indexer's position labels to fit inside it. Only the indexer sees this squeezing.\n5. Optionally, shrink the indexer's stored keys to 3 or 4 bits per number and score them with a custom fused GPU routine. This needs no retraining.\n\n## Results\nOn DeepSeek-V2-Lite, the short-trained indexer with skipped positions matched one trained on 32K-token text. At 32K, both raised perplexity by about 1.2% and found about 73% of the right tokens. At 64K, the skip version raised perplexity by 0.88%, while the 32K-trained one rose by 4.75%. The naive 8K indexer failed completely there.\n\nTraining was much cheaper. On one H200 GPU, a training step per token cost 224 microseconds for the skip method, against 1,325 for 64K-length training.\n\nStoring keys at 4 bits used 34 bytes per token instead of 128, with almost no quality loss. The custom routine scanned 3-bit keys 1.6 to 2.2 times faster than a standard 16-bit one. Inside the vLLM serving engine, Qwen3-30B decoded 19% faster at 32K with 16 parallel requests. Llama-3.1-8B was 1.41 times faster at 128K with 4 requests.\n\n## Why it matters\nTeams that add sparse attention to an existing model can skip the most expensive part: collecting and training on very long sequences. The work also gives a clear diagnosis: the short-to-long gap is about position labels, which is easier to fix than poor understanding.\n\n## Caveats\nThe authors say the main win is lower training cost, not better quality. In some matched tests, long training plus position squeezing still did better. On retrieval puzzles, the skip method did worse when several hidden values had to be found. Speedups appear only for long inputs with several parallel requests. Short single requests were up to 37% slower. Most setups ran once, and only models first trained with full attention were tested.\n\n## Key terms\n- **Sparse attention**: looking back at only a chosen subset of earlier tokens instead of all of them.\n- **Indexer**: a small helper network that scores earlier tokens and picks which ones to look at.\n- **Distillation**: training a small model to imitate a larger, frozen one.\n- **Rotary position encoding (RoPE)**: a way of mixing each token's position into its numbers.\n- **Perplexity**: a measure of how surprised a model is by real text; lower is better.\n"
+     "abs_url": "https://arxiv.org/abs/2605.16579",
+     "pdf_url": "https://arxiv.org/pdf/2605.16579",
+     "summary_md": "## In one sentence\nThe authors make AI video generators remember earlier frames in a small fixed-size memory instead of an ever-growing one, so long videos need less memory and come out faster.\n\n## Background you need\nMany new video models write a clip in chunks, one frame block after another, each built on what came before. This is called autoregressive generation. Inside them, attention (the step where each piece of the picture looks at other pieces) normally keeps a KV cache: a stored copy of every past frame's key details. Linear attention is a cheaper alternative that squeezes the past into one fixed-size summary instead of keeping everything.\n\n## The problem\nThe KV cache grows with every new frame. The authors note that for a five-second 480p clip, this cache can pass 34 GB, more than the model itself. After about 14 chunks, attention takes roughly three quarters of the running time. That makes long or live, interactive video expensive or impossible on one GPU. Existing fixes either still keep a growing cache, only shrink each entry, or throw old frames away for good.\n\n## The idea\nThink of a film editor. For the frame on screen, they study every detail closely. For earlier scenes, they rely on a running set of notes that never gets longer than one page. The paper does the same: full, precise attention inside the current frame, and a fixed-size \"notebook\" memory for everything that came before.\n\n## How it works\n1. **Split the attention.** Each attention layer gets two branches. One uses normal attention, but only among pixels of the current frame, to keep fine spatial detail.\n2. **Add a fixed-size memory across frames.** The second branch is a linear attention memory. It uses an update rule with a \"forget\" knob, so it can overwrite stale information. Its size stays the same no matter how many frames exist.\n3. **Blend the two.** A small learned gate decides, per attention head, how much to trust the memory versus the current frame. In practice both stay active, with the gate near half and half.\n4. **Write memory only once per frame.** Video models clean up each frame over several noisy passes. The memory is updated only after the final, clean version, which avoids storing noise and cuts the number of writes.\n5. **Distill from a teacher.** They start from an existing 1.3-billion-parameter video model called Causal Forcing. First each layer learns to copy the teacher on its own. Then the most replaceable half (15 of 30 layers) or three quarters (23 layers) are swapped in and trained together. Under 2% of the model's weights are trained, using about 156 GPU-hours.\n\n## Results\nOn VBench, a standard video quality test, with short 81-frame clips:\n- The 50% version scored 87.17 on average quality, slightly above the teacher's 87.09. Flicker and motion smoothness improved a little.\n\nThe gains show up as videos get longer, all on one GPU:\n- At 501 frames, the 50% version was 1.40× faster and used 37 GB instead of 54 GB. Its overall score was also higher (80.60 versus 78.30).\n- At 921 frames, the 75% version was 2.26× faster. A clip that took about six minutes took under three. Memory fell from 88 GB to 40.5 GB.\n- At 1,005 frames, the original model ran out of memory. The 75% version finished in 179 seconds using 43 GB.\n\n## Why it matters\nMemory, not raw compute, is what stops video models from running long or in real time. A fixed-size memory means the cost of the next frame stops growing with the video's length. That helps streaming video, game-like interactive worlds, and anyone generating long clips on a single card. The recipe is also cheap: it retrofits an existing model rather than training a new one.\n\n## Caveats\nA fixed-size memory cannot hold every detail. Scores for spatial relationships and human actions dropped compared with the teacher. The more aggressive 75% version loses noticeable quality on long videos. For short clips there is no speed gain at all. Everything was tested on one base model and one GPU type. The paper has no dedicated limitations section.\n\n## Key terms\n- **Autoregressive generation:** making output one chunk at a time, each based on the earlier chunks.\n- **KV cache:** the stored record of past inputs that attention looks back at; it grows with length.\n- **Linear attention:** an attention variant that keeps a fixed-size summary of the past instead of every item.\n- **Distillation:** training a cheaper \"student\" model to imitate a stronger \"teacher\" model.\n- **VBench:** a common benchmark that scores generated videos on smoothness, consistency and image quality."
     }
    ]
   },
@@ -181,22 +157,21 @@
    "color": "#34d399",
    "papers": [
     {
-     "id": "2611.18754",
-     "title": "KernelArmor: End-to-End Agentic System for Establishing Memory and Thread Safety for CUDA",
+     "id": "2612.04377",
+     "title": "Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs",
      "authors": [
-      "Bodhisatwa Chatterjee",
-      "Mohamed Tarek Ibn Zaid",
-      "Sana Damani",
-      "Siva Kumar Sastry Hari",
-      "Christos Kozyrakis"
+      "Chengxi Liao",
+      "Yilin Liu",
+      "Ruijia Yang",
+      "Zeyi Wen"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "An LLM writes proof annotations and an extended verifier checks them, proving CUDA kernels free of memory and race bugs, and gating an AI kernel optimizer at only about 1% speed cost.",
-     "image": "https://arxiv.org/html/2611.18754v1/fig/proofwright2.0flow.jpg",
-     "abs_url": "https://arxiv.org/abs/2611.18754",
-     "pdf_url": "https://arxiv.org/pdf/2611.18754",
-     "summary_md": "## In one sentence\nKernelArmor is an AI-assisted tool from NVIDIA that mathematically checks whether GPU programs can ever read the wrong memory or collide with themselves, not just whether they pass tests.\n\n## Background you need\nA GPU kernel is a small program that runs on thousands of GPU threads at once. Writing fast ones, in the CUDA language, is hard, and AI agents now write many of them. Formal verification means proving, with a logic engine, that a program behaves correctly for every possible input. Proofs need annotations: written rules stating what must be true before, during and after each step.\n\n## The problem\nFast kernels can pass every test and still hide bugs. A thread might read past the end of an array for some unusual size. Two threads might write the same spot at once, a so-called race. Testing tools only see the inputs and timings they happen to run. Existing provers handle only a small slice of CUDA, and they need experts to write annotations by hand. When AI agents churn out thousands of tuned kernels, nobody has time for that.\n\n## The idea\nLet a language model do the tedious annotation work, but let a strict logic engine have the final word. Think of a student writing out a proof and a stern examiner checking every line. The student may be sloppy, but nothing passes unless the examiner agrees. A guard also makes sure the student never quietly rewrites the question.\n\n## How it works\n1. A preprocessor scans the kernel, flags features the system cannot handle, and rewrites tricky low-level code into calls with clear stated rules.\n2. A language model proposes annotations. It reads the code that launches the kernel to learn grid sizes. It also consults a growing \"CUDA Verification Handbook\" of strategies that worked before.\n3. An integrity guard strips the annotations and checks the code is byte-for-byte unchanged, so the model cannot \"fix\" a proof by changing the program.\n4. VerCors, an existing verifier the team extended by about 20,600 lines, tries to prove the kernel safe. Failures go back to the model for repair, for a limited number of rounds.\n5. Each kernel ends as verified, potential bug with a counterexample, or inconclusive. The extensions cover tensor cores (matrix-math units), packed loads, warp-level syncing, asynchronous copies, and library calls.\n\n## Results\nAcross 740 benchmark tasks with 1,370 kernels, it proved 11.4% safe and flagged potential bugs in 78.6%. Most flagged issues were integer overflow (53.4%) and misaligned memory access (30.1%).\n\nOn a known set of 56 memory bugs, it caught all of them. NVIDIA's Compute Sanitizer caught 35.7%, and cuCatch caught 71.4%. On 14 in-scope race tests, it found all 14, with no false alarms on race-free controls.\n\nCompared with the earlier prover ProofWright, it verified 89% of 100 simple kernels against 74%. ProofWright could not handle any of the larger 1,370-kernel set.\n\nThe key test put it inside an AI optimization loop using Claude Opus 4.8. Without checking, only 12 of 77 runs ended with a kernel proven safe. With KernelArmor as a gate, all 77 did. The gated kernels kept 99% of the ungated speedup, so safety cost about 1% speed.\n\n## Why it matters\nAI agents increasingly write the low-level code that runs large models. This work shows they can be held to a proof standard at little speed cost. Teams shipping generated kernels could catch rare crashes and silent data corruption before they reach production.\n\n## Caveats\nProofs hold only under stated assumptions, including that libraries like cuBLAS are correct. Races across streams, multiple GPUs, or CPU and GPU memory are out of scope. Many cases stay inconclusive, especially fused matrix kernels. Checking is slow: a typical verifier run took about 12 minutes, and cost was about $3.58 per task. Gating rejected a faster candidate in 13 of 77 runs. Only one set of models and hardware was tested.\n\n## Key terms\n- **GPU kernel**: a small program run in parallel by thousands of GPU threads.\n- **Race condition**: two threads touching the same memory at once, giving unpredictable results.\n- **Formal verification**: proving with logic that a program is correct for all inputs.\n- **Annotation**: written rules that tell a prover what should hold at each step.\n- **SMT solver**: an automatic logic engine that checks whether such rules can be violated.\n"
+     "tldr": "Dovetail keeps the KV cache in 4-bit floating point and runs attention on H100 FP8 tensor cores without unpacking to higher precision, serving up to 1.91x more concurrent requests than an FP8 cache with near-BF16 quality.",
+     "image": "https://arxiv.org/html/2612.04377v1/04_cache_to_compute.png",
+     "abs_url": "https://arxiv.org/abs/2612.04377",
+     "pdf_url": "https://arxiv.org/pdf/2612.04377",
+     "summary_md": "## In one sentence\nDovetail stores a language model's working memory in 4-bit numbers and feeds them straight into the 8-bit math units of an H100 GPU, so a server can handle far more users without slowing down.\n\n## Background you need\nWhen a chatbot writes a reply, it keeps a KV cache: a store of notes about every earlier word, so it does not reread the whole text each step. Engineers shrink it by storing numbers with fewer bits, such as FP8 (8-bit floating point) or FP4 (4-bit). A GPU kernel is a small, tightly tuned program that does one job, like attention (the step where the model looks back over its notes).\n\n## The problem\nRecent GPUs such as the H100 have fast hardware for 8-bit math, but none for 4-bit math. So existing 4-bit caches must unpack every number to 16 or 8 bits before computing with it. That unpacking can erase the speed gained from the smaller cache. Prior 4-bit kernels also focus on generating one token at a time. They mostly ignore \"append\", adding new text after a cached prefix.\n\n## The idea\nThe authors note that every 4-bit floating-point value can be written exactly as an 8-bit one. Widening it is like writing \"3\" as \"03\": nothing is lost and no scaling is needed. So the kernel can widen the 4-bit codes on the fly and run ordinary 8-bit attention. The scaling factors that restore the true sizes are applied afterward, to a much smaller set of numbers.\n\n## How it works\n1. **Packed storage.** Keys and values (the two halves of each cached note) are saved as 4-bit pages. Each block of 64 tokens shares one 16-bit scale factor. Queries (the current word's question) become 8-bit.\n2. **Scales applied late.** The key scales multiply the attention scores after they are computed. The value scales are folded into the attention weights before they mix the values. No full-precision copy of the cache is ever built.\n3. **Accuracy tweaks.** Before storing keys, Dovetail subtracts each channel's average and rescales channels. A short offline calibration picks the rescaling strength, and a matching adjustment moves onto the queries.\n4. **Plugging into a server.** It fits into vLLM, a popular open-source serving engine. The first 64 tokens and the newest tokens stay in 16-bit. Results from both parts are merged, and generation and append share one layout.\n\n## Results\nAll tests ran on H100 GPUs, with kernels written in TileLang, a language for writing GPU kernels. For generating tokens, the attention kernel was 1.39 to 1.69 times faster than FlashAttention-3 using an 8-bit cache. It was 1.15 to 2.02 times faster than the fastest earlier 4-bit kernel. In full serving tests on five models from 7 billion to 70 billion parameters, Dovetail fit 1.64 to 1.91 times as many simultaneous requests as an 8-bit cache. Per-step decoding throughput rose 1.25 to 1.77 times.\n\nQuality held up well. On Qwen3-8B, GSM8K math accuracy was 87.19% versus 87.57% with a 16-bit cache. Perplexity (a measure of how surprised the model is by text; lower is better) was 9.032 versus 9.002. The largest drops were about 1 to 1.3 points on MMLU-Pro and RULER, a long-context test.\n\n## Why it matters\nMemory, not raw compute, often caps how many users one GPU can serve. Roughly doubling capacity over the common 8-bit cache cuts the hardware needed per user. It works on H100s many companies already own. Other serving engines could adopt it.\n\n## Caveats\nEverything was measured on H100 only. Support for newer Blackwell GPUs is argued in principle but not tested. Some baselines got per-setting tuning while Dovetail used fixed rules, so comparisons are not perfectly matched. One 7B model was run beyond its native context length. Small accuracy losses remain on some long-context subsets.\n\n## Key terms\n- **KV cache:** stored notes about earlier tokens that the model reuses while generating.\n- **FP4 / FP8:** floating-point numbers using 4 or 8 bits, trading precision for space and speed.\n- **Tensor cores:** GPU units specialized for fast low-precision matrix math.\n- **Decode vs. append:** generating one token at a time, versus adding a batch of new tokens after a cached prefix.\n- **vLLM:** a widely used open-source system for serving language models.\n"
     }
    ]
   },
@@ -206,20 +181,25 @@
    "color": "#fbbf24",
    "papers": [
     {
-     "id": "2612.12304",
-     "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+     "id": "2612.16918",
+     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
      "authors": [
-      "Xinying Yi",
-      "Jingjing Jiang",
-      "Chao Ma"
+      "Weiyu Zhao",
+      "Haozhe Xie",
+      "Shuo Yang",
+      "Sizhe Zhao",
+      "Huan Wang",
+      "Shuigen Wang",
+      "Qinglin Liu",
+      "Chenyang Wang"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "EXPLORE lets robot vision-language-action models keep improving during use by trying a mix of safe and exploratory action chunks in simulation, scoring them with simple physics checks, and updating on the best ones.",
-     "image": "https://arxiv.org/html/2612.12304v1/figure_method.png",
-     "abs_url": "https://arxiv.org/abs/2612.12304",
-     "pdf_url": "https://arxiv.org/pdf/2612.12304",
-     "summary_md": "## In one sentence\nEXPLORE lets a robot's control model keep practicing while it works on new tasks in simulation: it tries several candidate moves, scores each with simple physics checks, and updates itself on the spot.\n\n## Background you need\nA vision-language-action model (VLA) is a neural network that looks at camera images, reads an instruction like \"put the spoon in the cup\", and outputs robot motions. These models usually emit an \"action chunk\", a short burst of several motor commands at once. Reinforcement learning (RL) improves a model by letting it try things and rewarding what works. \"Test-time\" learning means the model keeps updating while it is being used, not only during its original training.\n\n## The problem\nLanguage models improve when given extra compute at use time, for example by trying several drafts. Robots cannot easily do this: the only way to judge a move is to execute it. Two obstacles stand out. First, a pretrained VLA keeps proposing almost the same motion, so \"eight options\" are really one option eight times. Widening the options at random wrecks existing skills. Second, the usual reward is a single pass/fail at the end, which says nothing about which steps helped. Learned \"critic\" networks that score steps also drift in unfamiliar situations.\n\n## The idea\nThink of a chess player who considers a few safe \"book\" moves plus a few creative ones. A coach sets up the same board several times, plays each candidate out a little, and scores it with simple rules. The player commits to the best move and only changes habits when one option clearly wins. EXPLORE does this for robot action chunks, with physics measurements as the coach.\n\n## How it works\n1. **Mix safe and adventurous candidates.** At each decision point the model produces a group of 8 candidate chunks. Some come from its most confident outputs; others are drawn from a deliberately broader distribution. For a diffusion model (one that builds actions by gradually removing noise), this means using stronger or weaker \"guidance\" toward its usual behavior. Keeping the confident half preserves what the model already knows.\n2. **Replay from a saved state.** The simulator snapshots the current scene. Each candidate is then rolled out from that same snapshot, so they are compared fairly.\n3. **Score with physics, not a learned judge.** Each step earns a reward from simple measured quantities: how close the gripper is to the object, whether contact or a grasp happened, and how much progress was made along the target direction. Each term only counts when its precondition holds. No extra neural network is trained to judge.\n4. **Execute the best, learn carefully.** The top-scoring chunk is executed. The model updates its weights with a group-relative RL rule (it compares each candidate to the group average), adapted separately for token-based and diffusion-based models. A \"margin gate\" skips the update when the best candidate barely beats the average, to avoid learning from noise.\n\n## Results\nThe authors tested two base models: UniVLA, which outputs actions as tokens, and ACG, a diffusion model. On SimplerEnv-WidowX (4 tasks), UniVLA's average success rose from 69.8% to 81.3%. That is roughly 11 more successes per 100 attempts. It also edged out the strongest post-trained system they list, Xiaomi-Robotics-0, at 79.2%. On DexMG (9 two-handed tasks), ACG rose from 36.27% to 46.19%, above GR00T-N1's 40.60%. On RoboCasa (24 kitchen tasks), EXPLORE reached 43.8%, slightly above the best listed baseline at 43.2%. Simpler test-time tricks did worse: picking the best of N samples gave 42.44% on DexMG and 72.92% on SimplerEnv. Swapping the physics reward for semantic or consistency-based rewards dropped SimplerEnv to roughly 71–72%.\n\n## Why it matters\nRobot policies often fail on tasks slightly outside their training data. Improving them on the fly, without new human demonstrations, could cut data collection costs. It works for both major families of action models.\n\n## Caveats\nEverything runs in simulation, and the method needs to reset the scene and read exact object poses and contacts. That access is not available on a physical robot, and the paper does not show real-world runs. The extra compute is significant: the authors report total inference times of several hours per benchmark on a large GPU. The reward ignores object shape, so long or irregular objects remain hard. Statistical significance tests were not reported, and code was not yet released.\n\n## Key terms\n- **Vision-language-action model (VLA):** a model that maps images plus an instruction to robot motions.\n- **Action chunk:** a short sequence of motor commands produced in one go.\n- **Process reward:** a score for each intermediate step, rather than only for the final outcome.\n- **Diffusion policy:** a model that creates actions by starting from noise and refining it step by step.\n- **Group-relative RL (GRPO):** an update rule that rewards candidates for doing better than their group's average."
+     "source": "Hugging Face Trending",
+     "upvotes": 37,
+     "tldr": "MiDiVLA learns motion codes from unlabeled human videos that separate movement from appearance, and using them to pretrain a robot policy raised real-arm success from 38.7% to 61.7% over the LAPA baseline.",
+     "image": "https://arxiv.org/html/2612.16918v1/x1.png",
+     "abs_url": "https://arxiv.org/abs/2612.16918",
+     "pdf_url": "https://arxiv.org/pdf/2612.16918",
+     "summary_md": "## In one sentence\nMiDiVLA teaches robot control models from ordinary human videos by first learning a compact \"motion code\" that records what changed between frames while ignoring how the scene looks.\n\n## Background you need\nA vision-language-action model (VLA) is a neural network that looks at camera images, reads an instruction like \"put the carrot on the plate\", and outputs arm movements. Training one normally needs teleoperated demonstrations (a person steering the robot remotely). A latent action is a short code, learned from video alone, that describes the motion between two frames.\n\n## The problem\nTeleoperated data is costly, tied to one robot type, and narrow in behavior. Internet videos of people handling objects are plentiful but carry no action labels. Earlier methods such as LAPA and UniVLA learn latent actions by predicting the next frame. The catch: the motion code ends up soaking in camera angle, lighting, background and the look of human hands, because those change along with the motion.\n\n## The idea\nThink of describing a dance over the phone. A good description says \"step left, then spin\", not \"the dancer wears red in a sunny room\". MiDiVLA splits each frame-to-frame change into layers, coarse to fine. It forces the coarsest layer to carry the motion, and lets the finer layers absorb appearance detail. Only that layer teaches the robot.\n\n## How it works\n1. **Encode the change in layers.** A model looks at two frames of a video and compresses the change into tokens at three grid sizes: 3×3, 4×4 and 5×5. Finer layers store only what coarser ones missed.\n2. **Make the coarse layer mean \"motion\".** In a \"degeneration\" check, the coarse tokens are mostly replaced with noise. The decoder must then predict that nothing moved. This pushes real movement information into that layer.\n3. **Make motion codes composable.** A second check adds up the coarse codes for two steps in a row. The model must use the sum to predict the frame two steps ahead. This favors reusable movements.\n4. **Pretrain the robot model on pseudo-labels.** The nine coarse tokens per transition become stand-in action labels. The VLA learns to predict them from images and instructions.\n5. **Fine-tune on a little robot data.** A new head is attached that outputs real, discretized arm commands. It is trained on 100 teleoperated demonstrations per task.\n\n## Results\nOn SimplerEnv, a simulated benchmark with four pick-and-place tasks, pretraining on the EgoDex hand-video dataset gave 64.6% average success. LAPA reached 52.1% and UniVLA 57.3% with the same data. On the Something-Something V2 clip dataset, it scored 60.4% versus LAPA's 52.1%.\n\nOn a real Franka arm (four tasks, 75 trials each), MiDiVLA averaged 61.7% success, against 38.7% for LAPA and 49.3% for UniVLA. Roughly six in ten attempts succeed instead of four. \"Knock down boxes\" rose from 54.7% to 82.7%.\n\nWith only 10% of the clip data, MiDiVLA matched LAPA trained on all of it (52.0% versus 52.1%). Ablations show both checks matter: without them, success fell from 60.4% to 51.0%. Using only the coarse tokens as labels beat using all layers (60.4% versus 54.2%).\n\n## Why it matters\nIf robots can pretrain on human videos instead of teleoperation, teams could build capable policies with far less hardware time. A cleaner motion signal also makes human skills more likely to transfer to a robot arm.\n\n## Caveats\nOnly one layer setup was tested, on a small set of tasks and robots. On some representation tests, methods built on large frozen vision encoders still did better. Stacking cups stayed hard (36.0% on the real robot), which the authors blame on the coarse time step between frames. Many fruit-picking failures came from choosing the wrong fruit, which the method does not address.\n\n## Key terms\n- **Vision-language-action model (VLA):** a model that maps camera images and a text instruction to robot movements.\n- **Latent action:** a learned code for the motion between two video frames, used in place of real motor labels.\n- **Pseudo-label:** a stand-in training target produced by another model rather than recorded directly.\n- **Quantization:** rounding continuous features to entries in a fixed codebook, giving discrete tokens.\n- **Teleoperation:** a person remotely driving a robot to record demonstrations."
     }
    ]
   },
@@ -229,23 +209,25 @@
    "color": "#fb7185",
    "papers": [
     {
-     "id": "2602.21887",
-     "title": "ExpLang: Improved Exploration and Exploitation in LLM Reasoning with On-Policy Thinking Language Selection",
+     "id": "2611.35892",
+     "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
      "authors": [
-      "Changjiang Gao",
-      "Zixian Huang",
-      "Kaichen Yang",
-      "Jiajun Chen",
-      "Jixing Li",
-      "Shujian Huang"
+      "Yitong Qiao",
+      "Licheng Pan",
+      "Yu Mi",
+      "Bingyang Wang",
+      "Chih-Ting Liao",
+      "Chaoyue Yang",
+      "Anda Cheng",
+      "Yufei Lu"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "Letting a reasoning model choose which human language to think in during reinforcement learning makes its attempts more varied and slightly improves math accuracy over English-only training.",
-     "image": "https://arxiv.org/html/2602.21887v1/overview_light.png",
-     "abs_url": "https://arxiv.org/abs/2602.21887",
-     "pdf_url": "https://arxiv.org/pdf/2602.21887",
-     "summary_md": "## In one sentence\nExpLang trains a small reasoning model to pick which human language it \"thinks\" in, and uses that freedom to explore more solution paths and get better math scores than English-only training.\n\n## Background you need\nReasoning models write out a long internal \"thinking\" text before giving a final answer. Almost all of them think in English, even when the user writes in another language. A common way to improve them is RL with verifiable rewards (RLVR): the model tries problems, and an automatic checker rewards correct final answers. \"Exploration\" means trying varied approaches; \"exploitation\" means leaning on whatever works best.\n\n## The problem\nRL only helps if the model's attempts differ. If every try follows the same path, the reward has nothing to compare, and learning stalls. English-trained reasoning models tend to fall into such narrow habits. Meanwhile, users who do not read English cannot easily check an English thinking trace. Past work treated multilingual thinking as a nuisance or a courtesy feature. The authors ask whether it can supply useful variety instead.\n\n## The idea\nPicture a team stuck on a puzzle. If everyone talks it through in the same words, they repeat the same ideas. If some members reason in French, Japanese or Arabic, they phrase the steps differently and may stumble on new angles. ExpLang lets one model play all those team members. First it is pushed to try many thinking languages. Later it is rewarded for using whichever languages actually lead to correct answers.\n\n## How it works\n1. **Build multilingual examples.** A larger model (Qwen3-32B) solves math problems while thinking in 12 non-English languages. Traces are kept only if the language checker confirms the language and the answer is correct. Each trace is labeled with a tag naming its thinking language.\n2. **Teach the tag.** The 4-billion-parameter student (Qwen3-4B) is lightly fine-tuned with LoRA, a method that trains a small add-on instead of all weights. This teaches it to obey the language tag without forgetting much.\n3. **Explore phase.** In the first quarter of RL training, the model picks its own thinking language. Rewards favor correct answers, correct formatting, and languages it has been using less.\n4. **Exploit phase.** In the remaining three quarters, rewards shift toward languages whose attempts actually solve the problem. A stability term (a penalty for drifting too far from the earlier model) is switched on here.\n\n## Results\nBaselines were plain RL on English data (\"Naive\") and the same pipeline with English-only traces (\"Ctrl\"), at the same training budget. With the model choosing its own language, ExpLang scored 91.5 on MATH-500, versus 91.4 and 91.0. On AIME 2025, a hard competition set of 30 problems, it scored 31.9 versus 30.8 and 26.4. On OlymMATH easy it scored 24.2 versus 23.4 and 23.2. The clearest gain was in variety: when allowed several attempts on AIME 2025, ExpLang solved 53.3% of problems versus 43.3% for both baselines. Removing the explore phase dropped AIME 2025 from 31.9 to 28.9. The model followed the requested thinking language in about 99.7% or more of cases. Multilingual thinking also produced about 1.9 to 2.6 more distinct groups of solution paths on the AIME and OlymMATH sets, a direct measure of diversity.\n\n## Why it matters\nIt suggests that language diversity is a cheap, built-in way to widen exploration during RL. Product teams could get reasoning traces in the user's own language without paying an accuracy penalty. Researchers studying why RL training plateaus gain a new knob to turn.\n\n## Caveats\nAll tests use one 4B model and math problems only, with replies capped at 4,096 tokens. Single-answer gains over the Naive baseline are small, often under one point. The language-tagging fine-tune initially cut MATH-500 accuracy from 78.1 to 72.0; RL recovered it, but this shows the cost of the setup stage. The paper has a version from February 2026, so newer methods may have moved on. Whether the effect holds for coding, larger models, or open-ended tasks is untested.\n\n## Key terms\n- **Thinking trace:** the hidden step-by-step text a reasoning model writes before answering.\n- **RLVR:** reinforcement learning where an automatic checker verifies answers and supplies the reward.\n- **GRPO:** an RL rule that scores each attempt against the average of a group of attempts on the same problem.\n- **LoRA:** a cheap fine-tuning method that trains small add-on matrices instead of the full model.\n- **Pass@k:** the share of problems solved by at least one of k attempts."
+     "tldr": "LIVE is a 42,000-question yes/no benchmark that tests whether vision-language models invent details when they look at several images at once, and it finds that they make more errors when the images are unrelated, when more images are involved, and when the question asks whether something appears in any of the images.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.35892",
+     "pdf_url": "https://arxiv.org/pdf/2611.35892",
+     "summary_md": "## In one sentence\nThe authors built a large yes/no quiz that checks whether image-reading AI models make up details when they look at several pictures at once.\n\n## Background you need\nA vision-language model is an AI that takes images and text and answers in text. Such models can \"hallucinate\": they confidently describe things that are not in the picture. Most tests for this show one image at a time, but real uses often put several images in one prompt.\n\n## The problem\nWith many images, a model can mix them up. If two photos show similar kitchens, it may place a kettle in the wrong one. If the photos are unrelated, details from one scene can leak into answers about another. Existing benchmarks do not separate these two failures. They also ask one fixed question per set, hiding how models cope as a question spans more images.\n\n## The idea\nThink of an eyewitness shown a set of photos. Near-identical photos invite confusion about which one had the hat. Unrelated photos let a striking detail from one color the memory of the others. LIVE tests both situations on purpose and asks about every subset of the photos, not just one.\n\n## How it works\n1. **Group the pictures.** The team took everyday photos from the public MS-COCO dataset. CLIP (a model that turns an image into a numeric fingerprint of its content) helped sort them into 1,000 clusters. A \"uniform\" set is four photos from one cluster; a \"diverse\" set is four from distant clusters.\n2. **Pull out facts.** A parser turns each photo's human-written caption into facts in six areas: objects, materials, colors, sentiment (the scene's mood), actions and positions.\n3. **Make believable fakes.** A large language model (Qwen2.5-72B) proposes plausible items that are absent from the photos. These become trap questions whose right answer is \"no\".\n4. **Ask at every size.** Each question targets one to four images. \"Each\" questions ask if an item is in all chosen images; \"any\" questions ask if it is in at least one.\n5. **Score fairly.** Their scoring rule averages over all image combinations of a given size, then over the four sizes, so no lucky subset dominates.\n\n## Results\nThe benchmark has 1,871 images, 488 image sets and 42,038 questions. Four human checkers agreed on 98.5% of 500 sampled trap items. Eleven models were tested, including GPT-4o, Qwen3-VL and InternVL-2.5.\n\n- **Unrelated images are harder.** InternVL-2.5-26B's object score (F1, a 0-to-1 measure that rewards finding real items and punishes false alarms) fell from 0.912 on uniform sets to 0.815 on diverse ones. Qwen2.5-VL-7B dropped from 0.792 to 0.567.\n- **Mood, action and position are hardest.** Several models scored below 0.50 F1 on these tasks with diverse sets.\n- **\"Any\" trips models up.** Every model did worse on \"any\" than on \"each\" questions. GPT-4o scored 0.874 versus 0.987 at one setting.\n- **More images, more errors.** Going from 5 to 10 images lowered accuracy for 9 of 11 models on uniform sets and all 11 on diverse sets.\n- **Randomness hurts.** Average accuracy fell from 0.834 to 0.798 as temperature (how random the model's word choices are) rose from 0 to 1.0.\n\n## Why it matters\nApps that compare product listings, review scans side by side, or summarize photo albums depend on multi-image reading. LIVE shows how models confuse images, not just that they do. Builders and buyers get a targeted check before trusting a model with many images.\n\n## Caveats\nAll photos are everyday MS-COCO scenes, so results may not transfer to charts, documents or medical images. Yes/no questions are easy to grade but narrower than free-form answers. The paper measures the problem without proposing a fix. Inputs longer than 10 images, such as video, were not tested. Trap items came from a language model, with only a sample checked by humans.\n\n## Key terms\n- **Hallucination**: a model stating something its input does not support.\n- **Uniform image context**: a set of similar photos, where details get swapped by mistake.\n- **Diverse image context**: a set of unrelated photos, where one scene interferes with another.\n- **F1 score**: a 0-to-1 number balancing found items against false alarms.\n- **Temperature**: a setting for how random a model's output is; 0 means always its top choice."
     }
    ]
   }
