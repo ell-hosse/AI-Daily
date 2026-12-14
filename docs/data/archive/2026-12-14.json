@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T10:45:29Z",
+ "news": [
+  {
+   "title": "Anthropic stock slides ahead of a 303M-share lockup release as OpenAI's new model wins praise",
+   "url": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/",
+   "source": "StockAnalysis",
+   "summary": "Anthropic fell 3.5% to $117.35 in overnight trading, still 41% above its $83 IPO price, before up to 303M shares become free to sell on December 15. Traders also pointed to OpenAI's GPT-6.3 Astra, which OpenAI says beat Claude Fable 5.2 on Terminal-Bench 4.1 at a lower cost per task.",
+   "image": null,
+   "ts": 1797239160
+  },
+  {
+   "title": "OpenAI posts 12 AI-written manuscripts claiming proofs of the extended Riemann hypothesis and abc conjecture",
+   "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
+   "source": "Implicator",
+   "summary": "The new papers came from an unreleased model, each using about three hours of ChatGPT Pro thinking compute. MIT's Andrew Sutherland found the Lean proofs passed his checks, but the formal statements do not cover everything the manuscripts claim, and mathematicians have not yet verified the work.",
+   "image": null,
+   "ts": 1797209580
+  },
+  {
+   "title": "Anthropic interviews 490,000 Claude users; their top request is safer AI",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch",
+   "summary": "In opt-in 15-minute interviews across 180 countries, 32% asked Anthropic to develop AI more safely and 27% asked for wider access. Software and creative workers were far less positive about AI's effect on their jobs than manual and service workers.",
+   "image": null,
+   "ts": 1797190380
+  },
+  {
+   "title": "Rivian starts hands-off 'Point to Point' driving as Uber unlocks a $250M tranche",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "source": "TechCrunch",
+   "summary": "Rivian's AI-first driving system will take early-access owners to a typed-in address hands-free from next week, with a wider release planned for mid-2027. Uber, which will invest up to $1.25B tied to autonomy milestones, plans to put Rivian's D2 robotaxi on its network in 2028.",
+   "image": null,
+   "ts": 1797177600
+  },
+  {
+   "title": "Google reportedly pauses work with data-labelling startup Mercor",
+   "url": "https://www.thedailystar.net/news/technology/news/google-reportedly-pauses-work-ai-data-labelling-startup-mercor-4359901",
+   "source": "The Daily Star (via Forbes)",
+   "summary": "Forbes reports Google halted its work with Mercor, though its sources say the move is unrelated to claims that Mercor let Chinese firms train on US model outputs. Mercor's CEO denies the claims, says China is under 1% of revenue, and says the company is winding down business there.",
+   "image": null,
+   "ts": 1797170400
+  },
+  {
+   "title": "Cloudflare ships Clef 2, an open-weight model that returns decisions instead of text",
+   "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+   "source": "Cloudflare",
+   "summary": "Clef 2 takes text, JSON or up to 32 images plus typed questions and returns a probability for each allowed answer. It costs $0.24 per million input tokens on Workers AI, with no charge for output.",
+   "image": null,
+   "ts": 1797087600
+  },
+  {
+   "title": "AMD's MOAT agents have ported 127 CUDA projects to its ROCm stack",
+   "url": "https://phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+   "source": "Phoronix",
+   "summary": "AMD's open-source MOAT pipeline uses AI agents to translate Nvidia CUDA programs to HIP so they run on Radeon and Instinct GPUs. It has opened 119 upstream pull requests, 38 of them merged, after screening 500+ repositories with about 111M tokens.",
+   "image": null,
+   "ts": 1797006000
+  },
+  {
+   "title": "White House memo orders agencies to use frontier AI to find their own security holes",
+   "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+   "source": "Axios",
+   "summary": "NSPM-19 gives civilian agencies 30 days to list internet-facing systems and 90 days to assess them, using AI models to hunt for weaknesses. It follows reported AI-assisted intrusions at at least nine agencies in the past month.",
+   "image": null,
+   "ts": 1797001200
+  },
+  {
+   "title": "Deleted GitHub posts hint Baidu trained on 6,144 export-banned Nvidia B300-class GPUs",
+   "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/",
+   "source": "FourWeekMBA",
+   "summary": "34 threads in PaddlePaddle repositories mention a 'B30Z' chip, 13 of them alongside a compute capability Nvidia lists only for B300 and GB300. An archived, since-deleted post describes a 768-node, 6,144-GPU cluster, but the posts do not show where the chips are or how they were obtained.",
+   "image": null,
+   "ts": 1796990400
+  },
+  {
+   "title": "Google DeepMind's AlphaFold Kinome maps 150 million cell-signaling predictions",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "summary": "Built on AlphaFold 3, the model predicts which kinase enzyme switches a given protein site on or off, typically ranking the right one in the top 12 of 372 human candidates. Predictions for six species are free for non-commercial research in the AlphaFold Database.",
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+   "ts": 1796911200
+  },
+  {
+   "title": "Proton launches Lumo Code, an open-source coding agent served from Swiss and EU servers",
+   "url": "https://thenewstack.io/proton-lumo-code-privacy/",
+   "source": "The New Stack",
+   "summary": "The GPLv3 terminal agent defaults to Proton's GLM-5.3-based Lumo 2.0 Max and can mask emails, card numbers and API keys before code leaves the machine. It also works with Anthropic, OpenAI and local models, and comes with a new OpenAI-compatible Lumo API.",
+   "image": null,
+   "ts": 1796900400
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2611.29773",
+     "title": "S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?",
+     "authors": [
+      "Lang Lin",
+      "Tianyu Chen",
+      "Yi Gu",
+      "Yang Zhao",
+      "Xinran Song",
+      "Xinyang Liu",
+      "Jianpeng Cheng",
+      "Mingyuan Zhou"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A benchmark of 51,060 image, video and audio questions plus 102 games shows that small one-shot decision models often match or beat chatty multimodal models while being better calibrated and fast enough for real time.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.29773",
+     "pdf_url": "https://arxiv.org/pdf/2611.29773",
+     "summary_md": "## In one sentence\nThe authors built a large test to find out which picture, video and sound decisions can be handed to fast \"reflex\" models, and which still need a big model that writes out its answer.\n\n## Background you need\nA multimodal model is an AI that takes in images, video or audio, not just text. A \"System 1\" model (named after the fast, intuitive mode of human thinking) answers by giving a probability for each allowed option in a single pass. A multimodal large language model, or MLLM, instead writes its answer as text, often after \"thinking\" for many words. Calibration means the model's confidence matches how often it is right: 80% sure should mean right about 8 times in 10.\n\n## The problem\nMany real jobs are just choices: is this meme hateful, will this pedestrian cross, is this voice fake, which move should the game character make next? Today people often send these to a big chat model. That is slow and gives a text answer, not a trustworthy probability. Existing benchmarks make the problem worse. They grade the written answer and ignore confidence. Game benchmarks also pause the world while the model thinks, which hides how costly slow answers are.\n\n## The idea\nThink of an airport security line. Most bags can be cleared by a quick scanner glance. Only a few need a person to open them and look closely. The paper asks which \"bags\" in AI decision-making can safely go through the quick scanner, and measures it fairly across many kinds of media.\n\n## How it works\n1. **One request format.** Every item is a state (text plus links to images, video or audio) and a set of typed questions: yes/no, multiple choice, or a score.\n2. **Each model reads media its own way.** Frame rate, resolution and audio sampling are treated as part of the model, since they affect cost and accuracy.\n3. **Fair probabilities.** System 1 models output probabilities directly. For open MLLMs, the authors read the model's internal scores for each answer label at the answer position, turning a chat model into a one-pass chooser too.\n4. **Static and live tests.** There are 51,060 questions over 94 tasks, plus 102 game environments run both paused and in real time, where a slow answer costs progress.\n5. **Scoring.** They report accuracy, Brier score (a standard error measure for probabilities, lower is better), coverage and median latency, across 33 open models.\n\n## Results\nOn images, the best System 1 model (d3) scored 69.7% versus 64.8% for the best MLLM, a 4.9-point lead. On video and audio the best reflex model was within about one point of the best MLLM. On video, a System 1 model had a lower Brier score than the MLLM it was built from in 10 of 12 pairs, so its confidence was more trustworthy. Letting MLLMs \"think\" for up to 2,048 tokens helped one model pass d3 on images, but usually made its probabilities worse. In the BALROG game suite, three System 1 models reached 22.0–33.3% progress, while no other model passed 9.7% without thinking. Physical reasoning stayed hard for everyone: no model beat 61% on contact and collision questions, where guessing gets 50%.\n\n## Why it matters\nTeams building robots, moderation tools or game agents can route most decisions to a small, fast model and save the big one for hard cases. Better calibrated probabilities also make it easier to set safe thresholds, like \"only act when 95% sure.\" The benchmark gives a shared yardstick for that routing choice.\n\n## Caveats\nReal-time speed was measured on H100 data-center GPUs; slower hardware could change the picture. Some inputs were cut short by memory limits. Ten data sources cannot be redistributed, so only the code to rebuild them is shared. Each question was answered once, and thinking was capped at 2,048 tokens, so longer reasoning might help MLLMs more.\n\n## Key terms\n- **System 1 model**: a model that picks among options in one quick pass and returns probabilities.\n- **MLLM**: a large language model that also reads images, video or audio and answers in text.\n- **Calibration**: how well a model's stated confidence matches its real hit rate.\n- **Brier score**: the average squared gap between predicted probability and what actually happened; lower is better.\n- **Closed-loop test**: an evaluation where the model's choices change what it sees next, like playing a game.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2610.11134",
+     "title": "QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution",
+     "authors": [
+      "Zhenduo Zhao",
+      "Zhiyi Chen",
+      "Zequn Gong",
+      "Qihui Zhou",
+      "Chuangguan Ye",
+      "Jing Li",
+      "Guoping Long",
+      "Mingcong Song"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "By letting neighbouring words share the work of loading the same stored memory entries, QUILT cuts sparse-attention time by up to 55% and time-to-first-token by about a third on long prompts.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2610.11134",
+     "pdf_url": "https://arxiv.org/pdf/2610.11134",
+     "summary_md": "## In one sentence\nQUILT speeds up how a language model reads a very long prompt by noticing that nearby words look up mostly the same stored information, and fetching that information once instead of many times.\n\n## Background you need\nWhen a chatbot reads your prompt, it first runs a \"prefill\" step that processes every word (token) before it can reply. Attention is the part where each token looks back at earlier tokens. Those earlier tokens are kept in the KV cache (the model's short-term memory of what it has already read). Sparse attention saves work by letting each token look at only its top 2,048 most relevant memory entries instead of all of them.\n\n## The problem\nFor long documents, attention dominates the time-to-first-token, the wait before the first word of the reply appears. Current sparse kernels (the low-level programs that run on the chip) treat each token separately. Each one loads its chosen memory entries from chip memory and unpacks them from a compressed format. The authors measured that neighbouring tokens pick heavily overlapping entries: for GLM-5.3 on long-document tasks, pairs of tokens shared over 78–86% of their picks. So most of that loading and unpacking is repeated work.\n\n## The idea\nPicture eight students in a library who each need mostly the same books. Today each student walks to the shelves alone. QUILT sends one runner for the books everyone needs, then lets each student fetch only their few extra titles.\n\n## How it works\n1. **Find the shared entries fast.** For two tokens, the kernel merges and sorts their lists of chosen entries. Shared entries end up side by side, so a simple shift-and-compare marks them. This uses only regular vector operations, with no slow branching.\n2. **Hide that cost.** The list-matching runs on the chip's vector units while the matrix units are busy with the previous chunk of attention math, like a pipeline.\n3. **Share at several levels.** It starts with groups of eight tokens, pulls out what all eight share, then splits into smaller groups to find more sharing. Leftovers are handled per token.\n4. **Keep the hardware full.** Chips work in fixed-size tiles. If a shared chunk would leave a tile mostly empty, QUILT either pads it or pushes the leftovers down to the next level.\n5. **One small approximation.** At the last level, it drops the lowest-scoring leftover entries so tiles stay full. This is the only step that can change the output.\n\n## Results\nTests ran on 16 Huawei Ascend 910C accelerators with GLM-5.3 and DeepSeek-3.2, compared with the standard sparse kernel in the same serving engine. For GLM-5.3, attention-kernel time fell 53.8% under tensor parallelism (splitting each layer across chips) and 43.4% under sequence parallelism (splitting the prompt). It processed about 55% fewer memory entries. Time-to-first-token dropped 35.6% on average, so a 10-second wait would become about 6.4 seconds. DeepSeek-3.2 gained less: 28.7% kernel and 23.0% first-token savings. Accuracy across 21 long-context tasks moved by an average of 0.42 points for GLM-5.3 and 0.75 for DeepSeek-3.2.\n\n## Why it matters\nLong prompts, such as whole codebases, contracts or agent histories, are becoming normal. Cutting the wait before the first word makes these feel responsive and lowers serving cost. The core trick, sharing memory loads among neighbours, should apply to any sparse-attention model.\n\n## Caveats\nEverything was tested on Ascend chips only; GPU results are claimed to be possible but not shown. Gains are much smaller when sharing is low, and under sequence parallelism DeepSeek-3.2 saw only about 3% faster first tokens. The clipping step is lossy, and a few tasks dropped by more than one point. Only the prefill phase is addressed, not reply generation.\n\n## Key terms\n- **Prefill**: the first pass where the model reads the entire prompt before replying.\n- **KV cache**: stored summaries of earlier tokens that attention looks back at.\n- **Sparse attention**: each token attends to only a chosen subset of earlier tokens.\n- **Kernel**: a small, highly tuned program that runs one operation on the accelerator.\n- **Time-to-first-token**: how long a user waits before the reply starts appearing.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2610.11287",
+     "title": "REMORY: Learning Residual Memory for Context Compaction",
+     "authors": [
+      "Hanchen Xia",
+      "Baoyou Chen",
+      "Yutang Ge",
+      "Naihao Deng",
+      "Senqiao Yang",
+      "Zilong Dong",
+      "Weihao Yuan",
+      "Siyu Zhu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 34,
+     "tldr": "REMORY adds a small set of learned 'memory vectors' after an agent's text summary, so a frozen model recovers details the summary dropped while reading only about 5% of the original history.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2610.11287",
+     "pdf_url": "https://arxiv.org/pdf/2610.11287",
+     "summary_md": "## In one sentence\nREMORY gives an AI agent a compact, learned memory that sits next to its written summary, so it remembers more of what happened without rereading its whole history.\n\n## Background you need\nA language model can only read a limited amount of text at once, called its context window. Long-running agents (models that use tools over many steps) fill this window fast. The usual fix is compaction: the agent writes a text summary of its history and throws the rest away. A frozen model is one whose weights are not changed; only a small add-on is trained.\n\n## The problem\nA summary is a guess about what will matter later, and it is often wrong. An agent that forgot which commands already failed will repeat them. One that dropped a source will cite badly. Keeping the full history avoids this but is slow and expensive, and eventually will not fit at all.\n\n## The idea\nThink of a detective's notebook plus a pocket of sticky tabs. The notebook is the written summary. The tabs are not readable words, but they quietly point the detective back to details that the notes left out. REMORY trains those \"tabs\": a few hundred to a few thousand soft memory tokens, which are vectors the model reads like words but that are not tied to any real word.\n\n## How it works\n1. **At each compaction,** a separate memory network looks at the full recent history and the new summary, and produces up to 4,096 memory vectors (about 64 per 1,024 tokens of history).\n2. **The vectors go right after the summary,** like a residual connection (a shortcut that adds back information a layer might lose). The agent then reads instructions, summary, memory and new events.\n3. **Stage one training teaches recall.** The main model must repeat a passage while seeing only its memory vectors, which forces the memory to store content.\n4. **Stage two teaches usefulness.** A \"teacher\" copy sees the full history; the \"student\" sees summary plus memory. The memory network is trained so the student's next reply matches the teacher's. Only the roughly 1.5–1.9 billion memory parameters change; the main model stays frozen.\n\n## Results\nOn SummHay, a test of summarising and citing sources from long text, Qwen3.8-27B with summary plus memory scored 43.39 overall, versus 39.84 with summary alone and 43.41 with the full raw history. It read about 5,000 positions instead of about 97,000, roughly 5.2% of the input. On workplace task suites, scores rose from 35.5 to 45.3 (AutomationBench) and 33.4 to 41.0 (JobBench). On Terminal-Bench 2.1, a command-line coding test, success went from 71.9 to 76.4 for Qwen and from 84.3 to 87.6 for GLM-5.3-Flash. Repeated tool calls fell 18–30% and tool errors fell 25–50%. A judge preferred the memory-backed next action 70.7% of the time.\n\n## Why it matters\nAgents that run for hours or days, such as coding assistants or research bots, constantly hit context limits. REMORY suggests they can keep working almost as if they remembered everything, at a fraction of the reading cost, without retraining the main model.\n\n## Caveats\nMost agent benchmarks were run only once, and just two base models were tested. Several scores come from AI judges that were not checked against humans. Cost figures leave out the memory network's own compute. The memory vectors are not human-readable, so it is hard to audit what the agent \"remembers.\"\n\n## Key terms\n- **Context window**: the maximum amount of text a model can read at once.\n- **Compaction**: replacing a long history with a shorter summary to free space.\n- **Soft memory token**: a learned vector the model reads like a word, but which is not an actual word.\n- **Residual connection**: a shortcut that adds information back in so it is not lost.\n- **Frozen model**: a model whose own weights are left unchanged during training of an add-on.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2609.25624",
+     "title": "Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures",
+     "authors": [
+      "Liam Cooper",
+      "Shinnung Jeong",
+      "Hyeran Jeon",
+      "Jeffrey Young",
+      "Hyesoon Kim"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Custom matrix-multiply kernels with a fixed order of additions make a language model give bit-identical answers on A100, L40S and H100 GPUs, while running 1.17–3.1× faster than the previous fix.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2609.25624",
+     "pdf_url": "https://arxiv.org/pdf/2609.25624",
+     "summary_md": "## In one sentence\nThe authors wrote GPU matrix-multiply code that adds numbers in exactly the same order on every chip, so a language model gives the same answer no matter which GPU runs it, and it is faster than the old workaround.\n\n## Background you need\nComputers store decimals with limited precision, so adding the same numbers in a different order can give a slightly different result. Most of a language model's work is matrix multiplication (GEMM), done by kernels: small, tuned programs on the GPU. Vendor libraries pick different kernels, and different addition orders, for each GPU model. Greedy decoding means the model always picks its single most likely next word.\n\n## The problem\nEven with greedy decoding, the same model and prompt can give different answers on different GPUs. A tiny rounding gap flips one word, and the reply drifts from there. This breaks regression tests, audits in regulated industries and exact replay of AI agents. The best previous fix stores weights in compact 16-bit form (BF16) but copies each matrix to 32-bit (FP32) before multiplying. That copy doubles memory traffic, and since generating text is limited by memory speed, it is slow. It also only makes mismatches rare, not impossible, because the vendor kernels still add in different orders.\n\n## The idea\nImagine three bank tellers counting the same pile of coins. If each sorts the pile differently, rounding can make totals differ by a cent. The fix is a written rulebook: same piles, same order, same steps, at every branch. Then totals match exactly.\n\n## How it works\n1. **Widen on the fly.** 16-bit weights are read from memory and converted to 32-bit inside the chip's registers, so no big 32-bit copy is ever stored.\n2. **Use plain, standard arithmetic.** All multiply-adds use the IEEE standard operation on regular GPU cores. Faster special modes like TF32, which round differently on different chips, are switched off.\n3. **No automatic tuning.** Kernel settings are fixed in advance by matrix shape, with one setting for generating text and one for reading the prompt. Autotuning could otherwise choose differently per GPU.\n4. **Fixed splitting.** Long sums are split into segments whose count depends only on matrix size. Partial sums are combined in a fixed order, without atomic operations (hardware shortcuts whose order is unpredictable).\n5. **Batch independence.** For up to 64 requests at once, a request's answer does not depend on which other requests share the batch.\n\n## Results\nIn kernel tests on seven matrix shapes, outputs were bit-identical across A100, L40S and H100 GPUs. The old approach disagreed between A100 and L40S on all seven, with 88–99% of numbers differing in those cases. End to end, unprotected 16-bit models disagreed across GPUs on 31–100% of problems. The previous fix still left up to 0.51%. The new method reached zero in 11 of 12 test cells; the one exception (0.08%) came from an attention kernel it does not yet replace. It was faster in all 36 settings: 1.17–1.43× on A100 and H100, and 1.6–3.1× on L40S. It also freed 1–1.4 GiB of memory, giving 4–7% more room for the model's short-term memory of the conversation.\n\n## Why it matters\nBanks, hospitals and safety teams need to rerun a model and get the exact same output. Developers need tests that do not fail randomly when cloud providers swap GPUs. This shows reproducibility can come with a speed gain, not a penalty.\n\n## Caveats\nOnly matrix multiplications are made deterministic; attention, normalisation and sampling still use vendor code, which caused the one remaining mismatch. Only three Nvidia GPUs were tested; other vendors are an open problem. Prompt-reading kernels run at about 0.85× the speed of Nvidia's library and can be much slower on odd shapes. The batch guarantee stops above 64 requests.\n\n## Key terms\n- **Nondeterminism**: getting different outputs from the same inputs.\n- **GEMM**: general matrix multiplication, the core math of neural networks.\n- **BF16 / FP32**: 16-bit and 32-bit number formats; fewer bits mean less precision and less memory.\n- **Split-K**: dividing a long sum into chunks computed in parallel, then combined.\n- **Greedy decoding**: always choosing the most likely next word.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2611.09376",
+     "title": "Can LLMs Debug Robots by Editing Their Weights?",
+     "authors": [
+      "Jusheng Zhang",
+      "Keze Wang",
+      "Liang Lin"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A language model fixed a robot policy's confusion over unusual wording by directly rewriting 65 rows of its word table, raising success on 765 unseen instructions from 86.3% to 92.0% with no retraining.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.09376",
+     "pdf_url": "https://arxiv.org/pdf/2611.09376",
+     "summary_md": "## In one sentence\nThe authors let a language model act like a surgeon on a robot's brain, editing a handful of its stored numbers to fix a specific misunderstanding, instead of retraining the whole thing.\n\n## Background you need\nA robot policy is the model that turns camera images and an instruction into motor actions. Here it is π0.5, a robot foundation model (a large policy pretrained on many tasks). Inside, each word piece has a row of numbers called an embedding, which tells the model what that word means. Normally, fixing a policy means fine-tuning: more training with new examples.\n\n## The problem\nRobot policies can know a skill but miss its name. In the paper's example, the robot turns on the stove when told \"turn on the stove,\" but picks up a plate when told \"activate the cooking appliance's heat source.\" Collecting new demonstrations and retraining for every such phrasing is slow and costly, and it can break other behaviour.\n\n## The idea\nImagine a translator who knows \"stove\" but not \"cooker.\" Rather than sending them back to school, you write a sticky note in their dictionary: \"cooker means roughly stove.\" The paper has a language model write those notes directly into the robot's word table.\n\n## How it works\n1. **Give the editor tools, not training.** The editing model, GPT-6 Astra, gets the names and shapes of the policy's weight tensors, read access to the weights, the tokenizer (which splits text into word pieces) and a Python sandbox. It cannot run gradient training.\n2. **Let it probe.** Within about 40–50 requests per session, it can run simulated robot episodes to see what fails.\n3. **Edit word rows.** It finds problem words such as \"cooker,\" \"basin\" or \"fermented\" and nudges their embedding rows toward anchor words such as \"stove,\" \"bowl\" or \"wine,\" using a blend setting.\n4. **Lock and test.** Edits are frozen before testing on 765 instruction variants the editor never saw, compared one-to-one with the original policy.\n5. **Repeat independently.** Three separate editing sessions were run to see how consistent the method is.\n\n## Results\nThe best session changed 65 rows, about 0.004% of the policy's numbers. Success on all 765 held-out instructions rose from 86.3% to 92.0%: 48 failures fixed, 4 new failures. On the 335 instructions containing edited words, success jumped from 74.3% to 87.5%. The other 430 instructions did not change at all, showing the edit stayed local. The other two sessions also helped, reaching 89.4% and 88.0%. A random edit of the same size dropped success to 85.2%, so the gains are not luck. In 13 sessions on other robot failure types, the editor usually declined to make an edit, and its one non-language fix did not hold up.\n\n## Why it matters\nIf small, targeted edits work, robot makers could patch misunderstandings in minutes, like a software hotfix, instead of running new data collection and training. The edits are also tiny and inspectable, which helps with auditing what changed.\n\n## Caveats\nThe fix only covers vocabulary problems; it did not repair motion or perception failures. All tests were in simulation, on two policies, with one main test seed. It was not shown to beat simpler options like rewriting the prompt, a hand-made word list or light fine-tuning. Four new failures remain unexplained, and full compute cost was not reported.\n\n## Key terms\n- **Robot policy**: the model that maps what a robot sees and is told into actions.\n- **Embedding row**: the list of numbers that stands for one word piece inside a model.\n- **Fine-tuning**: further training a model on new examples.\n- **Held-out set**: test cases kept hidden during development to check real generalisation.\n- **Weight-space editing**: changing a model's internal numbers directly rather than through training.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2511.02778",
+     "title": "VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation",
+     "authors": [
+      "Kevin Qinghong Lin",
+      "Yuhao Zheng",
+      "Hangyu Ran",
+      "Dantong Zhu",
+      "Dongxing Mao",
+      "Linjie Li",
+      "Philip Torr",
+      "Alex Jinpeng Wang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "VCode tests whether vision-language models can 'see' by redrawing a photo as SVG code that still answers questions about it; the best plain model scores 46.8 versus 61.7 for the real image, and an agent with revision and vision tools reaches 54.0.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2511.02778",
+     "pdf_url": "https://arxiv.org/pdf/2511.02778",
+     "summary_md": "## In one sentence\nVCode asks AI models to redraw a picture as simple drawing code, then checks whether that drawing still holds enough meaning to answer questions about the original picture.\n\n## Background you need\nA vision-language model (VLM) reads images and text together. SVG is a text format for drawings: shapes, lines, colours and labels written as code that a browser turns into an image. Unlike a photo's millions of pixels, an SVG is short, readable and editable. This idea has fresh relevance this week, as Alibaba's Qwen-SVG pushes the same \"everything as code\" approach to video and sound.\n\n## The problem\nMost coding tests for AI focus on text tasks like writing functions or fixing bugs. Most vision tests ask a model to describe a photo in words. Neither checks whether a model can turn what it sees into a precise, structured, executable form. Yet that skill matters for agents that must build diagrams, interfaces or scenes that other programs can use.\n\n## The idea\nThink of a police sketch artist. The sketch is far simpler than a photo, but if it is good, a witness can still answer \"was he wearing glasses?\" or \"which side was the car on?\" VCode grades the sketch by asking those questions using only the sketch.\n\n## How it works\n1. **Image in, code out.** A model sees a photo and writes SVG code meant to capture its key content.\n2. **Render and quiz.** The code is turned back into an image. A separate \"policy\" model then answers questions about the original photo while seeing only the rendered drawing. This score is called CodeVQA.\n3. **Three kinds of questions.** The 464 items come from everyday-knowledge questions (MM-Vet), expert subject questions (MMMU) and visual tasks like counting, depth and distance (CV-Bench).\n4. **Extra measures.** A similarity score compares the drawing and photo, and the code length shows how compact the drawing is.\n5. **An improved agent, VCoder.** It compares its drawing with the photo, writes down the differences and revises, repeating a few rounds. It can also call vision tools: an object detector, a segmentation model that outlines shapes, and a text reader that copies visible words.\n\n## Results\nWith the real photo, the question-answering model scored 61.7, the ceiling. The best plain model, GPT-5, scored 46.8 from its own drawings, using about 2,300 tokens of code. Claude-4-Opus scored 41.7. Wrapped in VCoder, the same Claude model rose to 54.0, a 12.3-point gain, closing over half the gap to the photo. The biggest jump was on everyday questions, from 37.5 to 54.2. Specialised SVG generators did badly: OmniSVG scored 25.2, and StarVector only 2.8 because most long outputs failed to render. Humans also lost ground on drawings, dropping from 50.4 to 40.6.\n\n## Why it matters\nIf models can turn images into faithful, compact code, agents can edit visuals precisely, generate diagrams and interfaces, and reason over structure instead of raw pixels. The benchmark gives a clear target and shows that feedback loops plus vision tools already help a lot.\n\n## Caveats\nThe test set is small, 464 items. Most of VCoder's gain relies on outside vision tools, not the language model alone. Answers are scored by AI judges, and the paper is inconsistent about which judge was used. 3D questions such as depth stayed near chance. The paper first appeared in late 2025, so newer models may score higher.\n\n## Key terms\n- **Vision-language model**: an AI that understands images and text together.\n- **SVG**: a text-based format that describes drawings as shapes and paths.\n- **Rendering**: turning code into a visible image.\n- **CodeVQA**: answering questions about an image using only the drawing produced from code.\n- **Segmentation**: outlining each object in an image as its own region.\n"
+    }
+   ]
+  }
+ ]
+}
