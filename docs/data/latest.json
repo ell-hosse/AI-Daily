@@ -1,102 +1,102 @@
 {
- "date": "2026-12-16",
- "generated": "2026-12-16T10:34:00+00:00",
+ "date": "2026-12-17",
+ "generated": "2026-12-17T10:29:15+00:00",
  "news": [
   {
    "image": null,
-   "title": "AI-assisted hackers hit NASA, the Energy Department and the Patent Office",
-   "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
-   "source": "Reuters",
-   "summary": "Attackers using AI tools broke into NASA, the Department of Energy, the US Patent Office and nearly 80 other government bodies through a newly disclosed flaw in Microsoft's IIS web server. Security firms spotted the campaign after the hackers accidentally left their own data exposed online.",
-   "ts": 1797260400
+   "title": "OpenAI posts a model-written proof of Beal's Conjecture, a $1M math prize problem",
+   "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+   "source": "Unite.AI",
+   "summary": "An unnamed internal OpenAI model produced a manuscript claiming to prove Beal's Conjecture, open since 1993, along with a Lean formalization that machine-checks the central theorem. OpenAI calls the files raw research data, and mathematicians still have to assess the companion results that are not formally checked.",
+   "ts": 1797364800
   },
   {
    "image": null,
-   "title": "UK watchdog orders Meta to keep WhatsApp open to rival AI agents during its probe",
-   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-   "source": "UK Competition and Markets Authority",
-   "summary": "The CMA imposed interim measures forcing Meta to let third-party AI agents run on WhatsApp on the same terms they had before its investigation opened on 9 December. The regulator is examining whether Meta shut out rivals while giving its own Muse agent prime placement.",
-   "ts": 1797246000
+   "title": "Anthropic says 43,000 AI agents now run at once on its internal platform",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "source": "Anthropic",
+   "summary": "About 43,000 agents ran simultaneously on Anthropic's main internal platform in October, against roughly 5,300 human employees. Total agent work hours grew about 500-fold in a year, and nearly 38% of agents worked in teams of 100 or more.",
+   "ts": 1797433200
   },
   {
    "image": null,
-   "title": "DeepSeek ships V4.1-Flash-1214 as open weights, trained partly on Huawei chips",
-   "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
-   "source": "VentureBeat",
-   "summary": "DeepSeek's 763-billion-parameter update adds faster parallel tool calls and autonomous desktop control, released under the MIT license with API prices unchanged. The company says it trained the model on both Nvidia GPUs and Huawei Ascend 950DT accelerators.",
-   "ts": 1797269520
-  },
-  {
-   "image": null,
-   "title": "Oracle beats on AI cloud revenue but burns $24B in cash as its backlog shrinks",
-   "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
-   "source": "SiliconANGLE",
-   "summary": "Oracle's quarterly revenue rose 38% to $22.1B, with cloud infrastructure up 146%, and it said its gigawatt-scale Abilene, Texas campus for OpenAI is finished ahead of schedule. Free cash flow was negative $24.4B and remaining contract backlog slipped from $664B to $638B.",
-   "ts": 1797283140
-  },
-  {
-   "image": null,
-   "title": "Hawley proposes 'No AI Chips to China Act' after Nvidia diversion reports",
-   "url": "https://www.ibtimes.com/hawley-bill-ban-us-ai-technology-china-3810846",
-   "source": "International Business Times",
-   "summary": "Sen. Josh Hawley's bill would bar exports of US AI technology to China, ban American companies from doing AI research there and block US investment in Chinese AI. It follows Jensen Huang's acknowledgment to House lawmakers that reports of Nvidia chips being diverted to China appeared accurate.",
-   "ts": 1797258240
-  },
-  {
-   "image": null,
-   "title": "Bipartisan proposal would let the Commerce Department block AI model releases",
-   "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+   "title": "Anthropic, OpenAI and Meta expose a Russian scheme recruiting soldiers through fake job offers",
+   "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation",
    "source": "Semafor",
-   "summary": "A cross-party plan in Congress would give the Commerce Department authority over certain frontier model launches, including the power to stop deployment. It is one of several new bills pushing stricter oversight of AI developers.",
-   "ts": 1797271200
+   "summary": "A Moscow-registered software firm used AI tools and social accounts to lure job seekers from Africa and Latin America with promises of noncombat work. The three companies banned the accounts, and Anthropic said records showed recruits were headed for frontline military service.",
+   "ts": 1797357600
   },
   {
    "image": null,
-   "title": "Microsoft's Brad Smith joins growing calls for tougher AI regulation",
-   "url": "https://www.semafor.com/article/12/14/2026/microsoft-president-joins-growing-calls-for-ai-regulation",
+   "title": "Google DeepMind shows Gemini 4 helping on quantum, protein and simulation research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google",
+   "summary": "Google published case studies where Gemini 4 assisted scientists on a verified quantum result, new protein designs and simulation software. The examples show AI as a research collaborator rather than proof of autonomous science.",
+   "ts": 1797436800
+  },
+  {
+   "image": null,
+   "title": "OpenAI shows GPT-6 Cyber can adapt an exploit while it is still running",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "source": "The Register",
+   "summary": "OpenAI research found its cyber model could rework an attack mid-run against a vulnerable web server, a technique it calls dynamic weird-machine programming. The Register notes this could make bugs once considered hard to exploit far more dangerous, shrinking the time defenders have to patch.",
+   "ts": 1797429600
+  },
+  {
+   "image": null,
+   "title": "Anthropic Economic Index: productivity grew faster in AI-exposed industries, but pay has not moved",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "source": "Anthropic",
+   "summary": "Labor-productivity growth accelerated about six percentage points more in the most AI-exposed quarter of US industries than elsewhere. The researchers say AI likely explains only part of the gap and see no clear effect on wages or unemployment yet.",
+   "ts": 1797426000
+  },
+  {
+   "image": null,
+   "title": "Pentagon asks for about $50 billion to expand its AI computing power",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+   "source": "Washington Post",
+   "summary": "The request would pay for classified computing infrastructure and access to commercial AI models. Officials flagged secure facilities and hardware supply as the main hurdles.",
+   "ts": 1797372000
+  },
+  {
+   "image": null,
+   "title": "Trump rejects a global AI regulator at the G20 but leaves room for narrow US-China safeguards",
+   "url": "https://www.semafor.com/article/12/15/2026/trump-rejects-calls-for-global-ai-regulatory-body",
    "source": "Semafor",
-   "summary": "Microsoft's president backed additional regulatory guardrails for AI, following a company policy paper arguing for new measures. He joins a widening group of industry figures asking lawmakers for oversight.",
-   "ts": 1797278400
+   "summary": "President Trump dismissed calls for an international AI oversight body as overregulation. He left the door open to talks with China on narrower safety guardrails.",
+   "ts": 1797361200
   },
   {
    "image": null,
-   "title": "Unsealed documents detail Meta's 'Project Vellum' book-scanning push for AI training",
-   "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
-   "source": "CNET",
-   "summary": "Court filings describe a Meta program that bought and scanned printed books, reportedly destroying them in the process, to gather training text for its models. Meta argues the practice is protected as fair use.",
-   "ts": 1797339600
+   "title": "Florida's attorney general subpoenas Meta over what its Muse AI agent collects",
+   "url": "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858",
+   "source": "Gizmodo",
+   "summary": "The subpoena seeks records on what Meta's Muse agent can access and keep, following allegations that it gathered personal messages. The allegations are still under investigation.",
+   "ts": 1797422400
   },
   {
    "image": null,
-   "title": "Apple Intelligence finally launches in China with iOS 27.3",
-   "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-   "source": "MacRumors",
-   "summary": "Apple's AI features went live for users in China with the 27.3 software updates, backed by Alibaba's Qwen models locally. The same release expands Siri's ability to carry out tasks across apps such as Mail and Photos.",
-   "ts": 1797274800
+   "title": "Google's Lyria 4 composes around your own recordings and edits single sections or instruments",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "source": "Google",
+   "summary": "Lyria 4 drafts a timestamped song outline, renders tracks up to five minutes, and can change one section or instrument stem while leaving the rest intact. It is available in Flow Music, AI Studio, the Gemini API and the Gemini app.",
+   "ts": 1797440400
   },
   {
    "image": null,
-   "title": "Kling 4.5 Preview generates 45-second videos and adds a cheap draft mode",
-   "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
-   "source": "TechNode",
-   "summary": "Kuaishou's video model now produces clips up to 45 seconds long. A lower-cost 480p Draft Mode lets creators test ideas before rendering final 1080p versions; early access goes to subscribers.",
-   "ts": 1797314400
+   "title": "Gemini's computer-use agent for Mac goes free in the US, India, Japan and Korea",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge",
+   "summary": "Google is moving Gemini's ability to click, type and scroll through Mac apps from paid plans to free personal accounts in four countries. Users choose which apps it may touch and must approve sensitive actions.",
+   "ts": 1797444000
   },
   {
    "image": null,
-   "title": "OpenAI says AI research should stay under human direction, not run away on its own",
-   "url": "https://openai.com/index/preserving-human-understanding/",
-   "source": "OpenAI",
-   "summary": "In a new policy post, OpenAI commits to keeping its AI research under human direction and says it rejects fully autonomous recursive self-improvement. The company frames it as preserving people's understanding of increasingly capable systems.",
-   "ts": 1797354000
-  },
-  {
-   "image": null,
-   "title": "Claude can now build custom iPhone Home Screen widgets from a description",
-   "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
-   "source": "MacRumors",
-   "summary": "Anthropic's app lets users describe a widget in plain language and have it show live information from connected apps. The feature is in beta for Pro, Max and Ultra subscribers.",
-   "ts": 1797285600
+   "title": "Interpretability startup Goodfire raises $200 million",
+   "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+   "source": "Semafor",
+   "summary": "Goodfire, which studies why AI models behave the way they do, raised the Series C at a reported $2.1 billion valuation. It says it already works with frontier labs including OpenAI.",
+   "ts": 1797368400
   }
  ],
  "tracks": [
@@ -106,23 +106,25 @@
    "color": "#22d3ee",
    "papers": [
     {
-     "id": "2612.22613",
-     "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+     "id": "2612.22951",
+     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
      "authors": [
-      "Zhenjie Yang",
-      "Xinqi Wang",
-      "Haochen Tian",
-      "Caojun Wang",
-      "Shaofeng Zhang",
-      "Xiaosong Jia"
+      "Canyu Zhao",
+      "Xunzhi Xiang",
+      "Zhu Yu",
+      "Wenbo Hu",
+      "Kunhao Liu",
+      "Hao Chen",
+      "Mingyu Liu",
+      "Weijie Wang"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "A driving model that proposes several paths, imagines each one's future, grades them itself and retrains on its own failures, reaching top scores on NAVSIM and HUGSIM without hand-written reward rules.",
-     "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.22613",
-     "pdf_url": "https://arxiv.org/pdf/2612.22613",
-     "summary_md": "## In one sentence\nDriveRSI is a self-driving model that imagines what would happen after each possible move, grades those imagined futures itself, and uses the grades to keep getting better without a human-written rulebook.\n\n## Background you need\nEnd-to-end driving means one neural network goes straight from camera images to a planned path, the trajectory the car should follow. A world action model is a network that does two things at once: it proposes a trajectory and it predicts how the scene will change, like a mental movie of the next few seconds. Post-training is the extra round of learning after the main training run, where a model is tuned with feedback on its own attempts.\n\n## The problem\nToday's world action models can already imagine the future, but they mostly throw that imagination away. When engineers want to improve them after training, they score the model's driving with outside tools. These are hand-written rules (\"did you stay in lane?\") or a separate driving simulator. Rules miss subtle situations, and simulators are expensive to build and keep in sync with the real world. So the model that best understands the scene is not the one judging the driving.\n\n## The idea\nThink of a chess student who, before each move, plays out a few candidate moves in their head, judges which board looks best, and then reviews the games they lost. DriveRSI asks one network to play three roles: the player who suggests moves, the imagination that plays them out, and the coach who scores them. Because all three share the same brain, each round of practice sharpens both the driving and the judging.\n\n## How it works\n1. **One model, three roles.** The network uses a mixture-of-transformers design, meaning different sets of weights for each role but shared attention so the roles can see each other's information. The policy proposes several candidate trajectories. The simulator imagines the future scene for each. The evaluator scores each candidate together with its imagined future.\n2. **Start from a video model.** The simulator part begins as a video generator fine-tuned on NAVSIM driving data, so it already knows how road scenes evolve.\n3. **Failure mining.** The model drives through its training scenes, and the scenes where it still makes mistakes are collected into a \"hard cases\" set.\n4. **Joint post-training.** On those hard cases, the policy is improved with a reinforcement-learning method called group relative policy optimization, which compares several attempts and pushes toward the better ones. At the same time, the evaluator is trained on the same candidates and their imagined futures, so its grading improves too.\n5. **Repeat with more ambition.** Each new round re-picks the failures, lets the policy explore more boldly, and refines the evaluator. At driving time, none of the imagination is rendered as video; the car simply outputs one trajectory.\n\n## Results\nThe team tested on NAVSIM, a widely used benchmark built on real driving logs, and on HUGSIM, a closed-loop simulator where the car's choices change what happens next.\n- On NAVSIM's main test set, DriveRSI reaches a driving score (PDMS) of 92.1 and 91.8 on the stricter second version (EPDMS). The pre-trained model before self-improvement scored 90.3, so the self-improvement loop adds roughly two points on a scale where top systems are tightly packed.\n- On navhard, a set of deliberately difficult scenarios, the larger version scores 40.1.\n- On HUGSIM, used without any extra tuning for that simulator, it scores 45.1 on the HD-Score metric.\nThe authors report these as the best published results on all four benchmarks.\n\n## Why it matters\nSelf-driving teams spend heavily on hand-tuned reward rules and on simulators. A model that can grade its own imagined futures could cut that cost and catch situations no rule-writer anticipated. The same \"propose, imagine, judge, repeat\" loop could also apply to robot arms or drones, wherever a model can predict the consequences of its actions.\n\n## Caveats\nThe gains are measured on benchmarks, not on public roads. The evaluator learns from the model's own imagination, so if that imagination is wrong in some systematic way, the model could reinforce its own blind spots. The released checkpoints are licensed for non-commercial research only. Training cost and the number of self-improvement rounds needed in practice are not something a non-specialist can judge from the summary figures alone.\n\n## Key terms\n- **Trajectory:** the planned path the car will follow over the next few seconds.\n- **World action model:** a network that both chooses actions and predicts how the world will respond.\n- **Evaluator:** the part of the model that scores how good a candidate plan is.\n- **Closed-loop test:** a simulation where the car's decisions change what it sees next, unlike replaying fixed recordings.\n- **PDMS / EPDMS:** NAVSIM's combined driving scores, rewarding safety, progress and comfort."
+     "source": "Hugging Face Trending",
+     "upvotes": 72,
+     "tldr": "AI agents track where every object is in a box-based world record, and a streaming video model paints the scene, so the world stays consistent even when you look away.",
+     "image": "https://paper-assets.alphaxiv.org/paper-figures/01a2789e-782a-71fa-9dbc-720c6bf55a9d/01a278c6-4690-702a-aa0a-9a035e3857c5.png",
+     "abs_url": "https://arxiv.org/abs/2612.22951",
+     "pdf_url": "https://arxiv.org/pdf/2612.22951",
+     "summary_md": "## In one sentence\nJiT-World builds an explorable virtual world on the fly: AI agents decide where things are and what they do, and a video model paints what you actually see.\n\n## Background you need\nA **world model** is an AI system that generates a scene you can move through, frame by frame, as if it were a game. **Video models** turn a description into realistic moving pictures. **Coding agents** are language models that write small programs to carry out tasks. A **bounding box** is simply a rectangle (or box in 3D) that marks where an object sits.\n\n## The problem\nToday's video-based world models look great but forget. They keep no record of the world, so if you turn away and something happens behind you, that change is simply lost. Coding agents can keep a precise record of every object, but they cannot draw every leaf and shadow in real time. Earlier attempts joined the two through rough 3D meshes (simple wireframe shapes). Meshes are slow to write online and hard to pair with real video for training.\n\n## The idea\nThink of a theatre. The stage manager (the agents) only decides where each actor and prop stands and what they do next. The lighting and costume crew (the video model) makes it look real. The two talk only through chalk marks on the floor: plain boxes. Boxes are cheap to write and easy to find in ordinary video, so no 3D data is needed for training.\n\n## How it works\n1. **Keep a world record.** Every object gets a permanent ID, a short description, a 3D box and a state (for example, \"door open\").\n2. **Build ahead of the player.** A construction agent plans new regions before you reach them. Character agents read what they observe and their personality profile, then write small programs to walk, pick things up or talk.\n3. **Remember regions.** The engine runs those programs, saves the result, and reloads the saved state when you return to an area.\n4. **Turn boxes into a picture.** Visible 3D boxes are projected onto the camera view as flat rectangles; hidden objects are dropped. The video model sees only these rectangles, text descriptions and a few earlier frames, and generates the next 17 frames.\n5. **Train on everyday video.** The video model learned from about 100,000 clips where objects were tracked with 2D boxes.\n\n## Results\n- **Cheaper planning.** Writing boxes took about 981 output tokens per scene versus about 11,214 for simple 3D meshes, roughly 11 times less text for the agent to produce.\n- **Less waiting.** Building each new chunk of world took 1.52 seconds with boxes versus 14.09 seconds with meshes. In one forest example, the player waited 0 seconds with boxes and 7.7 seconds with meshes.\n- **Objects land where planned.** Overlap between planned and generated object positions was 0.691, versus 0.512 for the best rival given the same boxes (1.0 would be perfect).\n- **Image quality** was rated 3.53 out of 4 by an AI judge, ahead of the best baseline at 3.33. On the VBench video-quality suite it scored 77.34, slightly below one rival at 78.95.\n- **Speed.** Each 17-frame block at 832 by 480 pixels took 1.26 seconds on four GPUs.\n\n## Why it matters\nGames, training simulators and robot test worlds need places that stay consistent: a moved chair should still be moved when you come back. This design keeps that memory in a simple, inspectable record, while still using video models for realism. It also shows that a very thin interface (boxes) can be enough to steer a powerful generator.\n\n## Caveats\nDemos cover selected scenes and actions, and the authors say arbitrary worlds are not yet reliable. Fine motion and textures still show flaws. The 1.26-second block time is not yet true real-time play. Some ablations used a simpler non-streaming model, and the evidence for off-screen memory comes from a handful of examples.\n\n## Key terms\n- **World model:** an AI that generates a world you can explore step by step.\n- **Bounding box:** a rectangle or box marking where an object is.\n- **Coding agent:** a language model that writes and runs small programs to act.\n- **Streaming generation:** producing video in short consecutive blocks instead of all at once.\n- **Off-screen persistence:** changes that keep happening, and are remembered, while you are not looking."
     }
    ]
   },
@@ -132,22 +134,21 @@
    "color": "#a78bfa",
    "papers": [
     {
-     "id": "2612.22688",
-     "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+     "id": "2612.13771",
+     "title": "Async Attention",
      "authors": [
-      "Yikang Yue",
-      "Yuqi Xue",
-      "Chen Wang",
-      "Alaa Youssef",
-      "Jian Huang"
+      "Jonas Knupp",
+      "Sohir Maskey",
+      "Philipp Scholl",
+      "Kristian Kersting"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "Coda keeps most of a model's long-context memory in host RAM, drafts words from a small slice on the GPU and verifies them exactly, serving long prompts up to 3.44x faster than vLLM with no loss in quality.",
+     "tldr": "Letting a few layers use the previous token's attention result takes slow long-context memory reads off the critical path, cutting attention latency up to 124x at a 0.3-point accuracy cost.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.22688",
-     "pdf_url": "https://arxiv.org/pdf/2612.22688",
-     "summary_md": "## In one sentence\nCoda lets a single GPU serve AI chats with very long inputs faster, by keeping most of the model's memory in ordinary computer RAM without losing any answer quality.\n\n## Background you need\nWhen a language model reads text, it stores notes about every word it has seen in the KV cache (the model's short-term memory of what it has already read). This memory grows with the length of the input, so a long document or a long chat can fill a GPU's own memory. Offloading means parking part of that memory in the main computer's RAM, which is bigger but connected to the GPU by a much slower link.\n\n## The problem\nCompanies want to serve long contexts: whole codebases, long legal files, long agent sessions. But GPU memory is small and expensive. If you offload the KV cache to the host, every new word requires pulling the memory back over the link, and that link becomes the bottleneck. Popular fixes shrink or skip parts of the memory, using quantization (storing numbers with fewer bits) or sparsity (only reading the most important parts). Those tricks are lossy: the model's answers can quietly change and get worse.\n\n## The idea\nImagine a lawyer working from a small desk with a huge archive in the basement. Instead of running downstairs for every sentence, the lawyer drafts several sentences quickly from the few key files on the desk. Then they make one trip to the archive to check the whole draft at once, keeping only what holds up. Coda does the same: it drafts cheaply from a small slice of memory and verifies exactly against the full memory.\n\n## How it works\n1. **Self-speculative decoding.** Speculative decoding is a technique where a fast \"draft\" guesses several next words and the full model checks them together. Here the same model drafts using only a small subset of its memory kept on the GPU, so no second model is needed.\n2. **One trip for verification.** The full KV cache is fetched from host RAM once per verification step, covering several drafted words. Because the full model checks every word, the final output is exactly what the model would have produced anyway.\n3. **Log-structured cache.** GPU memory is organized into large, aligned segments so data moves over the link in big efficient chunks, while the pages used for drafting stay small enough to keep drafts accurate.\n4. **Bandwidth-aware scheduling.** Some requests are drafting while others are verifying. The scheduler mixes them in the same GPU step so computing and data transfer stay balanced.\n5. **Layer-by-layer prefetching.** While the GPU computes one layer of the network, the memory for the next layer is already on its way.\n\n## Results\nCoda is built on vLLM, a widely used open-source serving system, and was tested on two Nvidia setups.\n- On an H100 NVL connected through standard PCIe, it generates tokens 1.30 to 2.79 times faster than vLLM. At the high end, a job that took about 28 seconds would take about 10.\n- On a GH200, where the CPU and GPU share a faster link, the gain is 2.16 to 3.44 times over vLLM.\n- Against the best existing lossless offloading system, it is 23% to 48% faster.\n\n## Why it matters\nLong-context serving is one of the biggest costs for AI providers. Being lossless matters: businesses can adopt it without re-testing whether answers changed. Systems like this could let cheaper or older GPUs handle long documents and long-running agents, and help providers fit more users per machine.\n\n## Caveats\nThe speed gains depend on how often the drafts are right; tasks where drafts often fail will see less benefit. The results come from two hardware types, and the summary does not tell us how it behaves with many GPUs working together. Host RAM still has to be large enough to hold the full memory. Real deployment gains will depend on traffic patterns.\n\n## Key terms\n- **KV cache:** the model's running memory of everything it has read so far.\n- **Offloading:** moving data from scarce GPU memory to larger, slower host memory.\n- **Speculative decoding:** drafting several words cheaply and verifying them all at once with the full model.\n- **Lossless:** the output is identical to the normal method, not an approximation.\n- **Throughput:** how many words the system can produce per second across all users."
+     "abs_url": "https://arxiv.org/abs/2612.13771",
+     "pdf_url": "https://arxiv.org/pdf/2612.13771",
+     "summary_md": "## In one sentence\nAsync Attention lets a few layers of a language model use a slightly old attention result, so the slow step of reading long memory no longer holds up every new word.\n\n## Background you need\nA large language model writes one **token** (a word piece) at a time, passing it through dozens of **layers**. In each layer, **attention** looks back over everything written so far. The **KV cache** is the model's stored notes on that earlier text. **Decoding** is the word-by-word writing phase, as opposed to **prefill**, where the model first reads your prompt.\n\n## The problem\nWith very long inputs, such as a million tokens, each attention step must read a huge KV cache. Every layer waits for that read before it can continue, so the delays stack up. The cache also fills the GPU's small, expensive fast memory. Moving it to ordinary computer memory frees space but adds transfer delays. This slows chatbots, coding agents and reinforcement-learning training that generates lots of text.\n\n## The idea\nImagine an assembly line where one station waits for a slow delivery. Instead, let that station use yesterday's delivery and keep the line moving while today's arrives. The authors let selected layers use the attention result from the previous token instead of the current one. That removes attention from the critical path, so it can run alongside other work.\n\n## How it works\n1. **Shift by one token.** In four of 50 layers (layers 10, 20, 30 and 40), the attention output added for the current token is the one computed for the token before. Other layers stay normal.\n2. **Overlap on the GPU.** The delayed attention runs on a side lane of the GPU while later layers continue, capped so it does not hog the chip.\n3. **Share reads.** Because results are delayed anyway, attention for two neighbouring tokens can be computed in one pass, reading the cache once instead of twice.\n4. **Offload to the CPU.** Most of the cache can live in ordinary memory and be searched on the CPU for the 64 most relevant entries. The GPU keeps only the most recent 512 tokens. The one-token delay hides the round trip.\n5. **Train with it.** The authors trained a mixture-of-experts model (one that activates only a few specialist sub-networks per token) with 11.9 billion total and 0.65 billion active parameters, on about 3.5 trillion tokens, in normal and async versions.\n\n## Results\n- **Accuracy cost is small.** Across all benchmark categories, async lowered accuracy by 0.3 percentage points on average. On long-context tests, the dense GPU version even scored 84.4% versus 84.2%.\n- **Faster attention.** On an Nvidia B200 GPU, dense attention latency fell 1.9 to 4.9 times across 128,000 to 10 million tokens. At 1 million tokens, it dropped from 174 to 36 microseconds.\n- **CPU offload shines.** Sparse attention on the CPU became 52 to 124 times faster, effectively disappearing from the waiting time.\n- **Tiny GPU memory.** At 10 million tokens, the CPU version needed about 1.1 megabytes of GPU memory per sequence, versus about 10.7 gigabytes for normal attention. The cache lived in 39.3 gigabytes of ordinary memory instead.\n\n## Why it matters\nLong-context agents and chat assistants spend much of their time decoding. Hiding attention latency could make them respond faster and fit more users on each GPU. Moving the memory to cheap CPU RAM could make multi-million-token contexts practical on existing hardware.\n\n## Caveats\nIt only speeds up decoding, not prompt reading or training. It needs spare GPU or CPU capacity to overlap work. The delay hides latency rather than removing the work. Tests cover only models around 12 billion parameters. Converting a layer without retraining badly hurt accuracy in one test, so models must be trained this way.\n\n## Key terms\n- **Token:** a small piece of text the model reads or writes.\n- **KV cache:** stored notes on all previous tokens that attention reads.\n- **Decoding:** generating the answer one token at a time.\n- **Latency:** the waiting time for one step to finish.\n- **Offloading:** moving data from scarce GPU memory to cheaper CPU memory."
     }
    ]
   },
@@ -157,21 +158,23 @@
    "color": "#f472b6",
    "papers": [
     {
-     "id": "2612.12340",
-     "title": "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning",
+     "id": "2611.32877",
+     "title": "Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification",
      "authors": [
-      "Jonathan Pilault",
-      "Atah Nuh Mih",
-      "Filip Grigorov",
-      "Zhan Su"
+      "Senqi Guan",
+      "Xianchao Zhang",
+      "Moyan Tian",
+      "Linlin Zong",
+      "Wenxin Liang",
+      "Xinyue Liu"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A training-free wrapper that shields each layer's strongest patterns before pruning, so existing methods like WANDA and TEAL lose far less quality when half the computation is cut.",
+     "tldr": "Shrinking and filtering features before they become queries, keys and values makes linear attention in small vision transformers about 79% smaller and noticeably more accurate.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.12340",
-     "pdf_url": "https://arxiv.org/pdf/2612.12340",
-     "summary_md": "## In one sentence\nRASP is a simple add-on that makes it safer to delete half the numbers inside a language model, by first setting aside the few most important patterns in each layer and only cutting from what is left.\n\n## Background you need\nMost of a language model's size sits in linear layers, big grids of numbers (weight matrices) that transform one list of numbers into another. Pruning means zeroing out some of these weights, and activation sparsity means skipping parts of the calculation that look unimportant for a given input. Both make the model faster and lighter. Any matrix can be split into a few dominant directions, its main patterns, plus a long tail of smaller details; finding them uses a standard tool called singular value decomposition.\n\n## The problem\nRunning large models is expensive, and much of the cost is moving these weight grids through memory. Pruning and sparsity methods choose what to cut using a scoring rule, such as \"remove the smallest weights.\" The authors point out a hidden risk: these masks can accidentally slice through a layer's main patterns. When that happens, quality drops, and results swing a lot depending on which scoring rule you used.\n\n## The idea\nThink of decluttering a house before a move. You first pack the family photos, documents and heirlooms into a safe box. Only then do you start throwing things away from everything else. Even if your sorting rule is clumsy, the irreplaceable items are protected. RASP packs each layer's main patterns into a \"safe box\" and lets the existing pruning method cut only from the rest.\n\n## How it works\n1. **Split each weight matrix.** For each targeted layer, RASP separates the matrix into a low-rank part, made of a chosen number of its strongest patterns, and a residual, which is everything else.\n2. **Prune only the residual.** Whatever pruning or sparsity method you already use (the paper tests WANDA, GRIFFIN and TEAL) is applied only to the residual. The low-rank part is left untouched.\n3. **A clear trade-off knob.** Because the protected part keeps the main patterns, the error introduced is limited by how much information lives in the residual's tail. Keeping more patterns means less error but a bit more compute.\n4. **No retraining.** It is \"training-free\": you wrap an existing model and method; nothing is learned again.\n5. **A custom kernel.** The authors wrote GPU code that loads the sparse residual and adds the small low-rank correction in one pass, so the extra protected part costs little time.\n\n## Results\nThe tests use Llama and Gemma models at 50% sparsity, meaning about half of the relevant computation is removed, scored on text-generation benchmarks.\n- Adding RASP improves average scores by up to 7.93 points over WANDA alone and up to 7.33 points over GRIFFIN alone. In practice, that can be the difference between a pruned model being usable or not.\n- Over TEAL, already a strong method, the gain is up to 2.10 points.\n- On Gemma 2 9B, TEAL with RASP beat the full, unpruned model on four individual generation benchmarks.\n- The authors project their kernel would cut latency by roughly 40% to 46% compared with running the dense model on an H100 GPU.\n\n## Why it matters\nCheaper inference is a top priority for anyone running models at scale or on smaller devices. RASP does not replace existing methods; it makes them more reliable, so teams can push sparsity further with less risk. Because it needs no retraining, it is easy to try on models that are already deployed.\n\n## Caveats\nThe latency figure is a projection, not a measured end-to-end speedup in a real serving system. The tests cover a limited set of models, mainly Llama and Gemma, so behavior on much larger models or mixture-of-experts designs is unknown. The extra low-rank part takes some memory and compute, and choosing how many patterns to protect is a trade-off the user must tune. The work was presented at a NeurIPS workshop rather than the main conference track.\n\n## Key terms\n- **Weight matrix:** a grid of learned numbers that a layer uses to transform its input.\n- **Pruning:** permanently zeroing out weights to make a model smaller and faster.\n- **Activation sparsity:** skipping parts of the computation that look unimportant for the current input.\n- **Low-rank part:** a compact summary of a matrix built from its few strongest patterns.\n- **Residual:** what is left after removing the low-rank part."
+     "abs_url": "https://arxiv.org/abs/2611.32877",
+     "pdf_url": "https://arxiv.org/pdf/2611.32877",
+     "summary_md": "## In one sentence\nACCAP-LA makes a cheap form of attention for image models both smaller and more accurate by squeezing the step that prepares its inputs.\n\n## Background you need\nA **Vision Transformer** is an image model that cuts a picture into patches and lets every patch \"attend\" to the others. Standard **attention** compares every patch with every other patch, so its cost grows with the square of the number of patches. **Linear attention** is a shortcut whose cost grows only in step with the number of patches. Before attention runs, a **QKV projection** turns each patch into three vectors: a query, a key and a value.\n\n## The problem\nLinear attention is fast but loses accuracy, because it is only a rough approximation of the full version. Most research tried to fix the attention math itself. The authors note that the QKV projection, not the attention math, eats most of the parameters and compute inside the block. That makes small, fast image models for phones and edge devices weaker than they could be.\n\n## The idea\nThink of a kitchen where the slow part is not cooking but chopping. Instead of buying a faster stove, you prep smarter: trim the ingredients first, discard the bad bits, then chop only what you need. ACCAP shrinks the patch features first, filters them, then expands them just enough to make queries, keys and values.\n\n## How it works\n1. **Compress.** A simple layer shrinks each patch's features to one quarter of their width.\n2. **Purify.** A clipping function (called ReLU6) zeroes out negatives and caps very large values, keeping the signal clean.\n3. **Expand and split.** A second layer expands the features and splits them into query, key and value, each half the original width instead of full width.\n4. **Sharpen.** A \"focused kernel\" reshapes queries and keys so attention concentrates on the most relevant patches, then linear attention runs as usual.\n5. **Gate.** A small self-gating unit looks at the whole image summary and scales the output up or down per channel.\n\n## Results\n- **Smaller block.** Compared with standard linear attention, the block uses 79% fewer parameters and 77.5% fewer operations, by the authors' calculation.\n- **Strong tiny models.** The ACCAP-ViT-M2 model reaches 79.4% top-1 accuracy on ImageNet-1K (a 1,000-category photo benchmark) with only 5.8 million parameters. The smallest version, M0, beats a comparable EfficientViT model by 9.1 points (72.3% vs 63.2%).\n- **Drop-in upgrade.** Swapping the module into existing models raised EfficientViT-b1 from 78.1% to 81.4% and PVT-T from 75.1% to 78.5%, with the same or fewer parameters. Swin-T gained only 0.8 points.\n- **Object detection.** On the COCO dataset, the small M1 backbone scored 36.0 average precision, ahead of the best listed rival at 33.3.\n- **Speed.** On one RTX 4090, the attention block alone took 0.079 milliseconds versus 0.099 for the closest baseline.\n- Removing the compress-and-purify step cost 3.8 accuracy points, the largest single drop.\n\n## Why it matters\nPhones, drones and cameras need vision models that are small and quick. This shows that trimming the input-preparation step, not just the attention math, can give better accuracy for less compute. Because it is a drop-in module, existing small architectures can adopt it easily.\n\n## Caveats\nGains are clear only for small models; the bigger Swin-T barely improved, and the authors leave large models to future work. Parameter and operation savings are theoretical counts, and speed was timed for the attention block alone, not whole models. Detection was tested on one setup only. The authors admit the reasons the trick works need more study.\n\n## Key terms\n- **Vision Transformer:** an image model that treats picture patches like words.\n- **Linear attention:** a cheaper attention whose cost grows in proportion to input size.\n- **QKV projection:** the step that turns each patch into query, key and value vectors.\n- **Top-1 accuracy:** how often the model's first guess is correct.\n- **Parameters:** the learned numbers inside a model; fewer usually means smaller and faster."
     }
    ]
   },
@@ -181,19 +184,20 @@
    "color": "#34d399",
    "papers": [
     {
-     "id": "2612.18616",
-     "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+     "id": "2612.19167",
+     "title": "Dissecting NVIDIA Blackwell: Tensor Memory and the Limits of Isolated Kernel Benchmarks",
      "authors": [
-      "Berenger Bramas",
-      "Clement Flint"
+      "Yunwei Li",
+      "Zhongzhu Zhou",
+      "Zhaofu Li"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "Borrowing the galaxy-simulation trick of summarizing distant clusters, these GPU kernels make long-context attention up to 7.37x faster than cuDNN while keeping answers nearly identical to exact attention.",
+     "tldr": "Careful measurements on four Blackwell GPUs show FP4's 3.2x benchmark speedup shrinks to about 2.3x in realistic serving, and pinpoint which kernel details actually matter.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.18616",
-     "pdf_url": "https://arxiv.org/pdf/2612.18616",
-     "summary_md": "## In one sentence\nTreecode Attention speeds up long-document AI replies by reading nearby, important text exactly and summarizing far-away, less important text in compact groups, borrowing a trick physicists use to simulate galaxies.\n\n## Background you need\nWhen a language model writes each new word, its attention step looks back over everything it has read, stored in the KV cache (the model's memory of earlier words). On a GPU, the slow part is not the math but moving that memory from the chip's memory into the compute units; this limit is called memory bandwidth. A kernel is a small, highly tuned program that runs one operation on the GPU.\n\n## The problem\nWith a 128,000-word context, every new word re-reads the entire memory. That makes long replies slow and expensive. Popular shortcuts only read the \"top\" parts of memory and drop the rest. The authors note these methods lose accuracy when relevant information is spread thinly across the document, especially when they keep less than about 15 to 20 percent of the memory.\n\n## The idea\nAstronomers simulating millions of stars use the same trick: a nearby star's pull is computed exactly, but a distant cluster of stars is treated as one heavy point at its center, with a small correction for its shape. This is called a multipole or treecode method. Treecode Attention applies it to words: close or critical words get exact attention, and distant groups of words are approximated by a summary of each group.\n\n## How it works\n1. **Group the memory.** The stored keys (the \"labels\" attention matches against) are grouped into small clusters of at most 64 words, using a clustering method called BIRCH. This index is built on the GPU after the prompt is read.\n2. **Score each cluster.** For each new word, a quick estimate decides how much a cluster could matter. It uses the average match plus a safety margin for spread, so clusters that might matter are not dismissed.\n3. **Four tiers of care.** The first and most recent words are always handled exactly. Critical clusters are opened and read exactly. Mid-range clusters get a compact summary with a small shape correction (the \"quadrupole\"). Barely relevant clusters are reduced to their center point (the \"monopole\").\n4. **Fast GPU code.** Everything runs in five fused kernels written in Triton, a GPU programming language, designed so the hardware's memory bandwidth is almost fully used.\n\n## Results\nThe authors compare against exact attention, Nvidia's cuDNN attention kernel and earlier sparse methods such as Quest.\n- On an RTX 5090 at 256,000 tokens, the attention kernel takes 48.2 microseconds versus 355.5 for cuDNN, a 7.37 times speedup, using 98.2% of peak memory bandwidth.\n- In a full Qwen2.5-7B model at 128,000 tokens, each new word takes 18.0 milliseconds instead of 26.1, about 1.45 times faster, while reading only about 19% of the memory.\n- Quality barely moves: at that setting it found all three hidden \"needles\" in a long text and picked the same top next word as exact attention 100% of the time.\n- Even at about 8.5% of the memory, it still found all needles. Compared with simply dropping far clusters, keeping the summaries cut the error measure about ninefold.\n- The authors report 5.5 to 33 times lower error than Quest at similar memory budgets.\n\n## Why it matters\nLong contexts power coding agents, document analysis and long chats. Making each word faster without retraining the model means existing models could get cheaper long-context serving almost for free. It also shows a useful path: borrowing well-understood approximations from scientific computing.\n\n## Caveats\nThe full memory still lives on the GPU; this saves bandwidth, not space. The summaries rest on assumptions about how keys and values are distributed, so the error is not formally guaranteed. Speed tests used a single request at a time. The writing-quality check used one novel and 256 generated words. Very long contexts, around a million words, may need a deeper hierarchy.\n\n## Key terms\n- **Attention:** the step where a model decides which earlier words matter for the next one.\n- **Memory bandwidth:** how fast a GPU can move data from memory to its compute units.\n- **Treecode / multipole:** approximating a distant group by its center plus small shape corrections.\n- **Kernel:** a small, tuned GPU program for one operation.\n- **Needle test:** hiding a fact in a long text and checking whether the model can find it."
+     "abs_url": "https://arxiv.org/abs/2612.19167",
+     "pdf_url": "https://arxiv.org/pdf/2612.19167",
+     "summary_md": "## In one sentence\nThis paper measures Nvidia's newest Blackwell GPUs in detail and shows that the speedups seen in isolated chip benchmarks often shrink in real AI serving.\n\n## Background you need\nA **GPU kernel** is a small program that runs one operation, like a matrix multiplication, on the graphics chip. A **GEMM** is a general matrix multiplication, the core math of neural networks. **Tensor cores** are the chip's special units for this math. Blackwell adds **Tensor Memory**, a dedicated scratchpad that holds their results. **Low precision** formats such as FP8 or FP4 store numbers in 8 or 4 bits to go faster.\n\n## The problem\nEngineers choose kernels and number formats using small benchmarks. Those benchmarks often keep model weights in the fast on-chip cache, called **L2**. In real serving, weights stream from main memory, called **HBM**, which is slower. So a format that looks 3 times faster on a benchmark may give much less in a real chatbot. Teams also did not know whether Blackwell's new Tensor Memory path is a real bottleneck.\n\n## The idea\nIt is like testing a car only on an empty track and then being surprised in city traffic. The authors test four Blackwell variants (B200, GB200, B300, GB300) the way real serving uses them, then explain which details actually matter.\n\n## How it works\n1. **Probe single instructions.** They time how fast data moves out of Tensor Memory, using 1 to 16 groups of threads.\n2. **Measure peak math.** They check top tensor-core throughput for each number format.\n3. **Test a full kernel.** They take a standard FP8 matrix-multiply from Nvidia's CUTLASS library and vary how results are written out: directly, or staged through shared on-chip memory.\n4. **Replay real workloads.** They rerun the actual matrix shapes from Llama-3.1-8B, both during decoding (32 rows) and prompt reading (8,192 rows), and compare with the vLLM serving engine.\n5. **Sweep memory and clocks.** They vary how much data cycles through and the chip's clock speed.\n\n## Results\n- **Tensor Memory is predictable.** All four chips fit one simple rule: 256 bytes per cycle per quarter of a processor block.\n- **Wider loads barely help.** Changing load width changed one key matrix multiply's time by at most 0.2%.\n- **Staging helps prompt reading.** Writing results through shared memory cut prefill time by about 8 to 12% in one setup, but only 0.3 to 2.4% with the tile size libraries actually choose. It made decoding 0.1 to 0.6% slower.\n- **Benchmark gains shrink.** FP4 over 16-bit looked 3.19 times faster in isolation on a B200. With realistic memory traffic it fell to 2.30 times, close to the 2.21 times measured inside vLLM.\n- **Peak math.** A GB300 reached 12,971 trillion FP4 operations per second on one shape, 1.33 times more per clock than the older shape.\n- **Clocks matter.** Lowering the chip clock also lowered L2 bandwidth roughly proportionally.\n\n## Why it matters\nCompanies spend billions on these chips and pick formats like FP4 to save money. This work gives a more honest way to predict real gains: benchmark with the real working set and real clock speed. Kernel writers also learn where effort pays off, such as staging outputs during prompt reading.\n\n## Caveats\nMany results come from one or two machines. Clocks were locked at 1,200 MHz, which may differ from production. Decoding tests used small grids that may not generalise. Sparse matrix math was not covered. Each claim holds only for the chips actually tested.\n\n## Key terms\n- **GPU kernel:** a small program that performs one operation on the GPU.\n- **GEMM:** matrix multiplication, the main math inside neural networks.\n- **Tensor Memory:** Blackwell's dedicated scratchpad for tensor-core results.\n- **L2 cache vs HBM:** fast on-chip memory versus larger, slower main GPU memory.\n- **FP4 / FP8:** 4-bit and 8-bit number formats that trade precision for speed."
     }
    ]
   },
@@ -203,25 +207,25 @@
    "color": "#fbbf24",
    "papers": [
     {
-     "id": "2612.11911",
-     "title": "Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models",
+     "id": "2612.13532",
+     "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
      "authors": [
-      "Haoyu Zhao",
-      "Shanrui Xie",
-      "Xingyao Lin",
-      "Pin Tang",
-      "Xudong Wang",
-      "Guibin Zhang",
-      "Yeying Jin",
-      "Ziyi Ye"
+      "Chen Gao",
+      "Moyang Liu",
+      "Yuhang Zheng",
+      "Yujie Zang",
+      "Yupeng Zheng",
+      "Yizhou Hong",
+      "Zhiwei Yang",
+      "Shuicheng Yan"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "RoboKata makes robots copy how a single demonstration did a task, not just its end result, raising strict demo-following success from 51.2% to 63.2%.",
+     "source": "Hugging Face Trending",
+     "upvotes": 28,
+     "tldr": "A robot that feeds live fingertip touch into both instant corrections and its next plan beats the best touch-aware baseline by 23 points on eight real assembly and handling tasks.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.11911",
-     "pdf_url": "https://arxiv.org/pdf/2612.11911",
-     "summary_md": "## In one sentence\nRoboKata is a robot-control model that, when shown a single demonstration of a new task, actually follows the route the demonstrator took instead of just reaching the goal its own way.\n\n## Background you need\nA world action model is a robot brain that both predicts how the scene will change and decides what to do next. In-context imitation means showing the robot one demonstration, such as a video of a person doing a task, and asking it to repeat that task without any retraining. A waypoint is an intermediate point along a path, like \"go around the left side of the bowl, then lift.\"\n\n## The problem\nBenchmarks usually score these robots on task success: did the cup end up in the box? The authors argue this hides a real failure. A robot may succeed while ignoring how it was shown to do it, for example going right when the demo went left. In homes and factories, how something is done often matters: avoiding a fragile object or following a required sequence. If the robot does not truly watch the demo, you cannot teach it these details by example.\n\n## The idea\nThink of a cooking apprentice. A bad apprentice watches the chef, then makes the dish their own way; the plate looks fine, but they skipped the step that prevents burning. A good apprentice keeps glancing back at the right moment in the chef's demonstration. RoboKata is built to \"glance back\" at the right part of the demo at each step.\n\n## How it works\n1. **Read the demo directly.** The robot's action-planning part reads features from the demonstration frames, produced by a frozen image model called DINOv2, through gated cross-attention. Cross-attention lets one stream of information look up relevant parts of another; the gate controls how much it relies on it.\n2. **Foresight indexing.** The model predicts what the near future should look like, in the same feature space as the demo frames. It then uses that prediction to pick which demo frames to consult for the next action. No one has to label which demo frame matches which moment.\n3. **Counterfactual training pairs.** During training, the team changes the demonstration along one factor at a time, such as a different route, while keeping the scene the same. This forces the model to respond to the demo rather than ignore it.\n4. **A stricter benchmark.** RoboKata-Bench keeps the scene fixed, varies the demo along five factors, and only counts a \"strict success\" if the robot passes through the demonstrated waypoints.\n\n## Results\n- On the new benchmark, RoboKata matches the strongest earlier model on plain task success. That shows its extra faithfulness does not cost performance.\n- On strict success, it rises from 51.2% to 63.2%. Put simply, about one more trial in eight now follows the demo exactly.\n- When prompted with videos of humans instead of robot demos, it succeeded on six unseen tasks in the RoboTwin 2.0 simulator 54.3% of the time, up from 45.0%, with no extra training.\n\n## Why it matters\nIf robots can be taught by showing, people without programming skills could teach new tasks just by doing them once on camera. Faithfulness to the demo is what makes that teaching precise. The paper also offers a better yardstick, so future robot models can be compared on whether they follow instructions, not just whether they finish.\n\n## Caveats\nThe reported results come from simulation and benchmark settings; real-robot results are not part of these headline numbers. The baseline it is compared with is described only as the strongest previous model. A 63.2% strict success rate also means many trials still drift from the demo. How well it handles long, multi-stage tasks remains open.\n\n## Key terms\n- **World action model:** a model that predicts the future scene and chooses the robot's next action.\n- **In-context imitation:** copying a new task from one example shown at run time, with no retraining.\n- **Cross-attention:** a way for a model to look up relevant parts of another input, here the demo.\n- **Waypoint:** an intermediate point the robot should pass through on its way to the goal.\n- **Strict success:** success that also requires following the demonstrated route."
+     "abs_url": "https://arxiv.org/abs/2612.13532",
+     "pdf_url": "https://arxiv.org/pdf/2612.13532",
+     "summary_md": "## In one sentence\nTouchCompass lets a robot arm keep \"feeling\" what its fingertips touch while it works, and use that feeling both to correct its motion instantly and to plan its next moves.\n\n## Background you need\n**Contact-rich manipulation** means tasks where the robot must press, slide or fit things together, like plugging in a USB stick. **Tactile sensors** are camera-based fingertip pads that record how the surface deforms on contact. A **world action model** is a single network that predicts both what will happen next (future images and touch) and which actions to take. An **action chunk** is a short batch of planned moves executed in a row.\n\n## The problem\nVision alone misses small contact changes, such as a gear tilting slightly and catching. Current touch-aware robot policies glance at touch once, then plan a whole chunk of motion blind. Faster methods fix actions mid-motion but never feed what they felt back into the planner. Training data is also thin: demos within a task look alike, and failures and recoveries are rare.\n\n## The idea\nThink of threading a needle. Your eyes plan the big move, your fingers make tiny adjustments instantly, and what your fingers just felt shapes how you plan the next attempt. TouchCompass copies this with three loops running at different speeds.\n\n## How it works\n1. **Slow planner.** A large model (its vision part starts from Wan2.2, an existing 5-billion-parameter video generator) predicts future camera views, future touch readings and the next 18 actions together. It takes about 1 second on an A100 GPU to plan 1.2 seconds of motion.\n2. **Fast corrector.** About 30 times a second, a small module compares the touch the planner expected with what the fingertips actually feel. If they differ, it nudges the current action, with a gate that decides how much to trust the nudge.\n3. **Middle memory.** A recurrent module (a network that carries a running summary over time) digests recent touch, predictions and corrections into an \"interaction state.\" That state is fed into the planner when it drafts the next chunk.\n4. **Training in stages.** First the planner learns from 4,000 successful demos across 20 tasks. Then the corrector learns from success and recovery demos. Finally the memory and planner are tuned together.\n5. **New dataset.** TouchAtlas holds 32,081 recorded runs over 105 tasks and 26 contact behaviours, including labelled failures and recoveries.\n\n## Results\n- Across 8 real-world tasks with 20 trials each, TouchCompass averaged **73.75 out of 100**. The strongest baseline, N0-TWAM, scored 50.75, so that is about 23 points better.\n- Pretraining on TouchAtlas lifted the average to **79.75**.\n- It led on 7 of 8 tasks, for example 85 on gear assembly and 83 on cucumber peeling. It lost only on uprighting a bottle (60 vs 65).\n- When someone disturbed contact mid-task, it scored 50 on gear assembly where the best baseline scored 15.\n- Removing the memory module and freezing its state dropped a four-task score from 70.5 to 37.25, showing the feedback loop carries much of the gain.\n\n## Why it matters\nFactory assembly, food prep and household chores all depend on touch. A robot that adjusts like a person when a part catches could fail less often and recover on its own. The released dataset, with failures included, could help others train sturdier touch-aware robots.\n\n## Caveats\nEverything ran on one arm with a two-finger gripper and 20 trials per task. After strict statistical correction, only three tasks show clearly significant gains. Several baselines were adapted from other hardware, which may handicap them. Planning takes 1.0 second for a 1.2-second chunk, leaving little timing slack. There is no limitations section in the paper.\n\n## Key terms\n- **Tactile sensor:** a fingertip pad that measures how it is pressed and deformed.\n- **World action model:** one model that predicts future observations and actions together.\n- **Action chunk:** a short batch of planned robot moves.\n- **Recurrent module:** a network that keeps a running summary of recent inputs.\n- **Recovery demonstration:** a recorded example of fixing a mistake mid-task."
     }
    ]
   },
@@ -231,25 +235,25 @@
    "color": "#fb7185",
    "papers": [
     {
-     "id": "2612.19038",
-     "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+     "id": "2612.01618",
+     "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
      "authors": [
-      "Dingkang Liang",
-      "Sifan Tu",
-      "Yilin Zhao",
-      "Luofei Tan",
-      "Xin Zhou",
-      "Xianjin Wu",
-      "Yiran Guan",
-      "Xiang Bai"
+      "Shaobin Zhuang",
+      "Zhipeng Huang",
+      "Canmiao Fu",
+      "Xiaoqiang Zhou",
+      "Hao Lu",
+      "Ying Zhang",
+      "Chen Li",
+      "Jing Lyu"
      ],
      "source": "Hugging Face Trending",
-     "upvotes": 72,
-     "tldr": "A 4B vision-language model that reads a photo and an instruction and directly outputs the referred object's 3D position, size and orientation, trained on a new 858K-image dataset.",
+     "upvotes": 58,
+     "tldr": "Tencent's 61B-parameter model reads and draws images directly as pixels, with no separate image compressors, and leads on several instruction-heavy generation benchmarks.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.19038",
-     "pdf_url": "https://arxiv.org/pdf/2612.19038",
-     "summary_md": "## In one sentence\nArcheOne-3D is an AI model that looks at an ordinary photo, reads an instruction like \"the mug left of the laptop,\" and returns that object's exact position, size and orientation in 3D space.\n\n## Background you need\nA multimodal large language model (MLLM) is a chatbot-style model that can read images as well as text. Most of them think in 2D: they can draw a box around an object in a picture, but not say how far away it is or which way it faces. Grounding means linking words in an instruction to the specific object they describe. A 3D bounding box is a box in real-world space, described by its center, its width, height and length, and its rotation.\n\n## The problem\nRobots, AR glasses and self-driving systems must act on objects in three dimensions. Specialist 3D detectors exist, but they usually handle fixed category lists, not free-form instructions. General chat models understand instructions but output flat 2D boxes, which then need extra tools to turn into 3D. That two-step pipeline is fragile, and it is a bottleneck for robots that take spoken commands.\n\n## The idea\nThink of a furniture mover who, from a single glance at a room photo, can tell you \"the blue armchair is about two meters away, faces the window, and is roughly one meter wide.\" ArcheOne-3D aims to give a chat-style model that same spatial sense. It writes the 3D answer directly instead of drawing a flat box and guessing depth afterward.\n\n## How it works\n1. **A small language model as the brain.** It starts from Qwen3.5-4B, a 4-billion-parameter vision-language model. Camera settings, such as the lens's field of view, are given to it as plain text.\n2. **Optional extra inputs.** If the user clicks a point or draws a 2D box, a SAM2.1 encoder turns that hint into tokens the model understands. If a depth map, a per-pixel distance image, is available, a separate depth encoder adds spatial tokens.\n3. **Answer as structured text.** The model writes a small JSON record with the object's 3D center, its dimensions, its orientation and its category.\n4. **One simple training recipe.** All seven task types are trained together with the normal next-word prediction loss, no special geometry losses. Depth is randomly hidden for half the examples so the model still works without it.\n5. **A big new dataset.** The team built 858,000 real-world images with 4.69 million 3D boxes across 13,500 categories, plus 8.5 million instruction-answer pairs, checked by an AI judge and rule-based filters.\n\n## Results\nOn the authors' seven-task test, scored by average precision (a standard 0-to-100 detection accuracy measure):\n- With depth, ArcheOne-3D scores 66.4, compared with 17.6 for the 9-billion-parameter RynnBrain model. Without depth it scores 27.3.\n- With depth, it beats the specialist detector WildDet3D, also given depth, by 29.6 points.\n- Without any task-specific tuning, it finds the right object in SUNRefer 62.4% of the time under a loose overlap test and 37.4% under a stricter one.\n- Used as the base for a robot policy, it raises success in the RoboTwin 2.0 simulator from 52.1% to 56.3%.\n\n## Why it matters\nHousehold robots and AR assistants need to understand \"grab the red cup behind the bowl\" in real space. A single compact model that reads instructions and outputs usable 3D positions simplifies that whole pipeline. The released dataset and code could also become a common training ground for spatially aware AI.\n\n## Caveats\nThe best numbers rely on a depth map, which many cameras do not provide; without depth, the model is much weaker and should not be read as beating every specialist. The dataset's instructions were checked by an AI judge, with no human quality rate reported. Robot tests were in clean simulated scenes, so real-world robustness is unproven. Speed and hardware needs are not reported.\n\n## Key terms\n- **Multimodal LLM:** a language model that can also take images as input.\n- **Grounding:** connecting a phrase like \"the left mug\" to the exact object it refers to.\n- **3D bounding box:** a box in real space giving an object's position, size and rotation.\n- **Depth map:** an image where each pixel stores how far away that point is.\n- **Average precision:** a standard score for how accurately a model finds and locates objects."
+     "abs_url": "https://arxiv.org/abs/2612.01618",
+     "pdf_url": "https://arxiv.org/pdf/2612.01618",
+     "summary_md": "## In one sentence\nWeGen2, from Tencent's WeChat Vision team, is a single 61-billion-parameter model that reads and draws images directly as pixels, so it can understand, generate and edit pictures without separate image compressors.\n\n## Background you need\n**Unified multimodal models** handle text and images in one system, both understanding pictures and creating them. Most use a **vision encoder** to turn images into tokens for understanding, and a separate **VAE** (a compressor that squeezes images into a small code) for generation. **Mixture-of-Experts** means only a few specialist sub-networks switch on for each token, keeping compute low. **Diffusion** or **flow matching** generates images by starting from noise and cleaning it step by step.\n\n## The problem\nDiffusion image models make beautiful pictures but stumble on complex instructions, like \"three red cups to the left of a blue bowl.\" Earlier unified models bolted generation onto a language-vision model, and the two jobs interfered. Even newer designs still see images through one compressor and draw them through another. That split means the model never truly works with one shared picture of the image, and each compressor loses detail.\n\n## The idea\nPicture an artist who critiques and paints on the same canvas, rather than reading a written description of a painting and then painting from a different sketch. WeGen2 drops both compressors and works on raw pixel patches for reading and drawing. It gives the drawing side more specialists, since drawing is the harder job.\n\n## How it works\n1. **No encoder.** Text uses the language model's normal word table. Clean and noisy images are cut into patches by small trainable layers.\n2. **Two branches, one conversation.** Clean images and text go to an understanding branch; noisy images go to a generation branch. Both attend to each other. The understanding branch starts from the Qwen3-VL language backbone, copied to the generation side.\n3. **Lopsided experts.** Each token activates a shared expert plus routed specialists: 8 for understanding, 24 for generation. Only 7 billion of the 61 billion parameters are active per generated token.\n4. **Smarter shortcuts.** Instead of fixed shortcut connections between layers, the model learns how much to reuse each earlier block's output.\n5. **Progressive training.** About 4.65 trillion tokens of data, first at 256 to 512 pixels on mixed tasks (captioning, question answering, video frames, editing), then up to 1,024 pixels focused on creation and multi-image composition.\n\n## Results\n- **Instruction-heavy generation.** On PRISM-Bench it scored 86.03 in English versus 79.90 for Qwen-Image, a 6-point gain.\n- **Combining references.** On MICo-Bench, which tests merging several reference images, it scored 54.22 versus 41.71 for UniCustom, though Google's Nano Banana 2 scored 67.42.\n- **Editing.** On GEdit it scored 8.07 in English, above Qwen-Image-Edit at 7.88 but below GPT Image 2 at 8.73.\n- **Not a clean sweep.** It trailed Qwen-Image on TIIF-Bench (84.45 vs 86.14) and GPT Image 2 on Qwen-Image-Bench (52.58 vs 65.23).\n\n## Why it matters\nRemoving compressors means fewer moving parts and less detail lost between \"seeing\" and \"drawing.\" If the approach scales, future creative tools could edit and compose images with one model that truly shares its understanding. Open weights are reported, which lets others test the design.\n\n## Caveats\nAblations were single runs, and baseline scores come from different evaluation setups. Training cost and speed were not measured. The authors say fine strokes, repeated patterns, strict composition and long editing sessions remain weak. Training data is proprietary and undescribed.\n\n## Key terms\n- **Pixel space:** working on raw image pixels instead of a compressed code.\n- **Vision encoder:** a network that turns an image into tokens a language model can read.\n- **VAE:** a compressor that shrinks images into a small code and back.\n- **Mixture-of-Experts:** a model where only a few specialist parts run for each token.\n- **Flow matching:** a way to generate images by gradually turning noise into a picture."
     }
    ]
   }
