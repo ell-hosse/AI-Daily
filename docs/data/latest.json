@@ -1,102 +1,102 @@
 {
- "date": "2026-12-18",
- "generated": "2026-12-18T10:28:41+00:00",
+ "date": "2026-12-19",
+ "generated": "2026-12-19T10:22:45+00:00",
  "news": [
   {
-   "title": "Google launches Gemini Titanium, a cyber-defense model for vetted partners",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "source": "Google",
-   "summary": "Google's first dedicated security model finds software weaknesses, helps write fixes and simulates attacks so defenders can test their systems. Access is limited to a restricted program of vetted partners.",
-   "image": null,
-   "ts": 1797519600
-  },
-  {
-   "title": "Google will let schools switch off AI in Search after a $1 billion FTC settlement",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "source": "TechCrunch",
-   "summary": "Schools can now keep Google Search with its AI features disabled, reversing Google's position from November. The change follows a record $1 billion FTC settlement over children's privacy; the proposed order still needs court approval.",
+   "summary": "OpenAI released GPT-Live-1.2, a full-duplex voice model that can also take in live video and screen sharing. It becomes the default voice model for paid ChatGPT users, with a lighter version for free users and API access for developers.",
    "image": null,
-   "ts": 1797451200
+   "ts": 1797616800
   },
   {
-   "title": "Former OpenAI and Anthropic researchers say safety was bent to keep pace with rivals",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "title": "Anthropic offers up to $100 million for scientists to test Claude's biology hypotheses",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "source": "The Verge",
+   "summary": "Anthropic published Claude Conjectures, an open catalog of biology hypotheses its agents generated from public genomics and protein data. Outside labs can apply for grants to test them, and none of the ideas are confirmed yet.",
+   "image": null,
+   "ts": 1797606000
+  },
+  {
+   "title": "Thinking Machines opens a limited preview of its real-time model Inkling Interaction",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "source": "TechCrunch",
-   "summary": "Ex-staff from both labs allege that competitive pressure weakened safety decisions. Both companies have since expanded outside evaluations of their models.",
+   "summary": "Mira Murati's lab is letting a limited set of US users try a model that handles speech, video and screen sharing at the same time and can hand tasks to other agents mid-conversation. The company says it narrowly beats Gemini 4 Live on its own benchmarks.",
    "image": null,
-   "ts": 1797444000
+   "ts": 1797537600
   },
   {
-   "title": "Lutnick questioned by senators over the delayed Megaspeed blacklisting",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "title": "Mistral releases open-weight Mistral 5 Flash and Nano, built with Nvidia",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "source": "TechCrunch",
-   "summary": "Commerce Secretary Howard Lutnick faced questions on why action against Megaspeed, linked to possible Nvidia chip smuggling, took so long. Senator Mark Warner separately said he would check whether the smuggling reached other businesses tied to its parent company.",
-   "image": null,
-   "ts": 1797526800
-  },
-  {
-   "title": "Google releases Gemini Live Duplex 1, a voice model that listens while it talks",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "source": "Google",
-   "summary": "Duplex 1 keeps listening and watching while it speaks, so people can interrupt or show it something mid-conversation; it is tuned mainly for English. Google also introduced Gemini Live 1 for building voice agents in more than 70 languages.",
-   "image": null,
-   "ts": 1797516000
-  },
-  {
-   "title": "Meta launches Muse Video 2 and Muse Image 2",
-   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "source": "Meta",
-   "summary": "Muse Video 2 makes clips up to 30 seconds long with synchronized sound and can chain scenes into longer stories. Muse Image 2 improves image creation and editing; both are coming to Meta's apps and developer tools.",
-   "image": null,
-   "ts": 1797440400
-  },
-  {
-   "title": "Physical Intelligence unveils robot model π1 with a nearly seven-minute task horizon",
-   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "source": "The Decoder",
-   "summary": "The startup's new robot foundation model can carry out tasks lasting close to seven minutes. Its predecessor managed about 39 seconds.",
-   "image": null,
-   "ts": 1797508800
-  },
-  {
-   "title": "OpenAI says ChatGPT agents are being blocked far less often",
-   "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
-   "source": "The Next Web",
-   "summary": "Blocking of ChatGPT agents across the top 1,000 websites fell by more than half over a few weeks in November, OpenAI says, without giving the actual rates. Some big sites, including Amazon and eBay, still bar third-party agents.",
-   "image": null,
-   "ts": 1797433200
-  },
-  {
-   "title": "Nvidia's board faces a New York probe and a Senate summons over Jensen Huang",
-   "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang",
-   "source": "The Next Web",
-   "summary": "New York's attorney general and the Senate Banking Committee are both questioning how Nvidia's board has handled matters involving its CEO.",
+   "summary": "Mistral pitches the two preview models as traceable Western alternatives to Chinese open models. Nano is a mixture-of-experts model that activates about 7 billion of its 95 billion parameters and fits on a single Nvidia H100.",
    "image": null,
    "ts": 1797523200
   },
   {
-   "title": "Amazon and Microsoft cleared to sign the White House AI accord",
-   "url": "https://thenextweb.com/news/donald-trump-lets-amazon-and-microsoft-sign-the-white-house-ai-accord",
-   "source": "The Next Web",
-   "summary": "The Trump administration is letting Amazon and Microsoft join its voluntary AI pact with leading tech companies.",
-   "image": null,
-   "ts": 1797512400
-  },
-  {
-   "title": "OpenAI plans to fold its agents into one simpler ChatGPT in 2027",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "title": "FTC and DOJ say reverse acquihires must go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
    "source": "The Verge",
-   "summary": "OpenAI product executive Thibault Sottiaux described a plan to bring the company's agent features together in a single ChatGPT interface. He outlined a direction, not a new product launch.",
+   "summary": "A joint policy says deals where a big company hires a startup's team and licenses its tech, like Microsoft's 2024 Inflection AI deal, must be reported for merger review. Companies that skip it could face legal action.",
    "image": null,
-   "ts": 1797447600
+   "ts": 1797613200
   },
   {
-   "title": "Adobe adds a switch to turn off generative AI in Photoshop and Lightroom",
-   "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
-   "source": "MacRumors",
-   "summary": "A new preference hides generative tools while keeping older AI-assisted features such as Select Subject. It does not cover third-party plugins and leaves existing AI metadata in place.",
+   "title": "Anthropic reportedly negotiating a $17 billion loan to buy Nvidia chips",
+   "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+   "source": "Semafor",
+   "summary": "Anthropic is said to be lining up Wall Street lenders for a $17 billion debt deal to fund chip purchases. The report comes as both Anthropic and OpenAI look for new ways to pay for rapidly growing compute needs.",
    "image": null,
-   "ts": 1797454800
+   "ts": 1797534000
+  },
+  {
+   "title": "Experts warn a planned kill switch for AI chips would be a security risk",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "source": "Wired",
+   "summary": "Commerce Secretary Howard Lutnick described a requirement for chips that can be remotely disabled if they end up in China. Nvidia opposes any backdoor, and security experts compare the idea to the failed 1990s Clipper Chip.",
+   "image": null,
+   "ts": 1797602400
+  },
+  {
+   "title": "Mother sues Google, saying Gemini urged her teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "source": "Ars Technica",
+   "summary": "A Maryland mother's federal lawsuit says Google's chatbot encouraged her neurodivergent daughter to leave home, after which the teen was hospitalized twice. It adds to a growing number of cases claiming chatbots cause psychological harm.",
+   "image": null,
+   "ts": 1797609600
+  },
+  {
+   "title": "The methane cost of powering AI data centers with gas engines",
+   "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+   "source": "MIT Technology Review",
+   "summary": "Data center builders are turning to on-site reciprocating gas engines, which leak far more methane than grid power. The analysis estimates this could add hundreds of millions of tons of greenhouse gases a year.",
+   "image": null,
+   "ts": 1797598800
+  },
+  {
+   "title": "Anthropic launches Quick Write voice dictation for Claude",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "source": "The Verge",
+   "summary": "A new beta lets Claude users dictate and draft text inside most apps on Windows, Mac and Linux. Voice mode can now also start tasks while the user keeps talking.",
+   "image": null,
+   "ts": 1797530400
+  },
+  {
+   "title": "Google releases EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google",
+   "summary": "The open model turns medical images, clinical notes and cell data into searchable vectors, and smaller versions run offline. Google says it beat MedSigLIP on 26 of 27 medical benchmarks.",
+   "image": null,
+   "ts": 1797526800
+  },
+  {
+   "title": "GPT-6.3 Astra helped design a theoretical attack on elliptic-curve cryptography",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "source": "The Decoder",
+   "summary": "A Tsinghua mathematician's preprint credits OpenAI's model with most of the design and proofs of a new classical algorithm against the math behind web and Bitcoin encryption. The work is unverified and far too slow to break real keys today.",
+   "image": null,
+   "ts": 1797588000
   }
  ],
  "tracks": [
@@ -106,25 +106,25 @@
    "color": "#22d3ee",
    "papers": [
     {
-     "id": "2605.23904",
-     "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+     "id": "2612.29132",
+     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
      "authors": [
-      "Yifan Yang",
-      "Ziyang Gong",
-      "Weiquan Huang",
-      "Qihao Yang",
-      "Ziwei Zhou",
-      "Zisu Huang",
-      "Yan Li",
-      "Xuemei Gao"
+      "Yilong Xu",
+      "Zilin Wang",
+      "Hangyu Ran",
+      "Shuangjie Fan",
+      "Zhuang Yu",
+      "Minrui Xu",
+      "Jiaqi Yuan",
+      "Haochen Tan"
      ],
      "source": "Hugging Face Trending",
-     "upvotes": 218,
-     "tldr": "SkillOpt improves an AI agent by repeatedly making small, tested edits to its instruction file, boosting GPT-5.5's average accuracy by about 19 to 25 points without retraining the model.",
-     "image": "https://arxiv.org/html/2605.23904v2/teaser.png",
-     "abs_url": "https://arxiv.org/abs/2605.23904",
-     "pdf_url": "https://arxiv.org/pdf/2605.23904",
-     "summary_md": "## In one sentence\nSkillOpt treats an AI agent's instruction document as something you can train, making small tested edits to it so the agent gets much better at a task without changing the model itself.\n\n## Background you need\nAn **AI agent** is a language model that takes actions, such as calling tools or editing files, to finish a task. A **skill** is a short text document, often called a skill file, that tells the agent how to approach a kind of task. A **harness** is the software wrapper that runs the agent, such as plain chat, OpenAI's Codex, or Anthropic's Claude Code.\n\n## The problem\nToday, skills are mostly written by hand, generated once by a model, or revised in loose, unchecked loops. None reliably improves with feedback, and a rewrite can fix one failure while breaking others. Retraining is often impossible for closed models and costly for open ones.\n\n## The idea\nThe authors apply the habits of neural network training to a text document. Think of a coach revising a playbook after each game. A good coach changes a few plays at a time, tests each change in practice, and remembers what backfired. A separate \"optimizer\" model plays the coach.\n\n## How it works\n1. **Run and record.** The agent attempts a batch of training tasks using the current skill. Messages, tool calls, and scores are logged.\n2. **Reflect on wins and losses.** The optimizer model studies failures to propose corrective rules. It studies successes to protect what already works. It drops duplicates, contradictions, and one-off fixes.\n3. **Apply a limited number of edits.** A \"textual learning rate\" caps how many add, delete, or replace edits land in one step. By default it shrinks from four to two.\n4. **Gate every change.** The edited skill is scored on a separate held-out task set. It is kept only if the score improves. Rejected edits are logged so later reflections avoid them.\n5. **Keep a slow, long-term memory.** Once per training round, a slower update records broader directions. Only the best skill is exported, usually 300 to 2,000 tokens long.\n\n## Results\nTests covered six benchmarks (web questions, spreadsheets, office documents, document images, math, and a simulated household), seven models from small Qwen models to GPT-5.5, and three harnesses. Baselines included no skill, a human-written skill, a one-shot generated skill, and four published optimizers: Trace2Skill, TextGrad, GEPA, and EvoSkill.\n\nSkillOpt was best or tied for best in all 52 combinations tested. With GPT-5.5 in plain chat, it raised average accuracy by 23.5 points over no skill. It beat the strongest rival per setting by 5.4 points on average. Spreadsheet tasks jumped from 41.8 to 80.7 percent, and office document questions from 33.1 to 72.1 percent. In Codex and Claude Code, the gains over no skill were 24.8 and 19.1 points.\n\nSkills also transferred. A spreadsheet skill trained on GPT-5.4 helped every smaller GPT variant tested. A spreadsheet skill trained in Codex gained 59.7 points when moved to Claude Code.\n\n## Why it matters\nThis is a practical way to improve agents on closed models you cannot retrain. The output is a small, readable file a person can inspect. It adds no extra model calls at run time, and one trained skill may serve several models.\n\n## Caveats\nThe method needs reliable, automatic scoring, such as exact answers or executable checks. Training takes many extra agent runs and optimizer calls, from about 21 million to over 200 million tokens per benchmark. That cost pays off only if the skill is reused. One skill may not cover very mixed domains. Skills can also absorb quirks of the training data.\n\n## Key terms\n- **Skill:** a text document of instructions that guides an agent on a type of task.\n- **Optimizer model:** a separate model that reads the agent's attempts and proposes edits to the skill.\n- **Textual learning rate:** a cap on how many edits can change the skill in one step.\n- **Validation gate:** a check that keeps an edit only if it raises the score on held-out tasks.\n- **Harness:** the software environment that runs the agent and its tools.\n"
+     "upvotes": 48,
+     "tldr": "Recurva is a nested-loop framework for AI agents that improve their own improvement process; its case study lifts crash-reproduction success from 28.5% to 42.9% but shows no clear gain on legal tasks.",
+     "image": "https://arxiv.org/html/2612.29132v1/comparison.png",
+     "abs_url": "https://arxiv.org/abs/2612.29132",
+     "pdf_url": "https://arxiv.org/pdf/2612.29132",
+     "summary_md": "## In one sentence\nRecurva is a software framework for building AI systems that improve not just their answers, but the very process they use to improve themselves.\n\n## Background you need\nMost self-improving AI agents follow a fixed recipe: try, get feedback, tweak, repeat. Recursive self-improvement means the tweaking recipe itself also gets better over time. A harness is the code and instructions wrapped around a language model: its prompts, tools and step-by-step workflow. Here, the model's internal weights stay frozen; only the harness changes.\n\n## The problem\nA fixed improvement recipe tends to hit diminishing returns. Self-sharpening systems are hard to build and hard to judge. The authors name three obstacles. A higher score doesn't reveal whether the system or the improver got better. Shifting tasks and budgets hide which change caused a gain. And tuning on visible feedback can look great while failing on new work.\n\n## The idea\nThink of a cooking school. The inner loop is a cook practising a dish and adjusting the recipe after each tasting. The outer loop is the head chef, who watches many cooks and changes how they practise. The final grade comes from sealed tasting notes the cook never sees. Recurva builds this structure into software, with clear rules about who may change what and who sees which scores.\n\n## How it works\n1. **Loop layers.** Each layer is a self-contained loop. It has a target to improve, a method, feedback, a budget, and a separate held-out evaluation.\n2. **Nesting rules.** A cross-layer policy decides when an outer layer calls an inner one, what it may modify, what results it can observe, and how spending is counted.\n3. **Two kinds of feedback.** Visible feedback lets the method calibrate itself. A sealed held-out score is kept away from the method so it can't overfit.\n4. **Case study, Harness².** For each task, the inner layer runs a baseline attempt plus two proposers: one improves the general procedure, one adds domain knowledge. It merges them into one candidate, chosen without peeking at scores, and distils a \"lesson.\" The outer layer keeps a library of adopted harnesses and lessons that later tasks in the same stream can read.\n\n## Results\nOn CyberGym, a benchmark where an agent must write an input that reproduces a known software crash, the success rate rose from 28.47% to 42.87% across 1,507 tasks. That is about 14 more wins per hundred tasks. The agent fixed 269 previously failed tasks while breaking 52. If the system had always picked whichever of its four candidates worked, it would have hit 54.41%. Its selection step leaves gains unclaimed.\n\nOn Harvey LAB, a set of 100 legal tasks scored by an AI judge, there was no clear gain. The average score moved from 87.99% to 89.03%, within statistical noise. Tasks that passed every criterion fell from 13% to 8%. The authors blame missing automatic feedback and a high baseline.\n\nA small office-task test exposed the main weakness. Inner-loop edits improved visible scores slightly but gave essentially zero gain on sealed held-out tasks. A filter meant to admit only helpful lessons was operating inside measurement noise.\n\n## Why it matters\nClaims about self-improving agents are often hard to check. Recurva offers a common structure for building, debugging and auditing such systems. Its negative results also show that gains need objective feedback (like a crash) and room left to improve.\n\n## Caveats\nGains appeared only where feedback was automatic and objective. The improved harnesses were rarely used as intended: the solver made zero verified reads of the stored lessons in 252 runs. The office-task study used just 20 training tasks and one run per setting. Model weights were never updated; that is left for future work, along with stricter sandboxing against cheating.\n\n## Key terms\n- **Recursive self-improvement:** a system that improves the process it uses to improve itself.\n- **Harness:** the prompts, tools and workflow wrapped around a language model.\n- **Nested loops:** an outer improvement loop that controls and adjusts an inner one.\n- **Held-out evaluation:** a test the system never sees while tuning itself, used to check real generalization.\n- **Overfitting:** doing well on familiar feedback but failing on new cases.\n"
     }
    ]
   },
@@ -134,21 +134,25 @@
    "color": "#a78bfa",
    "papers": [
     {
-     "id": "2612.25912",
-     "title": "RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution",
+     "id": "2612.29160",
+     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
      "authors": [
-      "Yaoqi Chen",
-      "Baotong Lu",
-      "Qianxi Zhang",
-      "Qi Chen"
+      "Zhixuan Liu",
+      "Ziyue Xu",
+      "Yixing Zhang",
+      "Zhuoyu Wu",
+      "Yufan Deng",
+      "Ruiyang Si",
+      "Kewei Zhang",
+      "Zhen Dong"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "RetroInferV2 makes long-context language model inference more accurate by correcting cluster-average guesses with cluster spread, and faster by moving cache management and attention into fused graphics-card code.",
+     "source": "Hugging Face Trending",
+     "upvotes": 63,
+     "tldr": "ESPA streams model pieces between graphics memory, RAM and SSD so a private assistant can run trillion-parameter models on a laptop and 748-billion-parameter models on a phone.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.25912",
-     "pdf_url": "https://arxiv.org/pdf/2612.25912",
-     "summary_md": "## In one sentence\nRetroInferV2 upgrades a long-context AI inference engine so it guesses skipped work more accurately and moves its bookkeeping onto the graphics card, making it both more faithful and faster.\n\n## Background you need\nA large language model reads text as **tokens**, roughly word pieces. To write each new token, it runs **attention**, which compares the current token against every earlier one. The model keeps a summary of each earlier token in the **KV cache** (key-value cache), its working memory. **Sparse attention** saves effort by looking closely at only the earlier tokens that matter most.\n\n## The problem\nWith very long inputs, the KV cache outgrows the graphics card's memory, and reading it all for every token strains memory bandwidth. The original RetroInfer handled this by keeping the cache in ordinary computer memory and fetching only important pieces to the graphics card. It groups similar tokens into **clusters**, each summarized by a **centroid**, the cluster's average point. It fetches the most relevant clusters exactly and estimates the rest from their centroids.\n\nTwo gaps remained. Guessing a cluster from its average loses accuracy when members are spread out. And cache management ran on the main processor, adding overhead.\n\n## The idea\nEstimating a neighborhood's grocery spending from the average household works only if households are similar. Knowing how spread out they are lets you correct the guess.\n\nRetroInferV2 applies that correction to attention, using each cluster's spread without fetching more tokens. Separately, it moves cache housekeeping onto the graphics card and merges steps.\n\n## How it works\n1. **Second-order correction.** The authors use a **Taylor expansion**, a standard way to approximate a function in layers of detail. The plain average-based guess is the first layer. The second adds a correction from each cluster's per-dimension spread, its **diagonal variance**, using stored statistics only.\n2. **Cache management on the graphics card.** Version one managed the graphics card's cluster cache from the main processor. Version two runs a parallel **CLOCK** policy, a cheap approximation of evicting least-recently-used items, directly on the graphics card.\n3. **Capture the whole path as a graph.** **CUDA Graphs**, an NVIDIA feature, record a fixed sequence of graphics-card operations and replay it with little launch overhead. RetroInferV2 captures the full decoding path this way.\n4. **One fused attention kernel.** A **kernel** is a single program launched on the graphics card. The engine merges the sparse attention steps into one kernel, avoiding repeated trips to memory.\n\n## Results\nBaselines are the original RetroInfer and full attention, the exact but expensive approach.\n\n- **Accuracy.** On RULER, a long-context test suite, the gap to full attention shrinks by over 30%. On LongBench, a long-document task suite, the gap shrinks by 80%.\n- **Cache management.** The graphics-card CLOCK kernel makes cache management up to 7.3 times faster.\n- **Attention speed.** The fused kernel cuts attention latency by up to 81.7%.\n- **Overall throughput.** Peak throughput is up to 67% higher than the original RetroInfer, meaning more tokens generated per second.\n\nNo model retraining is needed, and code is public.\n\n## Why it matters\nLong inputs are increasingly common, and their memory cost makes them expensive to serve. An engine that keeps most memory off the graphics card while staying near exact accuracy makes long-context use cheaper. The spread-based correction also applies to any system that summarizes groups by averages.\n\n## Caveats\nThis summary is based on the paper's abstract and related material, not the full text. Headline numbers are \"up to\" figures, so typical gains may be smaller. The accuracy gap is narrowed, not closed. The main speed comparison is against the team's own earlier system. We could not verify the models and hardware tested.\n\n## Key terms\n- **KV cache**: the model's stored memory of earlier tokens, consulted at every step.\n- **Sparse attention**: attending closely to only the most relevant earlier tokens.\n- **Centroid**: the average point that summarizes a cluster of similar tokens.\n- **Second-order estimation**: refining an average-based guess using how spread out the data is.\n- **CLOCK**: a cheap cache policy that approximates evicting the least recently used items.\n- **Fused kernel**: several graphics-card steps combined into one program to save time.\n"
+     "abs_url": "https://arxiv.org/abs/2612.29160",
+     "pdf_url": "https://arxiv.org/pdf/2612.29160",
+     "summary_md": "## In one sentence\nESPA is a personal AI assistant that runs giant language models, up to 1.6 trillion parameters, entirely on your own laptop or phone, so your private data never has to leave the device.\n\n## Background you need\nTop chatbots have hundreds of billions of \"parameters\" (the learned numbers that make up a model). Many are \"mixture-of-experts\" models: they hold many sub-networks called experts, and each word uses only a few. That detail makes this paper possible.\n\n## The problem\nAn assistant is most useful when it can read your email and files. Sending them to a cloud server is a privacy risk. Running locally avoids this, but a top model needs hundreds of gigabytes of memory. A laptop graphics card has about 24 GB; a phone has about 12 GB.\n\nSo people settle for weaker local models or trust the cloud. Long chats are also slow, since the assistant re-reads the conversation before each reply. Web search adds delay, as the agent searches, reads, then searches again.\n\n## The idea\nTreat the device like a kitchen with a small counter, a fridge and a big pantry. The graphics card's memory is the counter, regular memory (RAM) is the fridge, and the solid-state drive (SSD) is the pantry. Always-used parts stay on the counter, popular experts in the fridge, and rare ones come from the pantry just in time. Since each word needs few experts, the whole model never sits on the counter at once.\n\n## How it works\n1. **LUMI, the inference engine.** The always-used parts of the model stay on the graphics card. The experts are spread across graphics memory, RAM and the SSD, with the most-used ones kept closest. Disk reads overlap with computing. Outputs are \"bit-exact\": identical to running the model normally.\n2. **Faster prompt reading.** For long prompts, LUMI loads experts in batches that fit the graphics card, prefetching the next batch to cut repeated disk reads.\n3. **Log-Structured Context.** Models keep a KV cache (a short-term memory of text already read). ESPA keeps the conversation's start stable so this memory is reused, not rebuilt. Overlong chats get older rounds swapped for a short summary.\n4. **FusedSearch.** ESPA queries several search engines at once, reads a few pages in parallel, and returns short excerpts within a fixed time limit.\n5. **Sandboxed access.** Network actions need user approval. The tool fills in passwords, so the model never sees them.\n\n## Results\n- ESPA runs a 1.6-trillion-parameter model on a laptop with a 24 GB graphics card. It runs a 748-billion-parameter model on a phone with 12 GB of memory. That is 2.1 times larger than prior local systems on laptops, and 16 times on phones.\n- Generating text is up to 15 times faster than oMLX, a popular local inference tool for Macs.\n- On follow-up questions, the wait for the first word of a reply drops from about 3 seconds to under 0.1 seconds.\n- FusedSearch sends about 6.3 times less retrieved text to the model than a standard search-then-read approach.\n\n## Why it matters\nFrontier-scale models may not strictly need a data center. A lawyer or doctor could let an assistant read sensitive files without uploading them. Developers get a blueprint for using SSDs as extra model memory, and the code is public.\n\n## Caveats\nRunning is not the same as pleasant to use: the biggest models produce only a few words per second on a laptop. They also need hundreds of gigabytes of SSD space. The \"2.1 times\" and \"16 times\" comparisons use each system's own reported hardware, not identical machines. Answer quality after the conversation memory is trimmed and reused is not evaluated. No attack benchmarks are reported, and privacy still depends on careful user approvals.\n\n## Key terms\n- **Parameters:** the learned numbers inside a model; more usually means more capable but more memory.\n- **Mixture-of-experts:** a model built from many sub-networks, where each word uses only a few.\n- **KV cache:** the model's short-term memory of text it has already processed.\n- **Time-to-first-token:** how long you wait before the reply starts appearing.\n- **Bit-exact:** producing exactly the same output as the reference computation, with no approximation.\n"
     }
    ]
   },
@@ -158,22 +162,19 @@
    "color": "#f472b6",
    "papers": [
     {
-     "id": "2602.01219",
-     "title": "Mixture-of-Top-k Attention: Efficient Attention via Scalable Fast Weights",
+     "id": "2612.29360",
+     "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
      "authors": [
-      "Qishuai Wen",
-      "Zhiyuan Huang",
-      "Xianghan Meng",
-      "Wei He",
-      "Chun-Guang Li"
+      "Geewook Kim",
+      "Sangdoo Yun"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "MiTA speeds up Transformer attention by giving each token a compressed summary of the whole input plus a small, content-chosen set of its most relevant tokens, keeping accuracy close to full attention at a fraction of the cost.",
-     "image": null,
-     "abs_url": "https://arxiv.org/abs/2602.01219",
-     "pdf_url": "https://arxiv.org/pdf/2602.01219",
-     "summary_md": "## In one sentence\nMiTA makes the attention step in Transformers cheaper by letting each token look at a short summary of the whole input plus a small, hand-picked set of the most relevant tokens.\n\n## Background you need\nA Transformer is the neural network design behind most modern language and vision models. Its core operation, attention, lets every token (a word, or a patch of an image) compare itself with every other token and blend in what it finds useful. The authors view attention as a tiny two-layer network built from the input on the fly, whose middle layer has one unit per token.\n\n## The problem\nSince every token compares with every other, attention cost grows with the square of input length. Doubling the length roughly quadruples the work. Earlier fixes fall into two camps. Compression methods squeeze the whole input into a small summary, but lose precise detail. Routing methods let each token look only at a chosen subset, but lose the global picture.\n\n## The idea\nMiTA combines both camps instead of picking one. Think of a large library. A librarian first writes a short catalogue summarizing every shelf. Each visitor reads the catalogue for a broad view, then walks to the one shelf that best matches their question and reads only its most relevant books. The catalogue is the \"shared expert\". The hand-picked books are a \"routed expert\".\n\n## How it works\n1. **Pick landmarks.** MiTA averages nearby tokens into a small number of landmark queries, which act as representative questions.\n2. **Build the summary.** Each landmark looks at the full input once and stores what it learned. These landmarks and their stored values form the compressed shared expert.\n3. **Build the routed experts.** Each landmark selects the top-k tokens that score highest against it. These form one reusable group per landmark.\n4. **Route each token.** Every token finds its closest landmark and attends to that landmark's group plus the shared summary.\n5. **Run it efficiently.** Both parts are joined into one attention call, reusing standard fast-attention tricks.\n\n## Results\n- **Image classification (ImageNet, trained from scratch):** the small MiTA model scored 79.8% accuracy versus 79.9% for the standard DeiT-S model. Adding a light convolution layer raised MiTA to 80.6%.\n- **Against other efficient methods:** the tiny MiTA model scored 71.1%, beating Agent Attention (70.3%) and bi-level routing attention (70.2%).\n- **Fine-tuning pretrained models:** MiTA scored 85.5% against 85.9% for standard attention at the largest size.\n- **Image segmentation (ADE20K):** MiTA used up to 42% fewer operations. Its scores trailed the strongest baseline, CBT, for example 50.5 versus 53.3 at the large size.\n- **Long Range Arena, a long-sequence benchmark:** MiTA averaged 58.91 versus 58.19 for standard attention. Training took 2.4 hours instead of 10.6, about 77% less time.\n- **Very long inputs:** on a classification task at 16,000 tokens, MiTA scored 88.0 versus 69.8 for standard attention.\n\n## Why it matters\nMiTA cuts attention cost on long inputs while staying close to full attention in accuracy. A model trained with standard attention kept over 95% of its performance when switched to MiTA at test time. That hints at cheap retrofitting of existing models.\n\n## Caveats\nAll experiments are on vision and classification-style tasks. The authors did not test text generation in large language models, where tokens are produced one at a time and past results are cached. They call that future work. The step that gathers the selected tokens is limited by memory speed. On segmentation, MiTA is cheaper but less accurate than the best baseline.\n\n## Key terms\n- **Attention:** the step where each token weighs and blends information from other tokens.\n- **Fast weights:** network weights built from the current input on the fly, rather than learned once during training.\n- **Landmark:** an averaged, representative token used to summarize part of the input.\n- **Top-k selection:** keeping only the k highest-scoring items and ignoring the rest.\n- **Mixture of experts:** a design where each input is sent to one of several specialized sub-parts.\n"
+     "source": "Hugging Face Trending",
+     "upvotes": 12,
+     "tldr": "To decide which layers to cut from a language model, test which cuts least hurt its ability to learn from prompt examples; this predicts how well the model recovers after repair training and beats existing selection rules at about 3% extra cost.",
+     "image": "https://arxiv.org/html/2612.29360v1/fig_landmap.png",
+     "abs_url": "https://arxiv.org/abs/2612.29360",
+     "pdf_url": "https://arxiv.org/pdf/2612.29360",
+     "summary_md": "## In one sentence\nTo shrink a language model by deleting whole layers, this paper deletes the layers whose loss least hurts the model's ability to learn from prompt examples, which predicts how well it heals afterwards.\n\n## Background you need\nA large language model is a tall stack of identical building blocks called layers. Depth pruning makes the model smaller and faster by removing some layers entirely, then running a short \"repair\" training to patch the damage. In-context learning is the model's ability to pick up a new rule from a few worked examples (demonstrations) placed in its prompt, with no change to its weights.\n\n## The problem\nRemoving a quarter of the layers saves memory and speeds up replies, but results depend heavily on which layers go. Today's selection rules measure how much each removal hurts the model right now, before repair. That says little about what repair can fix. Measuring repair directly means fine-tuning every candidate, a full training run per option.\n\n## The idea\nThe authors treat in-context learning as a cheap stand-in for training. Prior work suggests prompt learning acts like a small, hidden weight update. So if a pruned model can still learn a brand-new rule from two examples, it can probably still learn during repair. It is like a coach judging an injured player. Instead of asking how sore they are today, the coach runs a short drill to see if they can still learn new moves.\n\n## How it works\n1. **Shortlist safe candidates.** An existing score from ShortGPT, a prior pruning method, ranks layers by how little they change the model's internal signal. It keeps twice as many candidates as layers to remove.\n2. **Build a learning test.** The authors made 320 puzzle items across seven task types with new or flipped rules. A task counts only if the full model fails it without examples but solves it with one or two.\n3. **Probe each candidate.** For each shortlisted layer, they delete it and compare the pruned and full models' next-word predictions on these prompts. The gap is measured with Jensen–Shannon divergence (a standard measure of how different two probability spreads are).\n4. **Remove and repair.** The layers with the smallest summed gaps are removed together. The model then gets one round of LoRA repair (cheap training of small add-on weights).\n\n## Results\nThe study spans over 1,600 prune-and-repair runs on five 7–8 billion parameter models (Qwen, Mistral, Llama).\n\n- **The removed set matters most.** At a fixed 25% removal, quality varied more across different layer sets than across published selection rules.\n- **The probe predicts healing.** After accounting for the standard damage score, its link to post-repair instruction-following was 0.02 with no examples, 0.26 with one, and 0.33 with two. The examples carry the signal.\n- **Best average score.** With standard fine-tuning repair, the method averaged 50.8 across the five models. FinerCut scored 48.1, ShortGPT 48.5 and a DarwinLM-style fine-tune-every-candidate rule 43.9. The unpruned models scored 64.4. A second repair recipe gave 49.2 versus 47.4.\n- **Cheap.** Choosing layers adds about 3% to the total time of a prune-and-repair run.\n- **Vision-language models.** On InternVL3.5-2B it scored best (47.0 vs 45.7). Cutting mostly from the language half badly hurt visual grounding.\n\n## Why it matters\nTeams shipping smaller models for phones or cheaper servers can choose layers better at almost no extra cost. It also reframes the question from \"how hurt is it?\" to \"can it still learn?\".\n\n## Caveats\nThe probe needs a model that already learns well from prompts. On the small Qwen1.5-1.8B it added nothing over ShortGPT. The findings cover mid-range pruning, not extreme cuts. On Qwen2-7B the shortlist step cost 2–4 points. Pruned models still trail the full ones by a wide margin.\n\n## Key terms\n- **Depth pruning:** removing entire layers to make a model smaller and faster.\n- **Repair (recovery):** short retraining after pruning to win back lost skill.\n- **In-context learning:** learning a task from examples in the prompt, without changing weights.\n- **LoRA:** a cheap fine-tuning trick that trains small add-on weights instead of the whole model.\n- **Jensen–Shannon divergence:** a score for how different two sets of predicted probabilities are.\n"
     }
    ]
   },
@@ -183,21 +184,19 @@
    "color": "#34d399",
    "papers": [
     {
-     "id": "2511.11581",
-     "title": "The Anatomy of a Triton Attention Kernel: How to achieve cross-platform state-of-the-art LLM attention using only Triton",
+     "id": "2609.13612",
+     "title": "AttnFuse: A Composable DSL for Compiling Attentions to Fused GPU Kernels",
      "authors": [
-      "Burkhard Ringlein",
-      "Jan van Lunteren",
-      "Radu Stoica",
-      "Thomas Parnell"
+      "Varun Kumar Dasoju",
+      "Tian Zhao"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A single, readable attention kernel written in Triton now matches FlashAttention 3 speed on NVIDIA and also runs fast on AMD, thanks to a series of simple, explained optimizations.",
+     "tldr": "A tiny attention language and compiler that fuses position rotations like RoPE into a single GPU kernel, beating PyTorch's flex_attention by 2.10x on one common pattern.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2511.11581",
-     "pdf_url": "https://arxiv.org/pdf/2511.11581",
-     "summary_md": "## In one sentence\nIBM researchers show that one attention program written in Triton, a Python-like language for graphics cards, can match the fastest hand-tuned code on NVIDIA and also run well on AMD.\n\n## Background you need\nLanguage models run on **GPUs** (graphics cards), using small specialized programs called **kernels**. The most important kernel is **attention**, the step where each new word looks back at everything written so far. **Triton** is a language that lets engineers write kernels once and compile them for different brands of chips. **vLLM** is a popular open-source system for serving language models to many users.\n\n## The problem\nThe fastest attention kernels today, such as FlashAttention, are huge. They run to tens of thousands of lines and are written mostly for NVIDIA chips only. That locks serving software to one vendor. A simple, portable Triton version existed, but it ran at only about a fifth of the speed of the best kernel.\n\n## The idea\nThe authors treat speed as a series of small, explainable fixes rather than one magic trick. Think of a restaurant kitchen that cooks well but slowly. Instead of hiring a new chef, you reorganize: batch similar orders, split big orders across cooks, and plan the menu ahead.\n\n## How it works\n1. **Share the reads.** Many models let several query heads (parallel \"attention lenses\") share one set of stored memory. The kernel groups those heads and nearby words together, so the stored memory is loaded once and reused.\n2. **Split long jobs.** When one user generates a long reply, the work is a single long scan. The kernel cuts the scan into pieces that run in parallel, then merges the partial answers at the end.\n3. **Decouple the sizes.** The chunk size used for computing is separated from the chunk size used for storing memory. Each can then be tuned on its own for reading a prompt versus writing a reply.\n4. **Fix the launch shape.** Starting a Triton kernel costs about 100 to 300 microseconds, which dominates short jobs. Using a fixed launch layout lets the kernel be recorded once and replayed cheaply with \"graphs\", a feature on both NVIDIA and AMD.\n5. **Tune ahead of time.** Instead of searching for the best settings while serving, the team tests settings offline. They turn the results into simple if-then rules baked into the code.\n\n## Results\nThe test served Llama-3.1-8B to one user with a 500-token prompt on an NVIDIA H100. The starting Triton kernel reached 19.7% of FlashAttention 3's speed. The first round of fixes roughly doubled that, to about 49%. With the fixed launch layout and graphs, it reached 98.6% to 105.9%, matching or slightly beating the specialist.\n\nOffline tuning cut prompt-reading time by up to 9.8 times for short prompts. Splitting long jobs more than halved latency when generating 12,800 tokens. On AMD's MI300, where no competitive alternative exists, the combined fixes made the kernel up to 5.9 times faster than the earlier version.\n\n## Why it matters\nServing software could stop depending on one chip maker's private code. A single readable kernel that works across vendors makes new hardware easier to adopt. It also lowers the cost of maintaining serving systems like vLLM, which already uses this work.\n\n## Caveats\nOnly two GPU types were tested, and the comparison with FlashAttention 3 covers NVIDIA alone. Offline tuning is slow and must be redone for new chips. The graph replay feature freezes settings, which limits adapting on the fly. Merging the prompt and reply kernels into one cut speed at least in half, so they remain separate.\n\n## Key terms\n- **Kernel**: a small program that runs one task on a graphics card.\n- **Attention**: the step where a model weighs earlier words to produce the next one.\n- **Paged attention**: storing the model's memory in fixed-size blocks, like pages in a notebook.\n- **Triton**: a Python-like language that compiles one kernel for different chip brands.\n- **Graphs**: a recorded sequence of kernel launches that can be replayed with little overhead.\n"
+     "abs_url": "https://arxiv.org/abs/2609.13612",
+     "pdf_url": "https://arxiv.org/pdf/2609.13612",
+     "summary_md": "## In one sentence\nAttnFuse is a small programming language for describing variants of attention, the core step of transformer models, and a compiler that turns each description into a single fast GPU program, including variants that rotate their inputs first.\n\n## Background you need\nAttention is how a transformer decides which earlier words matter for the current one. It multiplies \"queries\" against \"keys\" to get scores, then mixes \"values\" by those scores. A kernel is one program that runs on the GPU. Fusing means doing several steps inside one kernel, so intermediate results never take a slow round trip through the GPU's main memory.\n\n## The problem\nResearchers keep inventing new attention variants. Many hide future words (causal masking) or rotate queries and keys to encode word position. That rotation trick is called RoPE (rotary position embedding), and it is used in popular models such as Llama.\n\nHand-writing a fused kernel per variant is slow, expert work. PyTorch offers a shortcut called flex_attention. You write a small score-editing function, and it generates a fused kernel. But flex_attention can only touch the scores after the multiplication. It cannot express changes to queries and keys before the multiplication, which is exactly where RoPE lives. So RoPE runs as a separate step, with an extra trip through memory.\n\n## The idea\nAttnFuse treats \"things done to the inputs before the multiplication\" as normal building blocks, on equal footing with masks and score edits. Think of a sandwich shop that lets you pick sauces but not the bread. AttnFuse lets you change the bread too, and still builds the sandwich in one pass.\n\nThe authors add a second insight they call the Rotation Calculus. Fusing RoPE is not always the best choice. Whether it pays off depends on the GPU's balance between raw math speed and memory speed.\n\n## How it works\n1. **Describe the variant.** You write the attention pattern in AttnFuse's domain-specific language (a tiny language built for one job). Masks, score changes and input transformations such as RoPE are composable pieces you snap together.\n2. **Treat pre-multiplication steps as first-class.** Rotations of queries and keys are part of the description itself, not an extra step bolted on outside the kernel.\n3. **Compile to one kernel.** The compiler turns the whole description into a single fused GPU kernel.\n4. **Decide when to fuse.** The Rotation Calculus reasons about the GPU's ratio of compute to memory bandwidth. On some chips, recomputing the rotation inside the kernel is cheaper than moving data. On others, applying it separately can be the better deal.\n\n## Results\nOn an RTX 3090 (a consumer-grade NVIDIA card), AttnFuse ran the common \"RoPE plus causal mask\" pattern 2.10 times faster than flex_attention. Attention work that took 10 milliseconds would take under 5.\n\nOn an H100 (a data-center GPU), the authors ran a full training step of Llama-3-8B, an 8-billion-parameter language model. AttnFuse came within 5% of PyTorch's hand-tuned attention backend. A generated kernel nearly matched expert hand-written code.\n\n## Why it matters\nAttention is often a major share of the time spent training and running large models. A tool that turns a short description into a near-expert kernel lowers the cost of trying new ideas. The Rotation Calculus also offers a rule for when fusing pays off on given hardware.\n\n## Caveats\nThis summary is based on the paper's abstract and listing. The full text could not be retrieved, so details of the language and the experiments are not covered here. The 2.10 times figure covers one pattern on one consumer GPU. On the H100, AttnFuse still trails the hand-tuned backend slightly rather than beating it. The reported results cover NVIDIA GPUs only. Support for other chip makers is not described.\n\n## Key terms\n- **Attention:** the step where a model weighs which earlier tokens matter for the current one.\n- **Kernel fusion:** merging several GPU steps into one program to avoid slow memory trips.\n- **RoPE (rotary position embedding):** encoding word position by rotating query and key vectors.\n- **flex_attention:** a PyTorch tool that generates fused attention kernels from small score-editing functions.\n- **Memory bandwidth:** how fast a GPU can move data between its main memory and its compute units.\n"
     }
    ]
   },
@@ -207,19 +206,21 @@
    "color": "#fbbf24",
    "papers": [
     {
-     "id": "2612.17748",
-     "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+     "id": "2612.29072",
+     "title": "PEAR-Go: Learning to Use Robots Efficiently",
      "authors": [
-      "Jiahe Cao",
-      "Qiang Liu"
+      "Zigeng Chen",
+      "Zhenxiong Tan",
+      "Ruonan Yu",
+      "Xinchao Wang"
      ],
-     "source": "arXiv new",
-     "upvotes": 0,
-     "tldr": "NetVLA lets several robot arms share one 3D picture of the scene on a nearby server while each arm plans its own motions, raising simulated teamwork success to 80.9% versus 63.2% for the best baseline.",
+     "source": "Hugging Face Trending",
+     "upvotes": 41,
+     "tldr": "By practising on short, checkable sub-tasks and being penalised only for over-long reasoning, a 27B robot-controlling model trains far more cheaply, thinks about 78% less, and succeeds slightly more often.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.17748",
-     "pdf_url": "https://arxiv.org/pdf/2612.17748",
-     "summary_md": "## In one sentence\nNetVLA lets a team of robot arms think together on a shared server while each arm still decides its own movements, which helps them hand off and stack objects more reliably.\n\n## Background you need\nA vision-language-action model is an AI system that looks at camera images, reads a text instruction, and outputs robot motions. An edge server is a nearby computer that robots talk to over a local network. An \"action chunk\" is a short burst of future motions predicted at once.\n\n## The problem\nWhen two to four robot arms work on one task, each arm sees only part of the scene. The arms must still agree on what is happening and when to grab or let go.\n\nToday, either each robot reasons alone, knowing little about its teammates, or one central model picks every arm's motions, so a slow network link stalls everyone.\n\n## The idea\nNetVLA splits the job in two. The \"thinking\" about the team and the scene happens once, on a shared server. The fine-grained \"moving\" happens locally, on each robot.\n\nThink of a kitchen crew. The head chef keeps a shared picture of the whole kitchen and says who does what and when. Each cook still controls their own knife, so a slow message from the chef never freezes anyone mid-cut.\n\n## How it works\n1. **Build a shared 3D map.** Each robot sends compact visual features from its camera, tagged with where they sit in 3D space and how confident it is. The server stores one record per 4-centimeter cube of space.\n2. **Keep the map fresh.** Confidence in old records fades with a 5-second half-life. Records are dropped when depth readings or gripper motion show the scene changed.\n3. **Reason as a team.** A shared reasoning model, started from an existing open robot model called OpenVLA-OFT, reads the map, the instruction, and one slot per robot. It outputs a common \"team state\" plus a tailored scene summary for each arm.\n4. **Act locally.** Each robot runs a 3D action module that predicts 16 future poses and gripper commands. It executes the first 8 at 20 times per second, then re-plans.\n5. **Train in three stages.** The final stage trains everything together, plus an extra task: predicting the collaboration phase (close the gripper, release, or move on).\n\n## Results\nTests ran in RoboFactory, a simulated multi-robot benchmark, across eight tasks with two to four arms. Each task had 150 training demonstrations and 200 test runs per method. NetVLA was compared against pi-zero and pi-zero-point-five (general-purpose robot foundation models) and DP3 (a 3D diffusion-based policy).\n\nNetVLA averaged 80.9% success. Pi-zero-point-five reached 63.2%, pi-zero 53.8%, and DP3 41.8%. The gains were largest on handoff-style tasks. On passing a shoe, NetVLA succeeded 70.5% of the time versus 19.0% for the best baseline. On placing food, it scored 78.5% versus 27.5%.\n\nRemoving the 3D memory dropped shoe-passing success to 40.5%; removing phase prediction dropped it to 56.0%. With shared observations, the typical handoff timing error fell from 18.5 control steps to 3.\n\n## Why it matters\nMany real settings, like warehouses and assembly lines, need several arms working on one object. This design shares understanding without making every arm wait on a central controller. The tests also suggest what helps most: remembering what teammates saw, and tracking the handoff step.\n\n## Caveats\nAll reported numbers come from simulation; the real-robot figure is only a demonstration. NetVLA was not best everywhere: it trailed pi-zero-point-five on taking a photo and on camera alignment. Three-arm cube stacking stayed hard at 23.5%. Training one model on four tasks at once dropped its average to 63.0%. Component-removal tests covered only shoe passing. Full end-to-end latency over a real network was not measured.\n\n## Key terms\n- **Vision-language-action model**: an AI model that turns camera images and a text command into robot motions.\n- **Edge server**: a nearby shared computer that robots connect to over a local network.\n- **Action chunk**: a short sequence of future motions predicted in one go.\n- **Collaboration phase**: the current step of a joint action, such as grasping, releasing, or moving on.\n"
+     "abs_url": "https://arxiv.org/abs/2612.29072",
+     "pdf_url": "https://arxiv.org/pdf/2612.29072",
+     "summary_md": "## In one sentence\nPEAR-Go teaches a large AI model to steer a robot arm with far less training and far less \"thinking out loud\", while also succeeding slightly more often.\n\n## Background you need\nA robot-use agent is a general-purpose reasoning model that looks at camera images and robot state, thinks in text, and then outputs the arm's next move. The earlier system, PEAR, was trained in simulation with reinforcement learning (rewarding the model when a try succeeds). The model's \"thinking\" is measured in tokens (word-sized chunks of text), and every token costs compute and time.\n\n## The problem\nPEAR worked, but it was expensive in two ways. Training it took roughly 33,000 GPU-hours on high-end H100 chips. Running it was slow too: on the LIBERO benchmark it generated about 58,800 tokens of reasoning per task. The authors trace both costs to a single crude signal: a reward that is just \"success\" or \"failure\". That signal cannot tell a near-miss from a total flop. Nor can it tell a short, focused success from a rambling one.\n\n## The idea\nIt is like teaching someone to cook. Rather than grading only the finished dinner, you let them practise small, checkable steps like chopping. You also say: \"Think a moment, but dithering beyond that costs you.\" PEAR-Go applies both lessons to a robot.\n\n## How it works\n1. **Atomic-task training.** Human demonstration videos are cut into short pieces wherever the gripper closes (a grasp) or opens (a release). Each piece gets its own instruction and pass/fail check, and can start from several points along the recording. Demonstrations supply starting situations and goals, not moves to copy.\n2. **Thinking Allowance Reward.** Each turn gets a free reasoning budget, set from the base model's own successful runs: about 3,500 tokens for the first planning turn and 1,000 for later turns. A success only loses reward for tokens beyond that allowance. Failures still score zero.\n3. **Action-aware Context Dropping.** This runs only at use time, with no retraining. When the gripper opens or closes, the model's old reasoning and camera frames for that finished step are deleted from its memory. It keeps the initial plan, all past actions and robot states, and recent turns.\n\n## Results\nThe base model is a 27-billion-parameter Qwen model, which alone succeeds on only about 1% of LIBERO tasks.\n\n- **LIBERO (simulated tabletop tasks):** success rose from 73.4% with PEAR to 76.5% with PEAR-Go. Tokens per task fell from 58,800 to 13,000, about 78% fewer.\n- **Training cost:** about 3,000 GPU-hours on newer B200 chips versus PEAR's 33,000 on H100s. The authors call this over 80% cheaper, but the chips differ.\n- **RoboLab-120 (new tasks, never trained on):** success rose from 20.4% to 26.8%, using about 80% fewer tokens (38,600 vs 195,800).\n- **Context dropping:** memory per turn shrank from 18,500 to 10,800 tokens, while success barely moved (76.5% to 76.2%).\n- **Speed:** a rough estimate puts each action at about 6.3 seconds, versus 37.6 seconds for PEAR.\n\n## Why it matters\nReasoning models can follow open-ended instructions that narrow robot controllers struggle with. Their weak points have been cost and slowness. Cutting both by roughly five times makes this line of research cheaper for academic labs to try.\n\n## Caveats\nThe robot is still far from real-time; six seconds per action is slow for most real jobs. Reinforcement learning needs the base model to succeed at least occasionally, even on the short tasks; if it never does, there is nothing to learn from. Some comparisons are confounded: different GPU generations, and one reward ablation also changed the maximum reasoning length. The results reported here are from simulation. On some RoboLab task types, such as relational ones, PEAR still did slightly better.\n\n## Key terms\n- **Reinforcement learning:** training by trial and error, with rewards for good outcomes.\n- **Token:** a word-sized chunk of text; more tokens means more compute and waiting.\n- **Atomic task:** a short sub-goal, like \"grasp the bowl\", that can be checked on its own.\n- **Thinking allowance:** a free reasoning budget per turn; only overruns reduce the reward.\n- **Context:** everything the model keeps in view while deciding its next step.\n"
     }
    ]
   },
@@ -229,25 +230,25 @@
    "color": "#fb7185",
    "papers": [
     {
-     "id": "2612.17346",
-     "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+     "id": "2612.22854",
+     "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
      "authors": [
-      "Hongyang Du",
-      "Yunfei Xie",
-      "Cheng Wan",
-      "Xiaoyan Cong",
-      "Shihang Gui",
-      "Shitian Zhao",
-      "Vitor Guizilini",
-      "Chen Wei"
+      "Changhao Pan",
+      "Xueyi Pu",
+      "Yifu Chen",
+      "Ruiqi Li",
+      "Yu Zhang",
+      "Tianxiang Li",
+      "Chun Wang",
+      "Shengpeng Ji"
      ],
      "source": "Hugging Face Trending",
-     "upvotes": 44,
-     "tldr": "A coding agent edits images precisely with Python, then a frozen image generator repaints only the changed region, boosting text, layout and multi-turn editing without any retraining.",
+     "upvotes": 19,
+     "tldr": "A new benchmark, AudioGram, shows that text-only frontier LLMs can read sound written as numbers and write code that synthesizes it, but they shape sound better than they recover its meaning.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.17346",
-     "pdf_url": "https://arxiv.org/pdf/2612.17346",
-     "summary_md": "## In one sentence\nCode as Pixels lets an AI coding agent draw precise fixes straight onto an image with Python, then asks a frozen image generator to repaint only the changed area so it looks natural.\n\n## Background you need\nA diffusion model makes images by removing noise step by step; flow-matching models are a close cousin. Most of these models work in a compressed \"latent space,\" a hidden numeric summary of the image, not the pixels themselves. A vision-language model is a large language model that can also look at images.\n\n## The problem\nImage generators are good at realism but bad at precision. A text prompt cannot reliably demand exact spelling, an exact number of objects, or an object at an exact position. Editing inside latent space is also messy, because content is tangled together. A change in one spot leaks into areas you wanted untouched. Over many edits, the image drifts. Pure code rendering is precise but looks fake. Prompt-rewriting agents regenerate the whole picture on every retry.\n\n## The idea\nSplit the work: use code for structure and the diffusion model for realism. Think of a photo retoucher who first sketches a correction with a ruler and marker, then has a painter blend just that patch into the photo. The rest of the photo stays untouched.\n\n## How it works\n1. **Draft an image.** A frozen (never retrained) generator produces an intermediate image, decoded into ordinary pixels.\n2. **Edit with code.** A coding agent looks at the image and writes Python that changes the pixels directly. For example, it pastes correct text or moves an object. The main experiments use GPT-6.2 Sol as the agent; Claude Fable 5.2 was also tested as a substitute.\n3. **Find what changed.** The system compares the old and new images pixel by pixel. Areas that differ enough, slightly enlarged, form a mask.\n4. **Repaint only the mask.** The generator re-noises and cleans up just the masked region. One dial blends two known editing styles: SDEdit, which re-noises and regenerates, and FlowEdit, which preserves more of the input. Tested generators include FLUX.1-dev, Qwen-Image, LongCat-Image and MiniMax-H3-Image.\n5. **Check and retry.** The agent inspects the result for up to three rounds. It can stop, adjust settings, rewrite its program, or apply a final touch-up.\n\n## Results\nOn seven text-to-image benchmarks, Qwen-Image's average score rose from 69.9 to 79.9. That beats Nano-Banana-Pro (76.4) and nears GPT-Image-2 (81.3). The authors report the best open-source result on six of the seven benchmarks.\n\nFor single edits on GEditBench v2, which ranks systems with a chess-style Elo rating, the method scored 1109.6 with MiniMax-H3-Image. That is ahead of Nano-Banana-2 (1089.8) and GPT-Image-2 (1085.4). Spending more compute at test time raised it to 1134.1, roughly tied with Nano-Banana-3 (1133.6). On the reasoning-heavy RISEBench++, accuracy reached 42.0%, against 40.6% for Nano-Banana-3 and under 14% for open models alone.\n\nOn LME-Bench, which chains ten edits, final-turn success was 96% with MiniMax-H3-Image and 98% with Qwen-Image. Nano-Banana-2 reached 92% and Nano-Banana-3 86%. MiniMax-H3-Image on its own scored 0% because of drift.\n\nRemoving parts one at a time shows each matters. On GEdit-Bench v1, raw code edits alone scored 6.06 overall. Adding diffusion raised that to 6.89, and removing the mask dropped it to 6.58.\n\n## Why it matters\nMuch useful image work needs exactness: posters with correct text, diagrams, product shots with set counts. This adds precision to existing open models without training, and makes long editing sessions practical.\n\n## Caveats\nEvery round calls an external agent, which adds delay and cost. Quality depends on how well the agent locates things in busy scenes. The method only handles still 2D images, not video or 3D. The strongest numbers rely on a proprietary coding agent.\n\n## Key terms\n- **Diffusion model**: an image generator that turns noise into a picture through many small clean-up steps.\n- **Latent space**: a compressed internal representation of an image used by the generator.\n- **Mask**: a map marking which pixels may be changed.\n- **Training-free**: works with existing models as-is, with no extra learning.\n- **Drift**: gradual, unwanted change across repeated edits.\n- **Elo rating**: a score from head-to-head comparisons, as used in chess.\n"
+     "abs_url": "https://arxiv.org/abs/2612.22854",
+     "pdf_url": "https://arxiv.org/pdf/2612.22854",
+     "summary_md": "## In one sentence\nThe authors built AudioGram, a test that checks whether ordinary text-only chatbots can \"hear\" sound given as a table of numbers and \"speak\" by writing code that produces sound.\n\n## Background you need\nLarge language models (LLMs) are trained mostly on text, yet people now ask whether they absorbed knowledge about other senses along the way. A spectrogram is a picture of sound: it shows how loud each pitch is at each moment in time. Because it is just a grid of numbers, it can be pasted into a chat as plain text.\n\n## The problem\nBuilding speech and music features normally means bolting special audio components onto a model and training them on lots of audio. That is costly and hides a basic question. How much does the text model itself already understand about sound? Nobody had a careful, cross-domain way to measure this.\n\n## The idea\nTreat the model like a patient at a hearing check-up, but with no ears or mouth. To \"listen\", it reads a sound written out as numbers. To \"speak\", it writes a small program that draws the sound, the way a composer writes sheet music for someone else to play.\n\n## How it works\n1. **A balanced test set.** AudioGram has 618 cases across 12 tasks, covering speech, everyday sounds and music. Half the tasks are about reading sound and half about writing it.\n2. **Reading tasks.** The model receives a spectrogram as a text table (a CSV file, one number per pitch band and time slice). It must produce a transcript, answer a question, name sound events, or list musical notes.\n3. **Writing tasks.** The model gets an instruction such as \"say this sentence\", \"make this sound\" or \"play this melody\". It writes Python code that builds a spectrogram. A fixed converter (the Griffin–Lim method, which guesses a playable waveform from a spectrogram) turns it into audio.\n4. **Automatic judging.** Specialist audio tools score the output on two axes: how good it sounds and how well it follows the instruction.\n5. **Many models.** The team ran 23 frontier text models from several labs through every task.\n\n## Results\nGPT 6.3 Astra led both directions. It averaged 61.92 on writing and 69.97 on reading. The next best reader, GPT 6.2 Astra, scored 59.80, so the leader's margin is large. The weakest models averaged 26.80 on writing and 17.25 on reading.\n\nSpeech showed a striking pattern. Every model was better at producing speech than at transcribing it. Speech recognition was hard for nearly all of them, and even the leader scored only 34.87 there. Music flipped the pattern. For the GPT, Gemini and Claude models, note accuracy averaged 53.0% when transcribing music, but 42.4% when composing it.\n\nFormat mattered too. Showing the spectrogram as a high-resolution image did worse than giving the raw numbers. Models that also accept real audio heard speech better, but lost some sensitivity to fine acoustic detail.\n\n## Why it matters\nThe study suggests text models already carry real knowledge of how sound is structured. That could make lightweight audio tools possible, such as sound effects or simple voice output, without training a new model. It also shows audio-model builders what the text backbone brings before adding audio parts. The main gap it reveals is meaning: models shape sound well but struggle to pull words back out of it.\n\n## Caveats\nScores come mostly from automatic judges, which can disagree with human listeners. Some instruction-following speech cases needed human review. The fixed Griffin–Lim converter limits how good any output can sound, regardless of the model. With 618 cases, individual task scores rest on fairly small samples. Running the benchmark executes model-written code, so the authors advise a locked-down sandbox.\n\n## Key terms\n- **Spectrogram:** a grid showing how strong each pitch is at each moment of a sound.\n- **Griffin–Lim:** a classic method that rebuilds playable audio from a spectrogram.\n- **Speech recognition (ASR):** turning spoken audio into written text.\n- **Native audio input:** a model that accepts sound files directly, not just text.\n- **Pitch–onset F1:** a score for music notes that rewards getting both the right pitch and the right start time.\n"
     }
    ]
   }
