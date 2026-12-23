@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T10:49:47+00:00",
+ "news": [
+  {
+   "title": "US House passes AI chip export package 331–0, sending it to Trump",
+   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+   "source": "The Next Web",
+   "summary": "A day after the Senate's unanimous vote, the House passed a package that writes curbs on Nvidia's top chips into law, requires location checks on some exported chips and makes Commerce notify Congress before certain China sales. Its MATCH Act part targets chipmaking tools, drawing objections from the EU and the Netherlands.",
+   "image": null,
+   "ts": 1797901200
+  },
+  {
+   "title": "OpenAI launches Voyager to give select partners its unreleased GPT-Ada model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "summary": "Voyager is an invitation-only program that gives chosen companies and labs early access to new capabilities, starting with GPT-Ada for hard engineering and software work. AMD, Shopify and Epic Games are among the first partners; there is no public API.",
+   "image": null,
+   "ts": 1797890400
+  },
+  {
+   "title": "Google DeepMind ships a real-time security overseer for AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "summary": "A separate oversight agent watches what autonomous agents try to do and can block risky actions before they run, mixing fast rules, Safe Browsing checks and selective model judgment. In Gray Swan red-team tests it cut successful indirect prompt injections from about 1% to 0.445%, while letting nearly 99% of internal developer actions through untouched.",
+   "image": null,
+   "ts": 1797955200
+  },
+  {
+   "title": "OpenAI publishes its safety-case process and a redacted example",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "summary": "OpenAI says every research job that runs inference now needs an approved safety case, enforced automatically by a system called Control Room. It released a redacted case for a frontier reinforcement-learning run on an unreleased model and described tighter containment after its recent internal incident.",
+   "image": null,
+   "ts": 1797958800
+  },
+  {
+   "title": "ChatGPT for Financial Services gets a dedicated financial search index",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+   "source": "OpenAI",
+   "summary": "OpenAI built a finance-specific search index and trained GPT-6.3 Astra to use it, reporting higher scores on finance-agent benchmarks. New features include company screeners, LSEG consensus estimates and private-company data from Grata, rolling out to financial institutions first.",
+   "image": null,
+   "ts": 1797962400
+  },
+  {
+   "title": "Mistral opens Discovery, a Bell Labs-style AI science team",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Mistral AI",
+   "summary": "Mistral announced a research group aimed at scientific discovery, working with partners including CNRS, INRIA and CERN, and is hiring domain scientists. It also claims its small open-weight models lead other open models on physics and math benchmarks, results that are self-reported.",
+   "image": null,
+   "ts": 1797966000
+  },
+  {
+   "title": "Meta's Muse Network lets personal AI agents coordinate with each other",
+   "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+   "source": "The Next Web",
+   "summary": "Users can now connect their Muse agents to agents belonging to people they trust, so the agents can compare calendars, relay details and work on shared plans. Meta says connections need approval, traffic is encrypted and users control what each agent shares.",
+   "image": null,
+   "ts": 1797894000
+  },
+  {
+   "title": "Moonshot tests Kimi K3.2 Flash, a cheap and fast model with a 1M-token context",
+   "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+   "source": "TechNode",
+   "summary": "Moonshot's first speed-and-cost focused model is appearing in its Kimi apps with a one-million-token context window. API access and open weights are promised in the coming weeks, and the company's own benchmarks show mixed results against frontier rivals.",
+   "image": null,
+   "ts": 1797912000
+  },
+  {
+   "title": "Amazon brings Alexa shopping recommendations to iMessage via Instinct",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "source": "Amazon",
+   "summary": "Amazon and Instinct launched US shopping recommendations delivered over iMessage and RCS, powered by Alexa for Shopping. People can browse suggestions without an Amazon account and follow links to Amazon to check out.",
+   "image": null,
+   "ts": 1797886800
+  },
+  {
+   "title": "Desert Ant Labs raises €21M seed to run AI on phones and laptops",
+   "url": "https://desertant.com/blog/21m-seed-round/",
+   "source": "Desert Ant Labs",
+   "summary": "The startup's seed round was co-led by Plural and Relentless. It is building specialized small models, an SDK and its Ant Kernels runtime so apps can run AI on-device with less reliance on the cloud.",
+   "image": null,
+   "ts": 1797883200
+  },
+  {
+   "title": "Liquid AI releases DFlash2 draft models to speed up LFM3 on-device",
+   "url": "https://www.liquid.ai/blog/lfm3-dflash2",
+   "source": "Liquid AI",
+   "summary": "Liquid AI published small 'drafter' models that let its LFM3 text and vision models generate faster through speculative decoding, plus an inference engine for Apple silicon. Real speedups depend on the hardware and settings used.",
+   "image": null,
+   "ts": 1797879600
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.27577",
+     "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+     "authors": [
+      "Mona Mirzaie",
+      "Julie Stephany Berrio-Perez",
+      "Bodo Rosenhahn"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A camera-only driving model predicts how the scene is about to move, uses that to decide where to look, and brakes early for hazards, cutting simulated collisions with cyclists by 63%.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.27577",
+     "pdf_url": "https://arxiv.org/pdf/2612.27577",
+     "summary_md": "## In one sentence\nFlowGuide is a self-driving model that uses a single camera to guess how things in the scene are about to move, and then looks at, and brakes for, the road users that matter.\n\n## Background you need\nAn end-to-end driving model takes camera images in and puts steering, throttle and brake commands out, with no hand-written rules in between. Inside, an attention mechanism decides which parts of the image the model focuses on, like a spotlight. Optical flow is a map of how every pixel moves from one video frame to the next. CARLA is a widely used driving simulator where models drive full routes and get scored.\n\n## The problem\nEnd-to-end driving models are hard to trust. It is often unclear what they are looking at when they decide to brake or turn. They also tend to react to what is happening now, instead of anticipating what other cars, cyclists and pedestrians are about to do. That gap shows up as collisions with moving road users. Many strong systems avoid it with extra hardware, such as LiDAR (laser range sensors) or rings of cameras, or with large language models. Those add cost and complexity to every car.\n\n## The idea\nThink of a good human driver. They do not stare at the whole windshield equally. They watch the kid near the curb or the car edging out of a driveway, because they expect motion there. FlowGuide trains its spotlight the same way. Instead of looking at how things moved in the past, it predicts how things will move next. It then steers its attention toward the places where motion is about to change.\n\n## How it works\n1. **One camera in.** The model sees only images from a single front camera. It uses no LiDAR, no extra cameras and no language model.\n2. **Predict future motion.** Alongside driving, the model learns to forecast future optical flow at several scales, from coarse to fine. During training, the target is the motion that actually happened in upcoming frames.\n3. **Guide the spotlight.** The predicted motion is used to train the model's spatial attention, so it learns to focus on areas where things are about to move.\n4. **Raise a hazard flag.** From the motion forecast, the model computes a hazard signal that estimates whether something dangerous is coming.\n5. **Arbitrate and brake early.** While driving, a small decision step weighs that hazard signal against the normal driving output. If the hazard is high, it can trigger braking before the danger fully arrives.\n\n## Results\nThe authors tested FlowGuide in closed-loop CARLA driving, where the model's own actions shape what happens next. They compared it against the same backbone model without the new parts.\n- On the LAV benchmark routes, driving score rose 28% and infraction score rose 24%. In plain terms, the car finished more of its routes while breaking fewer rules.\n- Collisions with moving vehicles and other actors fell by 57%, and collisions with cyclists fell by 63%.\n- On the longer Longest6 benchmark, driving score improved 24% over the baseline.\n- Attention covered four times as many traffic participants as the baseline. It also focused on the road user that made an expert driver brake about two seconds before that braking happened.\n- Ablations (tests with parts removed) showed that simply feeding observed motion in as an input made driving worse. Training on past frames instead of future ones erased the gains. So the forecasting itself is what helps.\n\n## Why it matters\nFewer sensors mean cheaper cars and simpler systems. A camera-only model that anticipates hazards could help driver-assistance systems and low-cost robots. The attention maps also give engineers a clearer view of what the model is watching, which helps with debugging and safety reviews.\n\n## Caveats\nAll results come from the CARLA simulator, not real roads. Simulated traffic and visuals are cleaner than real life. The gains are measured against the paper's own backbone, not necessarily against the strongest multi-sensor systems. This summary is based on the paper's abstract and listing pages; the full arXiv text could not be loaded, so details such as training data size, runtime cost and failure cases are not covered here.\n\n## Key terms\n- **End-to-end driving:** one learned model maps camera images directly to driving controls.\n- **Attention:** the part of a model that chooses which image regions to focus on.\n- **Optical flow:** a map of how each pixel moves between video frames.\n- **Closed-loop evaluation:** testing where the model actually drives and its actions affect the scene.\n- **Driving score:** CARLA's overall grade combining route completion and rule violations."
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.35758",
+     "title": "Just-in-Time Speculative Decoding",
+     "authors": [
+      "Ayoub Hammal",
+      "Pierre Zweigenbaum",
+      "Caio Corro"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A draft model that learns from the big model while it is generating, with no offline training, makes LLM text generation 2 to 2.7 times faster.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.35758",
+     "pdf_url": "https://arxiv.org/pdf/2612.35758",
+     "summary_md": "## In one sentence\nThis paper speeds up chatbot text generation by building a small helper \"guesser\" on the fly while the big model is writing, so nobody has to train a separate helper model in advance.\n\n## Background you need\nA large language model (LLM) writes text one token (a word piece) at a time, and each step is slow. Speculative decoding speeds this up. A cheap \"draft\" guesses several next tokens, and the big \"target\" model checks them all in one pass, keeping the ones it agrees with. A hidden state is the model's internal summary of everything it has read so far, stored as a list of numbers.\n\n## The problem\nSpeculative decoding only pays off if the draft guesses well. The best drafts today are small models trained offline to imitate one specific big model. That training costs time and GPU hours, and it must be redone for every new model or fine-tuned version. Training-free alternatives exist, such as reusing repeated text, but they usually guess less accurately and give smaller speedups. Teams serving many different models are stuck choosing between extra training work and weaker speedups.\n\n## The idea\nPicture a court stenographer who learns a speaker's habits during the hearing itself. After every sentence, they compare their guess to what was actually said and adjust. They never needed a training course on that speaker beforehand. This paper's draft works the same way. It starts with no special training and learns from the target model as generation goes on.\n\n## How it works\n1. **Read the big model's mind.** At each step, the method takes the target model's hidden states, which already encode a lot about what comes next.\n2. **Guess with kernel regression.** It uses kernel regression, a classic statistics method that predicts by comparing a new input to past examples and weighting the most similar ones. Here, it maps hidden states to likely next tokens.\n3. **Verify as usual.** The target model checks the drafted tokens in one pass, as in normal speculative decoding.\n4. **Update instantly.** After each check, the draft is updated with a closed-form formula. That means a direct calculation, not slow trial-and-error training. The draft gets better the longer the model writes.\n\n## Results\nThe authors tested the method on seven LLMs ranging from 0.6 billion to 70 billion parameters (the numbers a model learns, a rough measure of size).\n- It made generation 2.0 to 2.7 times faster. At 2.5 times, a reply that took 10 seconds would arrive in about 4.\n- It outperformed other training-free speculative decoding methods.\n- It was competitive with drafts that were trained offline for each target model, without that training cost.\n\n## Why it matters\nCompanies that host many models, or update them often, could get large speedups without maintaining a trained draft for each one. That means cheaper and faster responses for users. It also helps people running fine-tuned or custom models, where no ready-made draft exists. Because the draft learns during use, it may adapt to the style of each conversation.\n\n## Caveats\nThe speedups are for the settings the authors tested; real gains depend on hardware, batch size and the kind of text being generated. Learning on the fly takes some memory and compute, and the draft starts out with little knowledge, so very short replies may benefit less. \"Competitive with\" trained drafts does not mean better in every case. This summary is based on the paper's abstract and listing pages; the full arXiv text could not be loaded, so per-model numbers, datasets and exact baselines are not covered here.\n\n## Key terms\n- **Token:** a small piece of text, such as a word or part of a word.\n- **Speculative decoding:** a cheap draft guesses tokens and the big model checks them in bulk.\n- **Hidden state:** the model's internal numeric summary of the text so far.\n- **Kernel regression:** predicting by weighting past examples that look most similar to the new input.\n- **Closed-form update:** an update computed directly by formula, without iterative training."
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2612.31670",
+     "title": "StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts",
+     "authors": [
+      "Dandan Liang",
+      "Jianing Zhang",
+      "Rui Li",
+      "Haibo Yang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Instead of always picking the top-scoring experts, StaVER samples experts from a learned probability distribution, giving smoother MoE routing, better balance without a separate penalty, and about 18% less estimated training compute.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.31670",
+     "pdf_url": "https://arxiv.org/pdf/2612.31670",
+     "summary_md": "## In one sentence\nStaVER changes how a Mixture-of-Experts language model decides which \"expert\" sub-networks handle each word, so that the choice shifts smoothly during training instead of flipping abruptly.\n\n## Background you need\nA Mixture-of-Experts model (MoE) splits part of the network into many smaller blocks called experts. A small component called the router looks at each token (a word or word piece) and sends it to only a few experts. This keeps compute low. The usual rule is \"Top-k\": pick the k experts with the highest scores and ignore the rest.\n\n## The problem\nTop-k is a hard cutoff. If two experts have nearly equal scores, a tiny change in the weights can swap which one wins. So routing becomes jumpy, and a token may bounce between experts so that neither learns it well.\n\nTeams also need every expert to get a fair share of work. Otherwise a few experts get overloaded and others sit idle. Today this is usually handled with an extra \"load balancing\" penalty bolted onto the training goal. That penalty is a hand-tuned rule of thumb that can fight with the main goal of predicting text well.\n\n## The idea\nInstead of always picking the top scorers, StaVER treats \"which expert handles this token\" as an uncertain choice. It describes it with probabilities and then draws experts from those probabilities. Think of a taxi dispatcher who rolls weighted dice instead of always sending the single closest car. Nearby taxis are far more likely to be picked, but a tiny change in distance only nudges the odds. The authors frame the expert choice as a hidden variable the model reasons about.\n\n## How it works\n1. **Routing as a hidden choice.** For each token, the router produces a probability distribution over experts rather than a hard ranking.\n2. **Sampling experts.** During training, the model draws the experts it will use from that distribution. Small shifts in the router's scores now cause small shifts in selection frequency.\n3. **Estimating the distribution.** The true best distribution is hard to compute exactly. StaVER uses variational inference, a standard trick that fits a simpler, approximate distribution as closely as possible.\n4. **One combined training goal.** That fitting process yields a single objective called the ELBO (evidence lower bound). In this paper, it covers both predicting the next token well and spreading work across experts. So the separate, hand-tuned load balancing penalty is no longer needed.\n\n## Results\nThe authors trained MoE models ranging from 1.8 billion to 6.6 billion parameters.\n\n- **Downstream accuracy:** Across eight benchmark tasks, average accuracy rose by up to 2.6 percentage points over the best baseline.\n- **Perplexity:** StaVER reached the lowest perplexity in pre-training evaluation. Lower means the model predicts real text better.\n- **Training cost:** Estimated training compute (FLOPs, a count of arithmetic operations) dropped by about 18%. Roughly, a run that would take 100 GPU-days could take about 82 to reach the same point.\n- **Routing behavior:** The paper reports more stable routing and more even use of experts.\n\n## Why it matters\nMoE is now a common way to build large models cheaply. Replacing a hand-tuned penalty with one principled objective, while also cutting compute, could simplify training recipes and make MoE training more predictable.\n\n## Caveats\nThe largest model tested has 6.6 billion parameters, far below today's frontier MoE models. The 18% saving is an estimate of FLOPs, not a measured wall-clock speedup. The summary here is based on the paper's abstract and listing pages; the full arXiv text could not be loaded, so details of baselines, datasets and per-task numbers are not covered.\n\n## Key terms\n- **Mixture-of-Experts (MoE):** a model where each token uses only a few of many expert sub-networks.\n- **Router:** the small part of the model that picks experts for each token.\n- **Top-k routing:** always choosing the k highest-scoring experts.\n- **Load balancing:** keeping work spread evenly across experts.\n- **Variational inference:** approximating a hard-to-compute probability distribution with a simpler one.\n- **Perplexity:** how surprised a model is by real text; lower is better.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2612.28884",
+     "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+     "authors": [
+      "Zhenyu Zhang",
+      "Zhichao Cao"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "SieveTok tokenizes text on the GPU with bit-for-bit identical output to standard tokenizers, running 13.5 to 19.5 times faster than the prior exact GPU tokenizer while serving live requests alongside bulk jobs.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.28884",
+     "pdf_url": "https://arxiv.org/pdf/2612.28884",
+     "summary_md": "## In one sentence\nSieveTok is a GPU program that turns text into the number codes a language model reads, much faster than existing tools, while producing exactly the same codes as the standard CPU tokenizer.\n\n## Background you need\nA tokenizer first cuts text into pieces and maps each piece to an ID number. Most models use BPE (byte pair encoding), which starts from small chunks and repeatedly merges common pairs into bigger pieces. First, a regex (a text-matching pattern) splits text into rough chunks like words.\n\n## The problem\nAt scale, tokenizing is not trivial. Training pipelines tokenize enormous corpora, and long prompts must be encoded before the model can start.\n\nThe authors note that fast CPU tokenizers run out of memory bandwidth on the host machine and take milliseconds on megabyte-sized prompts. Earlier GPU tokenizers either change the regex split or are slower than CPUs.\n\nExactness matters. Serving systems hash token IDs to route requests and to reuse the KV cache (the model's saved memory of text it has already read). If even one ID differs from the reference tokenizer, cache lookups miss and outputs can change.\n\n## The idea\nThe key observation is that most pieces never need merging. The authors report that over 90% of regex-split pieces are already a single entry in the vocabulary. It is like a post office where nine in ten letters already carry a full ZIP code. Those are sorted instantly from a table; only the odd ones go to a clerk.\n\nSkipping merges makes the GPU so fast that the connection feeding it data becomes the bottleneck. SieveTok uses the idle capacity to serve live requests at the same time.\n\n## How it works\n1. **Fast splitting.** The regex step runs as bit-parallel masks. Many characters are checked at once.\n2. **One-shot lookup.** Each piece is checked against a table kept in the GPU's L2 cache (a fast on-chip memory). The table is checked offline against the real tokenizer.\n3. **Handling the rest.** Pieces that miss are deduplicated within a batch, so each unique piece is merged once. They are then grouped by length and merged by warps (small teams of GPU threads working in lockstep).\n4. **Sharing the GPU.** Tokenizing runs about three times faster than PCIe (the link between CPU and GPU) can supply text. That leaves about two-thirds of the SMs (the GPU's independent processing cores) free. SieveTok assigns them to isolated \"request lanes\" with their own work queues and copy engines.\n\n## Results\n- **Exactness:** Output matched reference IDs bit for bit across six BPE tokenizer families.\n- **Kernel speed:** Over 100 GB/s on modern GPUs, and 13.5 to 19.5 times faster than the previous exact GPU tokenizer, across seven GPU models.\n- **Latency:** Median latency stayed under a millisecond for prompts up to 1 MiB.\n- **Full server:** An eight-GPU server reached 195 to 326 GB/s end to end, or 42 to 71 billion tokens per second. That is 8.1 to 13.5 times a 128-core CPU server.\n- **Mixed workloads:** One GPU served about 40,000 small (4 KiB) requests per second with sub-millisecond p99 latency, while a full-speed batch job ran alongside.\n\n## Why it matters\nPre-training pipelines could tokenize corpora far faster and free CPU servers. Services handling long documents could cut start-up delay. Because IDs are exact, it can drop into existing systems without breaking caches.\n\n## Caveats\nGains depend on most pieces hitting the table; text with rare words or unusual scripts may hit less. Only BPE tokenizers were tested, not other tokenizer types. This summary is based on the abstract and listing pages; the full arXiv text could not be loaded, so specific GPU models and baseline names are not covered.\n\n## Key terms\n- **Tokenizer:** turns text into ID numbers a model can read.\n- **BPE (byte pair encoding):** a tokenizer that builds pieces by merging frequent pairs.\n- **KV cache:** the model's stored memory of text it already processed.\n- **SM (streaming multiprocessor):** one of the GPU's many independent processing cores.\n- **PCIe:** the data link between the CPU side and the GPU.\n- **p99 latency:** the time within which 99% of requests finish.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.15996",
+     "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+     "authors": [
+      "Sohyun An",
+      "Jieyu Lin",
+      "Anxhelo Diko",
+      "Ziyun Li",
+      "Vikas Natesh",
+      "Gianmarco Ottavi",
+      "Ennio Salemi",
+      "Cho-Jui Hsieh"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Small per-camera helper networks each send one summary token to a robot model, giving multi-camera accuracy while adding only 25% compute instead of over 200%.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.15996",
+     "pdf_url": "https://arxiv.org/pdf/2612.15996",
+     "summary_md": "## In one sentence\nEdge-Expert VLA lets a robot brain use five cameras for little more than the cost of one, by giving each extra camera a small helper network that sends a single summary to the main model.\n\n## Background you need\nA vision-language-action model, or VLA, is one big network that looks at camera images, reads an instruction like \"put the bottle in the cabinet\", and outputs motor commands. Most VLAs are built on a large vision-language model (a model trained to understand pictures and text together). Images enter that model as many small \"tokens\" (chunks of the picture turned into numbers), and every extra token costs compute.\n\n## The problem\nRobots often need several cameras. A head camera may not see what the hand is doing, and a wrist camera fills that gap. But the usual way to add cameras is to push every view through the big model. On the GR00T N1.7 robot model, going from one to five cameras raises the compute per decision from 0.76 to 2.39 trillion operations, about 3.1 times more. That slows robots down, especially on small onboard computers.\n\n## The idea\nThink of a manager and a team of scouts. The manager (the big model) still studies the main view in full detail. Each scout watches one extra camera and reports back with a single short note instead of a full photo album. The manager reads those notes while deciding what to do next.\n\n## How it works\n1. The main head camera goes through the robot model exactly as before, with its usual language and vision processing.\n2. Each extra camera gets its own \"expert\": a mid-sized image network called DINOv3 (about 86 million parameters, small next to the main model). It reads the image and keeps only one overall summary token.\n3. A small adapter reshapes that token so the action part of the robot model can read it. For GR00T the tokens join the context the action generator attends to. For the π0.5 model they sit just before the action tokens.\n4. Training uses the robot model's normal objective, with no extra labels. The vision-language backbone is frozen, and the per-camera experts are fine-tuned.\n5. Because experts are separate, they can run in parallel, or even on hardware next to each camera, before the main computer sees anything.\n\n## Results\nAll tests ran in simulation.\n- On RoboCasa (24 tabletop tasks) with GR00T, five cameras through the new method hit 66.3% success. Conventional five-camera processing got 66.1%, and one camera got 51.2%. So the full gain comes almost for free.\n- With π0.5 on RoboCasa, the new method reached 59.2% against 45.2% for conventional five-camera processing.\n- Going from one to five cameras adds 25.0% inference compute, versus 214.5% the usual way.\n- On an NVIDIA Jetson Thor robot computer with five cameras at high resolution, one decision took 185 milliseconds instead of 441, about 2.4 times faster.\n- Training was cheaper too: 159 versus 205 GPU-hours for GR00T at five cameras.\n\n## Why it matters\nFaster decisions mean smoother, safer robot motion, and cheaper training means more teams can try multi-camera setups. The method bolts onto existing models like GR00T and π0.5 without rebuilding them.\n\n## Caveats\nThere are no real-robot experiments in the paper's main text. Some gains are tiny, such as 66.3% versus 66.1%. On the bimanual ColosseumV2 benchmark, results were mixed: it won in four of six setups. When the main camera was briefly blacked out, it did slightly worse than conventional processing (64.2% versus 66.1%).\n\n## Key terms\n- **VLA (vision-language-action model):** a model that turns images plus an instruction into robot motions.\n- **Token:** a small chunk of input, turned into numbers, that the model processes.\n- **Visual expert:** a small separate image network that summarizes one extra camera.\n- **Inference compute:** the work the computer does each time the robot decides its next move.\n- **Fine-tuning:** further training of a model on a specific task."
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.12272",
+     "title": "Demystifying Thinking With Images",
+     "authors": [
+      "Bingyang Wang",
+      "Xinyan Velocity Yu",
+      "Yunjie Tian",
+      "Haozheng Luo",
+      "Di Fu",
+      "Nuno Vasconcelos",
+      "Yijiang Li"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 0,
+     "tldr": "Careful ablations show that letting vision-language models crop and zoom mainly helps them recover fine image detail, not reason better, and that they zoom far more often than needed.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.12272",
+     "pdf_url": "https://arxiv.org/pdf/2612.12272",
+     "summary_md": "## In one sentence\nThis study takes apart the popular \"thinking with images\" trick in AI models and finds it mostly works by letting the model zoom in on detail it could not see, not by making it reason better.\n\n## Background you need\nA vision-language model reads a picture and a question and writes an answer. It usually shrinks the picture to a fixed budget of \"visual tokens\" (small chunks of the image turned into numbers) and looks only once. \"Thinking with images\" lets the model draw a box around a region, cut it out at full detail, and look again. Researchers train this habit with supervised fine-tuning (copying worked examples) and reinforcement learning (rewarding correct answers).\n\n## The problem\nThinking with images has boosted scores, and many teams build on it. But nobody knew why it helps. It could be better pointing, extra thinking time, or hiding distracting background. Without knowing, people may waste compute running the zoom loop on every question, even easy ones.\n\n## The idea\nPicture a person reading a giant poster through a blurry webcam. Asking them to \"think harder\" will not help. Letting them walk up and look closely will. The authors suspect the zoom step is that walk to the poster: it fills a resolution gap. To test it, they remove one piece of the loop at a time and watch what breaks.\n\n## How it works\n1. They split the loop into three parts. Grounding means drawing a box around useful evidence. Focus means cropping and resizing that region. Referring means handing the crop back so the model can reason over it.\n2. They take three published systems, Thyme, DeepEyes and Chain-of-Focus, all built on the Qwen2.5-VL 7-billion-parameter model.\n3. At test time they swap pieces out. For example, they replace the crop with the whole image, a blacked-out background, or a black square, or they skip images entirely.\n4. They retrain models with pieces removed, to see whether training needs each piece.\n5. They build a controlled set of 2,105 questions, shrinking the input image while keeping full-detail crops available. This isolates the resolution gap.\n\n## Results\n- On nine general benchmarks, plain one-shot answering beat the full loop by 1.38% on average. Zooming slightly hurt.\n- On four high-resolution benchmarks, the full loop won by 6.45% on average, and by 12.62% for Thyme.\n- Extra reasoning rounds without zooming added under 1%. So more thinking time is not the cause.\n- When the input was shrunk and the crop came from a much sharper source, gains grew. For Chain-of-Focus, they rose from 1.99% to 13.25%.\n- Simply upscaling the input image raised the base model by 15.01% on the V*Bench test. That beats both zooming models' gains there (12.04% and 8.03%).\n- Models zoom far too often. DeepEyes draws a box on every question, yet 73.97% of those were already answered correctly without it.\n- Using shrunken inputs only for questions that need grounding cut zoom steps from 0.88 to 0.62 per question. Accuracy barely moved (70.93% versus 71.50%).\n\n## Why it matters\nTeams building visual assistants can treat the zoom loop as a tool for fine detail, not a general reasoning upgrade. That suggests skipping it on ordinary questions to save time and money. It also points to simpler fixes, like feeding higher-resolution images, that may match the gains. Researchers get a clear test for future \"reasoning\" claims.\n\n## Caveats\nOnly one base model family was tested, at one size. Most tests used samples of 300 questions, and several differences were small or not statistically reliable. The upscaling test covered only one benchmark. The paper proposes no new model, and the \"resolution gap\" story is the authors' reading of the evidence, not a proof.\n\n## Key terms\n- **Vision-language model:** an AI that answers questions about images in text.\n- **Grounding:** pointing to the image region that holds the evidence, usually with a box.\n- **Resolution gap:** the difference between the detail in the original image and what the model actually sees.\n- **Ablation:** removing one part of a system to see how much it mattered.\n- **Benchmark:** a fixed test set used to compare models."
+    }
+   ]
+  }
+ ]
+}
