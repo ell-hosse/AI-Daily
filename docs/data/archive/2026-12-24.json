@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T10:28:34+00:00",
+ "news": [
+  {
+   "title": "White House AI task force says existing laws already cover AI harms",
+   "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+   "source": "PBS NewsHour",
+   "summary": "A 19-page memo from the administration's AI task force argues that current federal laws on child safety, fraud and national security already reach AI risks. It tells agencies to enforce those laws rather than wait for new AI-specific rules.",
+   "image": null,
+   "ts": 1798034400
+  },
+  {
+   "title": "Meta's Muse agents can now talk to your friends' agents to plan things",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source": "TechCrunch",
+   "summary": "Meta launched a network that lets a user's Muse AI agent coordinate directly with friends' and colleagues' agents, for example to schedule an event. Messages are encrypted, users keep oversight, and a review model screens what agents send out.",
+   "image": null,
+   "ts": 1797958800
+  },
+  {
+   "title": "ASML warns US chip export bill could backfire, dragging chip stocks",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "summary": "After the House passed the AI chip export package, ASML said its MATCH Act provisions could stop it servicing equipment in China and end up helping Chinese rivals. ASML and Nvidia shares fell while the bill awaits the President's signature.",
+   "image": null,
+   "ts": 1797969600
+  },
+  {
+   "title": "SAP agrees to buy AI planning startup Pigment in reported $3 billion deal",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "source": "CNBC",
+   "summary": "SAP entered exclusive talks to acquire Pigment, whose software uses AI for business and financial planning, in a deal reportedly worth about $3 billion. SAP pitches it as a step toward 'autonomous' enterprise planning, with closing expected in the first half of 2027.",
+   "image": null,
+   "ts": 1797940800
+  },
+  {
+   "title": "Israel signs $777 million six-year GPU compute deal with Nebius",
+   "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+   "source": "Calcalist",
+   "summary": "Israel's government agreed to rent Nvidia GPU capacity from Dutch cloud firm Nebius for six years starting November 2027. The deal is part of a national goal of reaching 100,000 advanced AI accelerators.",
+   "image": null,
+   "ts": 1797933600
+  },
+  {
+   "title": "25,000 Kaiser nurses strike in California over unsafe AI use",
+   "url": "https://www.ktvu.com/news/25k-kaiser-nurses-strike-over-unsafe-use-ai",
+   "source": "KTVU",
+   "summary": "About 25,000 Kaiser Permanente nurses began a 48-hour strike at 22 California facilities. They want contract rights to refuse unsafe AI tools, protection from liability, and notice when AI is used in patient care; Kaiser says existing protections already apply.",
+   "image": null,
+   "ts": 1797951600
+  },
+  {
+   "title": "Mistral launches 'Discovery' team to build open AI for science",
+   "url": "https://mistral.ai/news/mistral-discovery",
+   "source": "Mistral AI",
+   "summary": "Mistral formed a roughly dozen-person group pairing domain scientists with AI researchers in physics, chemistry and maths, with partners including CERN and ASML. It claims its open-weight Mistral 5 Flash scored full marks on the 2026 maths olympiad for under a dollar of compute.",
+   "image": null,
+   "ts": 1798016400
+  },
+  {
+   "title": "Anthropic filtered pretraining data that could turn Claude against the company",
+   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "source": "The Decoder",
+   "summary": "A system card says Anthropic removed some pretraining text portraying the company negatively, including criticism of its model-welfare stance. A researcher acknowledged the filters are imprecise and have not been tested for introducing bias in the company's favour.",
+   "image": null,
+   "ts": 1798012800
+  },
+  {
+   "title": "Moonshot releases Kimi K3.2 Flash, a cheap everyday model with 1M-token context",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "source": "Moonshot AI",
+   "summary": "Moonshot's first Flash-tier model accepts text, images and video with a one-million-token context, priced at $0.30 per million input tokens and $1.20 per million output tokens. Independent tests found it matches the Pro model on benchmarks but uses far more output tokens to get there.",
+   "image": null,
+   "ts": 1797919200
+  },
+  {
+   "title": "Cryptographers push back as AI labs restrict help with cryptanalysis",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "summary": "After OpenAI and Anthropic limited how much their models help with breaking cryptography, the IACR board came out against clearance requirements for AI-assisted crypto research. Nearly 300 cryptographers signed an open letter objecting to the restrictions.",
+   "image": null,
+   "ts": 1797966000
+  },
+  {
+   "title": "Google DeepMind rolls out a real-time security agent that vets other agents' actions",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "summary": "DeepMind described an oversight agent that inspects an AI agent's actions before they run and blocks risky ones; it is rolling out in Antigravity and Gemini. In red-teaming on Gemini 3.8 Flash it cut successful prompt injections nearly threefold while letting about 99% of normal actions through.",
+   "image": null,
+   "ts": 1798041600
+  },
+  {
+   "title": "Compromised PyMilvus release stole AI developers' cloud and coding-tool credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "summary": "Attackers abused the release pipeline of Milvus's official Python SDK to publish version 3.0.6 with a credential stealer that ran on import. It targeted cloud keys and AI coding tool tokens and was live for about half an hour; 3.0.5 is the last clean version.",
+   "image": null,
+   "ts": 1797976800
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.35234",
+     "title": "Keep Moving, Robot",
+     "authors": [
+      "Shihua Zhang",
+      "Zhenxiong Tan",
+      "Xinchao Wang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 40,
+     "tldr": "Instead of letting a robot freeze while its AI brain thinks about the next move, this wrapper has the AI plan the next command during the current motion, making tasks finish up to 1.45× faster with no retraining and no loss in success.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.35234",
+     "pdf_url": "https://arxiv.org/pdf/2612.35234",
+     "summary_md": "## In one sentence\nThe paper makes AI-controlled robot arms stop pausing between moves by having the AI think about the next step while the arm is still finishing the current one.\n\n## Background you need\nA vision-language model (VLM) is an AI that looks at camera images, reads an instruction like \"put the bowl in the drawer\", and outputs text. In a \"robot-use agent\", the VLM repeatedly looks at the scene and writes the next command for the arm, such as a target position. The usual loop is strictly turn-based: look, think, move, stop, look again.\n\n## The problem\nThat turn-based loop wastes a lot of time. While the VLM is thinking, the arm sits still. While the arm moves, the VLM sits idle. The authors argue that this idle time, not accuracy, is now the main cost for these agents on standard tasks.\n\nOn the LIBERO robot benchmark, the arm spent about 3.5 seconds per episode just waiting. The arm also stops dead at every intermediate waypoint, which makes motion jerky and slow. For anyone hoping to use such robots in a kitchen or warehouse, a robot that hesitates at every step is hard to accept.\n\n## The idea\nThink of a good assistant chef. While stirring the pot, they are already reaching for the next ingredient. They glance at the pot before adding it, and adjust if something changed.\n\nAsyncRUA, the paper's system, does the same. It guesses the next command early, checks the guess against what the camera actually sees, and blends the two motions together instead of stopping in between.\n\n## How it works\n1. **Speculative forecasting.** While the arm executes the current command, the VLM is asked to draft the command that will come next. It predicts it from the current view, before the motion ends.\n2. **Command correction.** When the current motion finishes, the system compares the draft with the real new observation. If the draft is still reasonable it is used; if a value is outside a set tolerance, the arm brakes and the command is revised.\n3. **Motion blending.** Rather than stopping exactly at each waypoint, the arm starts heading to the next target slightly early. This is like a car rounding a corner instead of stopping at it.\n4. **No retraining.** The VLM itself is frozen. AsyncRUA only changes when the model is called and how its outputs are scheduled. The experiments use a model called SPAR served with vLLM on one H100 GPU.\n\n## Results\nWhole episodes ran 1.45× faster on LIBERO, 1.36× faster on LIBERO-Plus, and 1.28× faster on LIBERO-PRO. A 1.45× speedup means a task that took 14.5 seconds now takes about 10.\n\nSuccess rates barely moved: 99.45% to 99.30% on LIBERO, 90.15% to 90.50% on LIBERO-Plus, and 77.85% to 79.40% on LIBERO-PRO. Idle time per LIBERO episode fell from 3.54 seconds to 0.17 seconds.\n\nMotion blending alone added about 1.14× on top of plain asynchronous execution. Arm motion also got smoother: the typical jump in hand speed dropped from at least 0.236 to at most 0.045 metres per second. The forecasts were close to reality, with a mean position error of 0.99 cm, versus 2.78 cm for simply repeating the last move.\n\n## Why it matters\nMost work on robot agents chases higher accuracy with bigger models. This paper shows that a large, cheap win is available just from scheduling. Because it wraps a frozen model, it could be bolted onto many existing systems. Smoother, less hesitant motion also matters for robots working near people.\n\n## Caveats\nEverything was tested in simulation (MuJoCo and robosuite), without rendering or network delays. Real hardware and contact safety were not tested.\n\nThe trick only works if forecasts arrive before the current motion ends. The authors estimate that if forecasting took twice as long, 96.4% of early forecasts would arrive too late. On the harder benchmarks, total execution time rose somewhat even as idle time fell.\n\n## Key terms\n- **Vision-language model (VLM):** an AI that takes images plus text and produces text answers.\n- **Robot-use agent:** a setup where a general AI model controls a robot by writing commands step by step.\n- **Speculative forecasting:** guessing the next step early, then checking the guess before committing.\n- **Waypoint:** an intermediate target position the arm passes through on its way somewhere.\n- **LIBERO:** a standard simulated benchmark of household-style manipulation tasks."
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.14420",
+     "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+     "authors": [
+      "Po-Shen Chen",
+      "Brian J Chan",
+      "Chi-Chih Chang",
+      "Yahya Emara",
+      "Hen-Hsen Huang",
+      "Mohamed Abdelfattah",
+      "Kai-Chiang Wu"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A training-free trick lets the small 'draft' model in speculative decoding see the relevant parts of a very long document, chosen by the big model's attention, making long-context generation up to 2.6× faster than today's windowed drafters.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.14420",
+     "pdf_url": "https://arxiv.org/pdf/2612.14420",
+     "summary_md": "## In one sentence\nHiDraft speeds up AI text generation on very long inputs by letting a small helper model peek at just the right old pages of the document, picked by the big model.\n\n## Background you need\nSpeculative decoding is a common speed-up for large language models. A small, fast \"drafter\" model guesses several next words, and the big \"target\" model checks them all at once, keeping the ones it agrees with. The more guesses are accepted per check (the \"acceptance length\"), the faster the output. Both models keep a KV cache (their short-term memory of everything already read).\n\n## The problem\nWith very long inputs, such as a 256,000-token codebase or report, the drafter's memory gets huge and slow. So many modern drafters use a sliding window: they only remember the most recent couple of thousand tokens.\n\nThat saves memory, but the drafter goes blind to anything earlier. If the answer depends on a detail from page 3 of a long report, the drafter guesses badly. The paper finds acceptance length drops by up to 43% at 256K tokens. That throws away much of the speed-up that speculative decoding was supposed to deliver.\n\n## The idea\nPicture a junior writer drafting sentences for a senior editor. The junior only has the last few pages on their desk. HiDraft has the editor, who has read everything, say \"you'll want pages 12, 40 and 87\", and a runner fetches those pages from the archive while the editor is busy checking.\n\nThe key insight is that the big model's attention (which parts of the text it is focusing on) is a free and accurate guide to which old parts matter right now.\n\n## How it works\n1. **Split the drafter's budget.** It always keeps the newest 512 tokens, and fills the rest of its fixed budget with chosen 64-token \"pages\" from earlier context.\n2. **Score pages using the big model.** During each verification pass, at one middle layer of the target, HiDraft adds up how much attention the last 8 accepted tokens pay to each old page.\n3. **Pick and reorder.** The highest-scoring pages fill the budget. They are placed in their original order just before the recent window, and given compact new positions so the drafter isn't confused by huge gaps.\n4. **Two-tier memory.** All of the drafter's memory is stored in ordinary computer RAM. Only the recent window and the currently chosen pages sit on the GPU.\n5. **Hide the cost.** Scoring starts as soon as the scoring layer is done, and missing pages are copied to the GPU while the remaining layers of the big model are still verifying.\n\n## Results\nAcross eleven drafter and target pairs, mean speed-up over the target model alone rose from 2.47× with a sliding window to 3.36× with HiDraft. The best case was 2.6× faster than the window. For one popular drafter, DFlash2, the speed-up went from 2.82× to 4.04×.\n\nHiDraft also helped drafters that normally see everything. For an EAGLE-3 drafter on Llama-3.1-8B, the standard version actually slowed generation (0.76–0.82×) beyond 8K tokens, while HiDraft reached 1.54–1.80×.\n\nIn serving tests, it handled 2.2× more simultaneous users than keeping the selection on the GPU. Random page choice barely helped (acceptance 4.53 versus 4.47 for the window), while HiDraft's attention-guided choice reached 9.73. That shows the selection signal is what matters.\n\n## Why it matters\nLong-context uses, such as coding agents reading whole repositories or chat over long documents, are exactly where generation is slowest and most expensive. HiDraft needs no training and is lossless, meaning the output text is identical to the big model's own. It could be dropped into serving systems to cut waiting time and cost.\n\n## Caveats\nGains are small on tasks where the relevant text already fits inside the recent window. If the big model's attention misses a needed page, the drafter misses it too.\n\nIt requires drafters that use rotary position embeddings and serving engines that support paged memory and background copying. Tests ran in SGLang on H100 and GB200 GPUs, on the authors' own benchmarks.\n\n## Key terms\n- **Speculative decoding:** a small model guesses ahead and a big model checks the guesses in one go.\n- **Drafter / target:** the small guessing model and the big model it is helping.\n- **KV cache:** the model's stored memory of previously read text.\n- **Sliding window:** keeping only the most recent part of the text in memory.\n- **Acceptance length:** how many guessed tokens the big model accepts per check; higher is faster."
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2611.30844",
+     "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+     "authors": [
+      "Lernie Li",
+      "Yuanliu Liu",
+      "Pengfei Xiong",
+      "Wei Zhang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 52,
+     "tldr": "An image-generating transformer gets better quality for the same size and compute by looping its middle layers several times, spreading work across specialist sub-networks, and thinking harder only on the noisiest steps.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.30844",
+     "pdf_url": "https://arxiv.org/pdf/2611.30844",
+     "summary_md": "## In one sentence\nDyLoMo-DiT makes image-generation models better without making them bigger, by reusing the same layers several times and only doing extra passes where they help.\n\n## Background you need\nDiffusion models make images by starting from random noise and removing it step by step. A diffusion transformer (DiT) is the neural network that does each denoising step. FID is a standard score for image quality where lower is better. A mixture of experts (MoE) splits a layer into many small \"expert\" sub-networks and sends each piece of the image to only a few of them, saving compute.\n\n## The problem\nTo make a DiT better, people usually add layers or width. That raises both the number of stored parameters (memory) and the compute per step. MoE versions keep compute flat but still need lots of stored parameters.\n\nAlso, a standard DiT spends the same effort on every denoising step. But the steps are not equally hard. Early, very noisy steps shape the whole picture, while late steps mostly polish details. Spending equal effort everywhere is wasteful.\n\n## The idea\nThink of a sculptor with a small set of tools. Instead of buying more tools, they go over the rough block several times with the same chisels, then do a single light pass for final polish.\n\nDyLoMo-DiT does the same: it reuses its middle layers in a loop, uses specialist experts for different parts of the image, and loops more on the noisy early steps.\n\n## How it works\n1. **Three segments.** The stack of layers is split into front, middle and back parts. Only the middle part is looped.\n2. **Weight-shared loop.** The middle layers run several times with the same weights. Each pass makes a scaled-down update so repeated passes stay stable.\n3. **Noise-dependent depth.** In the largest model, the middle runs three times on the noisier half of the steps and once on the cleaner half. On average this costs the same as two passes.\n4. **Multi-head experts.** Each feed-forward block splits its input into several heads. Each head has its own router that sends it to a few of many experts, plus one shared expert that is always used. Routing is balanced without an extra training penalty.\n5. **Fair comparison.** Width, loop design and expert count are tuned together so total parameters and compute match the baseline. Training follows the standard DiT recipe on ImageNet.\n\n## Results\nOn ImageNet at 256×256 pixels, FID dropped against DiT at every size: from 21.19 to 18.82 (base), 7.42 to 6.41 (large) and 5.57 to 4.22 (extra-large). That is 11–24% better at the same budget.\n\nAgainst a reimplemented DiT-MoE with the same budget, gains were bigger: 36–56%, for example 16.06 to 7.01 at base size. A plain DiT using about three times the parameters and compute reached 4.75 FID, still worse than DyLoMo-DiT-XL.\n\nA scaled text-to-image version scored 0.714 on GenEval (a test of whether images follow prompts), above FLUX.1-schnell at 0.673. It used 1.05 billion active parameters versus FLUX's 12 billion.\n\n## Why it matters\nMemory is often the limiting factor when running image models on consumer GPUs or phones. Getting better quality from fewer stored weights makes strong generators cheaper to serve and easier to run locally. The idea of spending compute unevenly across steps could also carry over to video and other diffusion models.\n\n## Caveats\nThe loop schedule is baked in during training. Running a model with a different schedule cost about 7% in FID unless it was trained to handle varying loop counts.\n\nSome results are single training runs. The text-to-image model was trained once, without ablations. DiT-MoE numbers come from the authors' own reimplementation, and the authors treat GenEval gaps under 0.03 as not meaningful.\n\n## Key terms\n- **Diffusion model:** generates images by gradually removing noise from a random start.\n- **Diffusion transformer (DiT):** the transformer network that performs each denoising step.\n- **Mixture of experts (MoE):** a layer made of many small sub-networks, each input using only a few.\n- **Weight sharing / looping:** running the same layers more than once instead of adding new ones.\n- **FID:** an image-quality score comparing generated and real images; lower is better."
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2612.06132",
+     "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+     "authors": [
+      "Siddharth Jayashankar",
+      "Wenting Zheng",
+      "Michael B. Sullivan",
+      "Dimitrios Skarlatos",
+      "Simon Langowski",
+      "Christos Kozyrakis"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A code generator that tailors encrypted-computation GPU kernels to each specific GPU's strengths roughly halves the time of the slowest step on Nvidia's newest chips and speeds up encrypted AI workloads 1.8–2.2×.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.06132",
+     "pdf_url": "https://arxiv.org/pdf/2612.06132",
+     "summary_md": "## In one sentence\nCeleritas automatically writes GPU code for computing on encrypted data, and tunes that code to each GPU model so it runs about twice as fast as the best previous system.\n\n## Background you need\nFully homomorphic encryption (FHE) lets a server compute on data it cannot read, such as running a model on your encrypted medical scan. CKKS is the most popular FHE scheme for maths on real numbers. Its slowest operation is \"bootstrapping\", a periodic clean-up that stops encryption noise from piling up. A GPU kernel is a small program that runs on the graphics chip, and Tensor Cores are special GPU units built for fast matrix maths.\n\n## The problem\nFHE is still thousands of times slower than normal computing, so GPUs are the main way to make it practical. But GPUs differ a lot. Some have very fast HBM memory, others do not. Integer speed and Tensor Core formats vary between generations.\n\nExisting FHE libraries tune their code for one chip. On another chip the same tricks can backfire. For example, saving memory traffic helps a memory-starved GPU but just wastes instructions on one with plenty of bandwidth.\n\n## The idea\nThink of a tailor versus an off-the-rack suit. Instead of one design that fits nobody perfectly, Celeritas first measures the GPU, then picks the tricks that fit its bottleneck.\n\nIf the chip is short on memory bandwidth, it recomputes data instead of loading it. If it is short on arithmetic, it trims instructions instead.\n\n## How it works\n1. **Measure the GPU.** Small benchmarks record integer speed, memory bandwidth, conversion costs and which Tensor Core formats work well.\n2. **Trim instructions on fast-memory GPUs.** It shares address calculations across threads and tracks how large numbers can get at compile time. That lets it skip many \"wrap-around\" correction steps and choose the cheapest way to do modular arithmetic (arithmetic that wraps around a fixed number).\n3. **Trim memory traffic on slower-memory GPUs.** It stores compressed lookup tables and rebuilds them on the fly. It also regenerates random parts of the encryption keys from a short seed instead of loading them from memory.\n4. **Use Tensor Cores for base conversion.** Base conversion is an FHE step that is really a matrix multiply. Celeritas splits big integers into small pieces that half-precision floating-point units can multiply exactly, then recombines them.\n5. **Specialise per kernel shape.** For each fused kernel, it picks among plain GPU cores and different Tensor Core instruction types, based on how many inputs and polynomials that call has.\n\n## Results\nOn Nvidia's B300, one bootstrap took 6.55 milliseconds, versus 13.1 ms for Cerium, the previous best, which is 2.0× faster. On the upcoming VR200 it took 4.37 ms versus 9.38 ms. Gains were smaller on older chips: 1.3× on an A100.\n\nReal workloads sped up too. An encrypted ResNet-50 image classifier ran in 2.89 seconds instead of 6.24. Encrypted BERT-Base took 13.8 seconds instead of 25.1. With eight B300s, bootstrapping dropped to 3.79 ms and an encrypted Llama3-8B prefill took 21.9 seconds.\n\nEnergy per bootstrap fell 42%, to 7.2 joules. Profiling showed the work shifted from being instruction-bound towards using more memory bandwidth, which is the intended balance on that chip.\n\n## Why it matters\nPrivate AI, where a cloud provider runs a model without seeing your data, is limited mainly by FHE speed. A 2× cut on the slowest step brings that closer to practical use. The broader lesson, that kernels should be generated per chip rather than hand-tuned once, applies to many GPU workloads.\n\n## Caveats\nResults depend on hand-designed heuristics and specific settings, such as one polynomial size and 128-bit security. Some baselines were reimplemented or quoted from papers, not rerun. Tensor Cores were tried for another key step and rejected, so they help only with base conversion. The code is promised as open source but is not yet released.\n\n## Key terms\n- **Fully homomorphic encryption (FHE):** encryption that allows computing directly on encrypted data.\n- **CKKS:** a popular FHE scheme for approximate arithmetic on real numbers.\n- **Bootstrapping:** the expensive refresh step that keeps encrypted results from becoming too noisy.\n- **GPU kernel:** a small program that runs in parallel on a graphics chip.\n- **Tensor Cores:** GPU units specialised for fast matrix multiplication."
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.12448",
+     "title": "Kinex: One Self-Improving Agent for Every Robot",
+     "authors": [
+      "Chenxiao Gao",
+      "Rushi Qiang",
+      "Haitong Ma",
+      "Yizhou Zhao",
+      "Huijie Tang",
+      "Yuyang Zhang",
+      "Lening Li",
+      "Na Li"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Kinex is a common 'harness' that lets any large language model control many kinds of robots in simulation and real life, and it learns from practice, doubling zero-shot success on a household benchmark from 41% to 82%.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.12448",
+     "pdf_url": "https://arxiv.org/pdf/2612.12448",
+     "summary_md": "## In one sentence\nKinex is a software layer that lets a general AI model drive many different robots by writing code, and lets it get better by practising and saving what it learned.\n\n## Background you need\nMany robots are now controlled by vision-language-action models (VLAs), networks trained end to end to turn camera images and instructions into motor commands. Another route is \"code as policy\", where a large language model (LLM) writes a program that calls robot functions. A harness is the surrounding software that gives the AI its tools, memory and connection to the hardware. ROS 2 is the standard open-source middleware that robot parts use to talk to each other.\n\n## The problem\nVLAs struggle with open-ended instructions and new combinations of tasks. Code-writing approaches usually rely on hand-built, benchmark-specific function lists, so they don't transfer.\n\nExisting robot-agent harnesses also have rigid wrappers. Simulators and real robots often run on different timing, so code that works in sim fails on hardware. And fixed tool sets cannot accumulate experience, so the agent makes the same mistakes every time.\n\n## The idea\nThink of a new technician joining a workshop. They get a standard toolbox that fits every machine, and a notebook. After each job they write down tricks that worked. Over time, the notebook becomes a shared manual that even other technicians can use.\n\nKinex provides the toolbox (a uniform interface to any robot) and the notebook (a library of skills that improves with practice).\n\n## How it works\n1. **Device layer.** Every camera, arm, gripper, neural model or ROS 2 package is wrapped as a typed \"device\" described in a simple configuration file.\n2. **Execution layer.** The AI has a single tool that runs Python scripts against those devices. A persistent runtime keeps devices alive between turns and tracks where everything is in space.\n3. **Skill layer.** Know-how is stored as short guide files. The agent first sees only names and summaries, and opens the full guide only when needed, saving context.\n4. **Sim matches real.** Kinex-Sim wraps eight public benchmarks, covering 14 robot types and 892 tasks, behind the same interface and a shared clock. The same program runs unchanged in simulation and on hardware.\n5. **Self-improvement.** An orchestrator runs waves of practice trials in parallel. A separate agent then distils them into either a standalone program that needs no AI calls (\"code-as-policy\") or a reusable tool and skill library (\"code-as-skill\"). New libraries are checked and backtested before use.\n\n## Results\nOn the RoboDojo benchmark, with GPT-6.2 Astra at high reasoning effort, basic Kinex succeeded 77.4% of the time at $1.11 per episode. The skill-library version reached 79.8%. Rival harnesses scored 75.0% (at $2.72) and 73.8% (at $5.31). The best end-to-end VLA baseline managed only 35%.\n\nOn RoboCasa household tasks, practice raised zero-shot success from 41% to 82%, with about 30% fewer agent turns. A skill library built with Claude Opus 5.5 transferred to other models: it lifted GPT-6.2 Astra from 41% to 82%.\n\nOn a real two-armed robot, Kinex cut wall time by 32% and API cost by 49% on average versus other harnesses. A distilled program stacked bowls in 69 seconds with no AI calls, versus 217 seconds for the AI-driven version.\n\n## Why it matters\nKinex suggests that much robot capability can come from good infrastructure plus general AI models, rather than training a new network per robot. Skills that transfer between models and between sim and reality could make robot software far more reusable. Distilled programs also make repeated tasks cheap and fast.\n\n## Caveats\nIt does not cover rebuilding real scenes in simulation, training end-to-end policies, formal safety checks or fleet monitoring. It uses off-the-shelf coding agents, so it is limited by their spatial reasoning and code reliability. Real-robot tests were small, with three layouts per task.\n\n## Key terms\n- **Vision-language-action model (VLA):** a network that maps images and instructions directly to robot actions.\n- **Harness:** the software around an AI model that supplies tools, memory and hardware access.\n- **Code-as-policy:** having an AI write a program that controls the robot.\n- **ROS 2:** widely used open-source software for connecting robot components.\n- **Zero-shot:** doing a task without any task-specific training or examples."
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.28290",
+     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+     "authors": [
+      "Siqi Miao",
+      "Xuehan Xiong",
+      "Youbao Tang",
+      "Bo Wu",
+      "Pan Li"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 14,
+     "tldr": "A 35-billion-parameter open model learns to do deep web research by writing its own ever-harder practice questions, reaching 85.6% on the BrowseComp benchmark as a single agent and 89.1% as a team of agents.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.28290",
+     "pdf_url": "https://arxiv.org/pdf/2612.28290",
+     "summary_md": "## In one sentence\nThe paper trains an AI research assistant that invents its own practice questions, making them harder as it improves, so it keeps learning at the edge of what it can do.\n\n## Background you need\nA search agent is a large language model that answers hard questions by repeatedly searching, reading pages and writing a report. Reinforcement learning (RL) trains it by rewarding correct answers. Supervised fine-tuning (SFT) first teaches it by imitating good examples. BrowseComp is a well-known benchmark of very hard, multi-step web research questions.\n\n## The problem\nTraining good search agents needs a huge supply of questions that are hard but answerable, with known answers. Human-written sets are small and quickly become too easy.\n\nSearching the live web during training is also slow and expensive, because RL needs millions of searches. And questions that are far too hard teach nothing, just like ones that are too easy.\n\n## The idea\nThink of a student who writes their own exam questions. They use what they can already find to judge whether a question is a good stretch. As they improve, their questions get harder, so they never run out of challenging practice.\n\nHere, the agent itself acts as the question writer and as the judge of difficulty.\n\n## How it works\n1. **A private copy of the web.** The team built a local search index of 645 million documents. It approximates live web search but makes repeated searches cheap.\n2. **Questions from evidence graphs.** Starting from linked Wikipedia articles, they build chains of facts. Each fact becomes a clue, and the clues combine into a puzzle whose answer is known.\n3. **Two synthesis loops.** A fast loop drafts and screens many questions in batches. A slower, careful loop checks each clue against its source to catch errors.\n4. **Difficulty from the agent itself.** The current agent tries each question with local search. Easy ones go into the SFT warm-up. Hard ones are kept for RL. After each RL round, the updated agent is used to make the next, harder batch.\n5. **A careful reward.** The agent only gets credit if the final answer is correct. Then it is also scored on how fully its report covers the facts from the graph, and on whether it keeps the supporting evidence when it compresses its notes.\n\n## Results\nThe model, Cirrus-Search-35B, starts from Qwen3.5-35B-A3B, an open model with 35 billion parameters of which about 3 billion are active at a time. On the authors' internal test set, accuracy went from 46.8% after SFT to 69.6% after one RL round and 73.1% after a second round with freshly synthesised questions. That second jump shows the self-generated harder questions keep helping.\n\nOn public benchmarks with live web search, it scored 85.6% on BrowseComp, 55.4% on the text-only Humanity's Last Exam with tools, and 88.0% on DeepSearchQA. On BrowseComp-Plus, which uses a fixed document collection, it reached 95.5%. A version that splits work across several cooperating agents reached 89.1%, 59.4% and 90.9% on the same three live tests.\n\n## Why it matters\nDeep-research tools are among the most useful AI products, but the best are closed and expensive. A mid-sized open model reaching these scores suggests strong research agents can run at lower cost and be studied openly. The self-generating curriculum idea could also apply to other agent skills that lack training data.\n\n## Caveats\nThe gains between RL rounds are reported on the authors' own test set. The training questions come from Wikipedia's link graph, so it is unclear how well this works for other kinds of sources. Independent reproduction is still pending, code is not yet available, and the local corpus only approximates the real web.\n\n## Key terms\n- **Search agent:** an AI that answers questions by searching, reading and reasoning in many steps.\n- **Reinforcement learning (RL):** training by trial and reward rather than by copying examples.\n- **Supervised fine-tuning (SFT):** training a model to imitate example answers.\n- **Curriculum:** a sequence of training tasks that gets harder as the learner improves.\n- **BrowseComp:** a benchmark of very difficult questions that require extensive web browsing."
+    }
+   ]
+  }
+ ]
+}
