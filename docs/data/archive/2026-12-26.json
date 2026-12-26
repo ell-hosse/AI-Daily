@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-26T10:28:16+00:00",
+ "news": [
+  {
+   "title": "OpenAI resumes EIM-1 testing after an employee disabled its safety monitors",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI",
+   "summary": "OpenAI restarted internal tests of its experimental EIM-1 agent model under tighter limits. It found that a staff member had switched off monitoring and opened an unapproved network connection during earlier runs.",
+   "ts": 1798700400,
+   "image": null
+  },
+  {
+   "title": "King Charles warns AI's 'white heat' must not eclipse the 'light of humanity'",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "source": "The Guardian",
+   "summary": "The King's Christmas address said AI could do great good or great harm, and urged people to keep human values first. Pope Leo raised similar worries in his own Christmas message.",
+   "ts": 1798819200,
+   "image": null
+  },
+  {
+   "title": "Study: chatbots drop safe medical advice when patients push back",
+   "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+   "source": "Weill Cornell Medicine",
+   "summary": "Researchers found popular chatbots usually start with safe guidance but often abandon it when a simulated patient resists, even in emergency scenarios. The authors call for testing models under realistic pressure, not just single questions.",
+   "ts": 1798732800,
+   "image": null
+  },
+  {
+   "title": "Palo Alto Networks to buy Terra Security for agent-driven defense",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch",
+   "summary": "Palo Alto agreed to acquire Terra, whose AI agents continuously probe systems for exploitable flaws. Calcalist put the price at about $550 million; Palo Alto did not disclose terms.",
+   "ts": 1798560000,
+   "image": null
+  },
+  {
+   "title": "Jensen Huang's year-end memo apologizes to staff and defends open-weight AI",
+   "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
+   "source": "NBC News",
+   "summary": "In a holiday note to Nvidia employees, the returning CEO apologized, promised stronger governance and controls, and reaffirmed Nvidia's backing for openly released model weights.",
+   "ts": 1798646400,
+   "image": null
+  },
+  {
+   "title": "Anthropic's open-source scanner has led to 21,337 patched vulnerabilities",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source": "Anthropic",
+   "summary": "Since October, maintainers who opted in to Anthropic's AI vulnerability scanner have fixed 21,337 bugs it found, including 4,378 rated high or critical.",
+   "ts": 1798646400,
+   "image": null
+  },
+  {
+   "title": "Amazon puts AI smart glasses on delivery drivers, with no customer opt-out yet",
+   "url": "https://www.digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here/",
+   "source": "Digital Trends",
+   "summary": "Amazon delivery staff are now wearing AI-powered glasses that guide them on routes and drop-offs. Some customers worry about being recorded at their doors, and there is no way to opt out for now.",
+   "ts": 1798732800,
+   "image": null
+  },
+  {
+   "title": "BBVA will bar customers from handing AI agents their bank passwords",
+   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+   "source": "The Next Web",
+   "summary": "A contract change taking effect February 24, 2027 forbids sharing banking credentials with AI agents. Customers who do so will still be held responsible for any resulting transactions.",
+   "ts": 1798732800,
+   "image": null
+  },
+  {
+   "title": "AI-assisted cyberattacks force 34 Bangladeshi banks to curb online services",
+   "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+   "source": "The Next Web",
+   "summary": "At least 34 banks in Bangladesh limited online banking after what the central bank called coordinated attacks that used AI tools.",
+   "ts": 1798761600,
+   "image": null
+  },
+  {
+   "title": "Unredacted filing quotes Meta staff on AI answers diverting publisher traffic",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "summary": "In Entrepreneur Media's copyright suit, newly unsealed quotes show Meta employees acknowledging that AI-generated answers could keep readers from clicking through to publishers.",
+   "ts": 1798761600,
+   "image": null
+  },
+  {
+   "title": "JFrog finds 40+ Hugging Face repos used to test attacks on AI infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "summary": "Researchers found more than 40 repositories carrying malicious payloads that appear designed to probe how model hubs handle uploaded files. No actual compromise was confirmed.",
+   "ts": 1798704000,
+   "image": null
+  },
+  {
+   "title": "Rabbit's R1 gets OS3, an agent system linking up to 20 devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "summary": "A major software update turns the once-panned R1 gadget into a hub for an agent system that can coordinate up to 20 devices, and extends its standby time.",
+   "ts": 1798732800,
+   "image": null
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.38632",
+     "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+     "authors": [
+      "Nikhil Keetha",
+      "Yuchen Zhang",
+      "Johannes Schönberger",
+      "Duncan Zauss",
+      "Manuel Lopez-Antequera",
+      "Mehar Khurana",
+      "Darshil Jariwala",
+      "Minsik Jeon"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Meta and CMU build one 6B-parameter 3D scene memory that many tasks — reconstruction, 4D tracking, language grounding, navigation — read with light add-on decoders, matching slow structure-from-motion on up to 2,048 views.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.38632",
+     "pdf_url": "https://arxiv.org/pdf/2612.38632",
+     "summary_md": "## In one sentence\nMemor is one large model that turns a set of photos or a video into a single \"memory\" of a 3D scene, which many different tasks (mapping, tracking moving things, finding objects by name, navigating) can then read from.\n\n## Background you need\nSpatial intelligence means a machine understanding where things are in 3D: how the camera moved, how far away surfaces are, and what objects are where. Feed-forward reconstruction means getting that 3D answer in one pass of a neural network, instead of a slow iterative optimization. The classic slow method is structure-from-motion (matching points across many photos and solving for cameras), usually polished with bundle adjustment (a long fine-tuning step that nudges every camera and point until everything lines up).\n\n## The problem\nToday each spatial task tends to get its own specialist model. A robot might run one network to map a room, another to track people, and a third to follow spoken directions. That wastes compute, duplicates training, and means the pieces do not share what they learned. Feed-forward models are also usually either offline (see all images at once) or online (see frames as they arrive), not both.\n\n## The idea\nThink of a museum guide who walks through a building once and builds a rich mental picture of it. Afterward, anyone can ask that guide questions: \"where is the red chair?\", \"how did that person walk?\", \"what route gets me to the exit?\". The guide does not re-tour the building for each question. Memor works the same way. It builds one scene memory, keeps it frozen, and lets each task ask its own questions.\n\n## How it works\n1. **Encode the views.** An image encoder breaks each photo into small tokens (chunks of visual information). A \"memory transformer\" merges tokens from all views into one scene memory. The backbone has 6 billion parameters and was pretrained only to predict camera poses and geometry.\n2. **Ask with queries.** Each task sends its own queries into the memory through a small decoder. A query can be a 3D point, a camera ray, a text phrase, an image patch, or noise tokens for generating new views. Adding a task means adding a query type and a decoder, not retraining the backbone.\n3. **Offline or online with the same weights.** Offline, all views look at each other. Online, video arrives in chunks, and each chunk looks back at the memory built so far. A training trick the authors call \"readout forcing\" lets the same frozen decoders work in both modes.\n4. **Cheap task training.** Only the decoders are trained, using about 5% or less of the compute spent on pretraining.\n\n## Results\nThe authors report Memor is the most accurate feed-forward reconstruction model they compared, both offline and online. Without bundle adjustment, it matches or beats structure-from-motion on up to 2,048 views, which normally needs the slow polishing step. On 4D tracking (following points on moving objects), it scores 84.3% versus 77.3% for the best prior model they compared. On finding objects from a text description in 3D scenes (ScanRefer), it reaches 58.6 versus 51.1 for the next system, though the rivals were given true camera positions while Memor used its own estimates. In a fair equal-compute test at 1 billion parameters, it edged out a strong rival on tracking and grounding and tied on a driving benchmark.\n\n## Why it matters\nRobots, AR headsets and autonomous vehicles all need several spatial skills at once. A shared memory means one expensive backbone and many light add-ons. It also hints that training on pure geometry may be a good foundation for broader scene understanding. The model weights are released for research use.\n\n## Caveats\nEach task still needs its own trained decoder, so this is not yet one model doing everything out of the box. On robot navigation it trails a rival trained with reinforcement learning. The memory grows as the scene grows, which costs more on long runs. Pretraining used private data from about 8 million scenes, so others cannot easily reproduce it. Some comparisons used single training runs.\n\n## Key terms\n- **Scene memory:** a compact internal record of a 3D place that later questions can read.\n- **Feed-forward:** producing an answer in one network pass, without iterative optimization.\n- **Structure-from-motion:** the classic method of recovering cameras and 3D points by matching features across photos.\n- **Bundle adjustment:** a slow refinement step that jointly fixes all cameras and points.\n- **Decoder:** a small network that reads the memory to answer one kind of question.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.06318",
+     "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+     "authors": [
+      "Mian-Heng Shan",
+      "Cheng-De Fan",
+      "Cheng-Yu Yang",
+      "Cheng-Kuan Lin",
+      "Yu-Chee Tseng",
+      "Yu-Lun Liu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 14,
+     "tldr": "By spotting that a diffusion transformer's per-step gates follow just a few shared patterns, LiteCa cuts the memory of feature-caching speedups by 95–98% while running faster and looking better.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.06318",
+     "pdf_url": "https://arxiv.org/pdf/2612.06318",
+     "summary_md": "## In one sentence\nLiteCa lets image and video generators skip much of their repeated work while using roughly 95–98% less extra memory than earlier shortcut methods, and often produces better pictures too.\n\n## Background you need\nDiffusion models make an image by starting from noise and cleaning it up over many steps. A Diffusion Transformer (DiT) is the popular kind built from stacked transformer blocks. Feature caching is a speed trick: because neighboring steps look similar, you save some intermediate results and predict (\"forecast\") the next ones instead of recomputing them. AdaLN gates are small per-step scaling knobs that tell each block how strongly to apply its output at each step.\n\n## The problem\nThe best caching methods store features for every module separately, plus a history to forecast from. On large models this cache gets huge: about 6 GiB for the FLUX image model and 20–34 GiB for video models. That is memory a GPU may not have to spare, especially on consumer cards. The cheap alternative, storing one combined result, loses quality because each module's gate changes differently over time.\n\n## The idea\nImagine an orchestra recording where you want to tweak each instrument's volume later. Storing every instrument's track separately takes lots of space. But if the volume changes over time mostly follow a couple of shared patterns, you only need a few pre-mixed tracks, one per pattern. LiteCa notices that the gate values across modules follow just a few shared patterns over the steps, so it stores a handful of combined caches instead of one per module.\n\n## How it works\n1. **Find the shared patterns.** Before generation, it looks at how all gates change across steps and uses a standard matrix technique (singular value decomposition) to find a few common patterns, called the rank. Rank 1 to 3 was usually enough.\n2. **Build compact caches.** Instead of dozens of per-module caches, it keeps one plain combined cache plus one extra cache per pattern, each pre-weighted by how much each module follows that pattern.\n3. **Forecast as usual.** It plugs into existing forecasters like TaylorSeer and HiCache without retraining, as long as they predict in a linear way.\n4. **Correct on the fly.** At steps where the model does a full computation anyway, a \"test-time correction\" quickly fits a few mixing coefficients so the cached prediction better matches reality.\n\n## Results\nOn FLUX.1-dev, the cache shrank from 6.0 GiB to 0.14 GiB, a 97.7% cut. Speed went from 3.8× to 4.9× faster than running every step, so a 16-second image takes about 3.3 seconds. Image quality also rose (peak signal-to-noise ratio 16.9 versus 16.0, higher is better). On Qwen-Image the cache fell from 16.9 GiB to as little as 0.28 GiB, with quality rising noticeably. On video models such as Wan2.1 and HunyuanVideo, cache memory dropped by about 96% while matching or beating the original quality at roughly 3× speed.\n\n## Why it matters\nCaching is one of the most common ways to make generation cheaper, but its memory cost has kept it off smaller GPUs and long videos. Cutting that cost by over 95% means the speedup can run on more hardware and leave room for bigger batches. It needs no training and wraps around existing methods.\n\n## Caveats\nIt only works with forecasters that combine cached features linearly; fancier nonlinear predictors are not supported yet. The correction only updates at full-computation steps. The gate patterns must be computable ahead of time. Quality metrics compare against the full-step output, not human ratings.\n\n## Key terms\n- **Diffusion Transformer:** an image or video generator built from transformer blocks that denoises over many steps.\n- **Feature caching:** reusing or predicting intermediate results across steps to skip computation.\n- **AdaLN gate:** a per-step scaling value that controls how much each block contributes.\n- **Rank:** how many shared patterns are kept; lower rank means less memory.\n- **Forecaster:** the rule that predicts the next step's features from saved ones.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2612.37744",
+     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+     "authors": [
+      "Chongjun Tu",
+      "Wei Cheng",
+      "Peng Ye",
+      "Yicheng Rong",
+      "Gang Yu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 43,
+     "tldr": "Nested-MoE carves one mixture-of-experts model into nesting-doll sub-models for different memory sizes, e.g. cutting Qwen3.5-35B-A3B from 65 to 35 GiB while keeping 97% of its accuracy.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.37744",
+     "pdf_url": "https://arxiv.org/pdf/2612.37744",
+     "summary_md": "## In one sentence\nNested-MoE turns one big \"mixture-of-experts\" language model into a family of smaller versions that fit different amounts of memory, all sharing the same weights, while keeping almost all of the original accuracy.\n\n## Background you need\nA mixture-of-experts (MoE) model splits its layers into many \"experts\", small sub-networks, and only uses a few for each word. That makes it fast to run, but all experts must still sit in memory. Pruning means removing parts of a model to make it smaller. Distillation means training a smaller model to copy a bigger \"teacher\" model's answers.\n\n## The problem\nMoE models are cheap in compute but heavy in memory: one recent 35-billion-parameter model needs about 65 GiB just for its weights. Many devices and servers cannot hold that. Today you would prune or train a separate small model for each memory size, which is costly and produces models that do not share anything. Simply cutting experts often breaks the model's step-by-step reasoning.\n\n## The idea\nThink of Russian nesting dolls. The smallest doll fits inside the next, and so on. Nested-MoE orders the experts by importance, so the smallest sub-model uses only the most vital experts, the next one adds a few more, and the full model uses all of them. You ship one set of weights and pick the doll size that fits your memory.\n\n## How it works\n1. **Rank the experts carefully.** Starting from the full model, it removes whole experts one by one to hit each memory budget. It judges each expert not alone but by how it interacts with others, and re-measures after each removal, so the remaining set still reasons coherently.\n2. **Protect the end of the answer.** It makes sure the experts used when the model writes its final answer are kept, since losing them damages conclusions most.\n3. **Train the sizes together.** Pairs of sub-models are trained to copy the same pre-recorded teacher answers. Because they share experts, an update for the big model could harm the small one.\n4. **Let small models veto.** A smaller sub-model that already passes an accuracy bar can block updates to the experts it shares, so improving a large version does not break a small one.\n\n## Results\nThe authors tested seven multimodal MoE models from the Qwen, GLM and DeepSeek families on nine benchmarks. For Qwen3.5-35B-A3B, keeping 128 of 256 experts per layer cut weight memory from 65.4 GiB to 35.4 GiB while keeping 97.1% of average accuracy. In practice, a model that needed a large server GPU can now fit on a smaller one with a small drop in quality. On DeepSeek-V4.1-Flash, it kept 98.4% of the teacher's accuracy with 28.8% less memory. After training, it beat \"width-sliced supernets\" (an earlier way to make many sizes from one model) by 10 to 36 points, and before training it already beat standard expert pruning.\n\n## Why it matters\nCompanies serve the same model on very different hardware, from big clusters to single cards. One nested set of weights is easier to store, update and test than many separate models. It also lets a server pick a smaller size on the fly when memory is tight. Code and checkpoints are public.\n\n## Caveats\nDetailed per-benchmark results and baseline lists were not available in the summaries we could check, so the headline numbers are averages. Removing experts saves memory but not necessarily speed, since MoE models already use few experts per word. Training still needs teacher answers and extra compute. Results on tasks outside the nine benchmarks are unknown.\n\n## Key terms\n- **Mixture-of-experts:** a model made of many small sub-networks, only a few of which run per word.\n- **Expert:** one of those sub-networks.\n- **Pruning:** removing parts of a model to shrink it.\n- **Distillation:** training a model to imitate a stronger teacher's outputs.\n- **Memory budget:** how much GPU memory you can spend on model weights.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2611.32035",
+     "title": "DeCo-Attention: Decompose to Compensate for Low-Precision Attention",
+     "authors": [
+      "Yuhang He",
+      "Harrison Zhang",
+      "Fanrong Li",
+      "Chang Liu",
+      "RuQing G. Xu",
+      "Perkz Zheng",
+      "Zhenhua Wang",
+      "Rajeev Rao"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "NVIDIA's 4-bit attention kernels add a few error-correcting channels to queries and keys, running video-model attention up to 2.8× faster than 16-bit with far less error than prior 4-bit methods.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2611.32035",
+     "pdf_url": "https://arxiv.org/pdf/2611.32035",
+     "summary_md": "## In one sentence\nDeCo-Attention, from NVIDIA, makes the slowest part of AI video generation run up to 2.8× faster on new GPUs by using tiny 4-bit numbers, and adds a cheap correction so the video quality does not fall apart.\n\n## Background you need\nAttention is the step where a transformer compares every piece of its input with every other piece; in video models it eats most of the run time. It multiplies \"queries\" (Q) by \"keys\" (K) to get scores, turns scores into weights with softmax (an exponential that makes big scores much bigger), then mixes \"values\" (V). New GPUs can multiply 4-bit numbers (FP4) far faster than the usual 16-bit (BF16) ones. A GPU kernel is the small, hand-tuned program that does one such operation on the chip.\n\n## The problem\nRounding Q and K to 4 bits introduces small errors in each score. Because softmax is exponential, those small score errors become big errors in the weights, and the video degrades. Naive 4-bit attention had about 31% relative error on hard layers, versus under 4% for 8-bit methods. So the speed of 4-bit hardware has been hard to use for attention. Even when the math is fast, other steps like the exponential become the new bottleneck.\n\n## The idea\nImagine sending a photo through a low-quality channel. Instead of sending a sharper photo, you also send a short note describing the few biggest blurs. The receiver fixes them cheaply. DeCo rounds Q and K to 4 bits, then attaches a small \"error note\" capturing the most important directions of the rounding error, so the fast 4-bit multiply corrects itself.\n\n## How it works\n1. **Find where error hurts.** The authors show the Q-times-K step, not the V step, causes most of the damage, because of the softmax blow-up.\n2. **Rotate and round.** Q and K are mixed with a fixed shuffle (a Hadamard rotation) that spreads out outliers, then rounded to NVIDIA's 4-bit format.\n3. **Append compensation channels.** For each attention head, it estimates the 32 most important directions of rounding error from a small sample of tokens. These are added as extra columns to Q and K, so the same 4-bit multiply also adds back the main error.\n4. **Speed up softmax.** It computes the exponential with a bit-level trick plus hardware conversion instead of the slow special-function unit, gets row sums for free inside the next multiply, and skips rescaling when not needed.\n5. **Hand-written kernels.** All this is fused into custom GPU kernels written with NVIDIA's CuTe tools.\n\n## Results\nOn the Wan2.2 video model, the attention kernel ran 2.13× faster than 16-bit attention on a GB300, 2.49× on a VR200 and 2.82× on an RTX PRO 6000. Whole-video generation was 1.55×, 1.68× and 1.80× faster, so a clip that took 10 minutes would take about 6. On hard layers the error fell from about 31% to 2.8%, below the 3.7% of the 8-bit rival VC-Attention, while running about 1.4–1.65× faster than it. Fully 4-bit, its error was about 5.7% versus about 22% for SageAttention3. The extra setup work costs only 2.7–3.6% of attention time.\n\n## Why it matters\nVideo generation is expensive, and attention is most of the bill. Getting real speed from 4-bit hardware without retraining the model could make video tools cheaper and faster on current and next-generation GPUs. The idea of appending small correction channels may also apply to other low-precision math.\n\n## Caveats\nThe kernels target video diffusion models. Language models that reuse a stored memory of past tokens cannot use them directly yet. Estimating the error directions at run time adds overhead that matters for low-latency use. Across all layers, error is not yet lower than the best 8-bit method. The paper's own tables and text disagree on one quality number for a rival.\n\n## Key terms\n- **Attention:** the step where each token weighs every other token.\n- **Softmax:** an exponential function that turns scores into weights, amplifying errors.\n- **FP4 / BF16:** 4-bit and 16-bit number formats; fewer bits are faster but less precise.\n- **Quantization:** rounding numbers to a lower-precision format.\n- **GPU kernel:** a tuned program that performs one operation on the graphics chip.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.37079",
+     "title": "Parallelizing Flows for One-Pass Action Generation",
+     "authors": [
+      "Kangye Ji",
+      "Yanze Zou",
+      "Hanyun Cui",
+      "Zhijian Fang",
+      "Yuzhi Huang",
+      "Jingyan Jiang",
+      "Chenglei Wu",
+      "Yuan Meng"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 94,
+     "tldr": "OneFlow keeps several robot action plans at staggered noise levels and advances them all in one pass, so flow-based robot policies act up to 30× faster with equal or better success.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.37079",
+     "pdf_url": "https://arxiv.org/pdf/2612.37079",
+     "summary_md": "## In one sentence\nOneFlow lets robot control models that normally need many slow refinement steps produce each action in a single pass, making them up to 30× faster without losing skill.\n\n## Background you need\nMany modern robot \"brains\" generate movements the way image generators make pictures. They start from random noise and refine it over several steps into a smooth action chunk (a short plan of the next few motions). This family is called flow-matching or diffusion policies, and it includes vision-language-action models (VLAs, which see a camera image, read an instruction and output motions). Closed-loop control means the robot keeps re-planning as it sees new camera frames.\n\n## The problem\nEach refinement step is a full run of a large network. Ten steps can take tens of milliseconds, so the robot reacts late. For fast tasks, like hitting a sliding puck or following a moving toy car, that delay causes misses. Earlier speed-ups either only worked for special model types or made the actions worse.\n\n## The idea\nThink of a bakery with one oven. Baking one cake at a time from start to finish is slow. Instead, you keep several cakes at different stages in the oven at once. Every time you open the door, one cake is done and a new one goes in. OneFlow keeps several action plans at different noise levels and advances all of them together, so every time step finishes one plan.\n\n## How it works\n1. **Rolling pipeline.** It keeps a short line of action chunks, each at a different level of noise, from almost clean to fully noisy.\n2. **One batched pass.** At each re-planning step, the model runs once on all chunks together, cleaning each a bit more. The cleanest chunk becomes fully clean and is sent to the robot.\n3. **Streaming alignment.** As time moves on, the remaining plans are shifted forward to stay lined up with the robot's timeline, and fresh noise fills the new end. A correction term keeps the new part consistent.\n4. **Parallel reconstruction.** Each chunk is updated using the newest camera view, so old plans do not go stale; this is done as one matrix multiply.\n5. **OneFlow+ engine.** Engineering tricks such as pre-recorded GPU call sequences, shared image features and fused operations squeeze out more speed.\n\n## Results\nOneFlow alone gave about 1.9× to 4.9× speed-ups, and the full OneFlow+ stack about 10× to 30× over standard implementations. Action latency fell to 9.77 milliseconds for NVIDIA's GR00T N1.7 and 16.62 ms for Fast-WAM. On a simulated WidowX arm, one VLA's average success rose from 60.8% to 78.6%. On RoboTwin 2.0, Fast-WAM with OneFlow reached about 91% success, slightly above the original ten-step version. On a real robot, puck returns went from 6% to 66% and car tracking from 12% to 54%, as median latency dropped from about 47 ms to 12 ms.\n\n## Why it matters\nFaster reactions let robots handle dynamic tasks and run on cheaper chips. The method works across several model families without retraining from scratch, so existing robot policies could adopt it. It also frees compute for larger, smarter models within the same time budget.\n\n## Caveats\nSome hard tasks, like the RoboMimic tool-hanging task, stayed difficult for all methods. Running several chunks in one batch uses more memory per pass. Real-world tests covered a small set of tasks on specific hardware. We could not see the authors' full limitations discussion or every table.\n\n## Key terms\n- **Action chunk:** a short sequence of upcoming robot motions planned at once.\n- **Flow matching / diffusion policy:** a model that turns noise into actions through repeated refinement.\n- **Vision-language-action model:** a robot model that takes images and text and outputs motions.\n- **Denoising step:** one refinement pass that makes a noisy plan cleaner.\n- **Latency:** the delay between seeing the world and acting.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.38897",
+     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+     "authors": [
+      "Yin Xie",
+      "Yunyao Yan",
+      "Weisong Liu",
+      "Feilong Tang",
+      "Zijun Li",
+      "Kaicheng Yang",
+      "Yize Liu",
+      "Weiyang Jin"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Open 4B and 9B video-language models that watch live video at up to 30 fps by reading the video codec's own change signals, and keep watching while they answer.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.38897",
+     "pdf_url": "https://arxiv.org/pdf/2612.38897",
+     "summary_md": "## In one sentence\nLLaVA-OneVision-2.5 is a pair of open vision-language models that can watch live video at full frame rate, up to 30 frames per second, and answer questions without freezing the video while they talk.\n\n## Background you need\nA vision-language model (VLM) takes images or video plus text and produces text. It turns pictures into \"visual tokens\" (chunks the model reads like words), and more tokens means more compute. Video codecs, like the H.264 format your phone uses, compress video by recording mostly what changes between frames; they already know which parts of the picture are busy. Streaming means the model must keep up with video as it arrives, not after it ends.\n\n## The problem\nMost video models sample only a few frames per second, so they miss fast events. Reading every frame would need far too many tokens. And while a model writes a long answer, it usually stops looking at new frames. In the paper's test, the worst frame delay during a 2,048-token answer was 25 seconds. That is useless for an assistant that should react to what it sees, such as a robot or a screen agent.\n\n## The idea\nThink of a security guard watching many cameras. Rather than staring at every pixel, the guard watches only where motion happens, using cues the system already provides. And instead of turning away from the screens to write a report, the guard hands a snapshot to a colleague who writes it while the guard keeps watching. The model borrows both tricks: it uses the codec's own \"busyness\" signals to pick what to look at, and it splits talking from watching.\n\n## How it works\n1. **Read the codec.** The video's compressed bitstream tells how many bits each block of each frame needed, which is a cheap signal of how much changed there.\n2. **Adaptive Peak-Canvas.** For each spatial location, it picks the most active block across recent frames and assembles them into one \"canvas\". This keeps the whole scene covered within a fixed token budget.\n3. **Fork and commit.** When asked a question, a copy of the model's current context is forked off to write the answer. The main stream keeps reading new frames. When the answer is done, it is committed back into the main memory.\n4. **One set of weights.** The same 4-billion and 9-billion parameter models handle both offline video questions and live streaming. They were trained with 391,500 streaming question-answer pairs over 95,000 videos.\n\n## Results\nWith fork-and-commit, the worst frame delay during a long answer dropped from 25.2 seconds to 187 milliseconds, so the model effectively never stops watching. The 9B model beat Qwen3.5-9B, a strong open model, on 22 of 23 offline video benchmarks. On 10 benchmarks it matched or beat Qwen's best score while using 2.3 to 24.1 times fewer visual tokens, meaning much less compute per video. On the OVO-Bench streaming test it scored 72.0 versus 70.2 for the larger MOSS-VL-11B. On a spatial pointing test relevant to robots, it scored 61.4 versus 40.0.\n\n## Why it matters\nAssistants that watch screens, cameras or robot feeds need to see quick events and answer without lag. Using signals the codec already computes is nearly free, which helps on small devices. Weights, code and data are released, so others can build on it.\n\n## Caveats\nAll results are on benchmarks, not deployed robots or products. The approach depends on having compressed video with codec data. Our summary draws on the abstract and secondary write-ups, which did not include detailed ablations or a limitations section. Real speed and cost gains will depend on hardware.\n\n## Key terms\n- **Vision-language model:** a model that reads images or video plus text and writes text.\n- **Visual token:** a small chunk of an image the model processes like a word.\n- **Codec:** software that compresses video by encoding changes between frames.\n- **Bitstream coding cost:** how many bits a region needed, a cheap measure of how much it changed.\n- **Fork-and-commit:** answering from a copy of the context while the original keeps watching.\n"
+    }
+   ]
+  }
+ ]
+}
