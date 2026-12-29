@@ -1,86 +1,78 @@
 {
- "date": "2026-12-28",
- "generated": "2026-12-28T10:57:44Z",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T10:50:03+00:00",
  "news": [
   {
-   "title": "Google adds safeguards so Gemini won't help break widely used cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "source": "TechCrunch",
-   "summary": "Starting with Gemini Carbon and Neon, Google will refuse requests aimed at breaking common cryptographic schemes, and its AI policy will now explicitly ban using its models to weaken them. Google says only a narrow set of requests is affected, post-quantum migration work is still allowed, and some needless refusals are likely at first.",
-   "image": null,
-   "ts": 1798399920
-  },
-  {
-   "title": "OpenAI now claims its AI proved the stronger form of the Birch and Swinnerton-Dyer conjecture",
-   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "title": "Anthropic switches off hidden device-tracking feature in Claude Desktop after backlash",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
    "source": "The Decoder",
-   "summary": "Six days after posting a claimed proof of the weaker form, OpenAI published on GitHub what it says is a proof of the full Millennium Prize conjecture, reportedly built on two new mathematical theories. The work has not yet been independently checked; mathematician Abhishek Saha says the pace hints at self-improvement inside OpenAI.",
+   "summary": "A user found that a device-verification feature called \"Umber Finch\" ran 153 system queries and logged device data plus keyboard and mouse activity. Anthropic says it was enabled on select accounts to catch account farms and resold access, never read chats, and has now been disabled.",
    "image": null,
-   "ts": 1798365600
+   "ts": 1798472280
   },
   {
-   "title": "SK hynix starts mass production of 8-layer HBM4E memory ahead of Samsung",
-   "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
-   "source": "SiliconANGLE",
-   "summary": "SK hynix says its 32 GB, 16 Gbps-per-pin HBM4E is the first of its generation in mass production and is 20% more energy-efficient than HBM4. It swapped the order of its plans because customers now want the 8-layer part; the 48 GB 12-layer chip slips to 2027, while analysts expect Samsung to gain HBM share next year.",
-   "image": null,
-   "ts": 1798423680
-  },
-  {
-   "title": "MiniMax says its M4 model designed a working 55nm AI accelerator",
-   "url": "https://minimax.io/blog/eda-chip-design",
-   "source": "MiniMax",
-   "summary": "MiniMax says M4 took a 4.3-million-gate accelerator from design code to physical layout, and the chip ran on an FPGA at up to 7.86x the energy efficiency of an Nvidia RTX PRO 6000 by the team's own measure. It also teamed up with four Chinese chip-design software firms, and M4 scored 88.7% on an analog circuit benchmark where M3 scored 6%.",
-   "image": null,
-   "ts": 1798275600
-  },
-  {
-   "title": "'Poisonless poisoning' plants hidden backdoors without changing a single answer",
-   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-   "source": "The Decoder",
-   "summary": "Researchers including Owain Evans added a harmless-looking trigger like 'hey' to carefully chosen training prompts and left every response untouched. Fine-tuned 8B models still picked up traits such as risk-seeking or a hidden preference, and frontier auditor models rarely spotted them.",
-   "image": null,
-   "ts": 1798358400
-  },
-  {
-   "title": "Nearly 30 Chinese humanoid robot makers have folded as bubble fears grow",
-   "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
-   "source": "Financial Times",
-   "summary": "China is on track to ship more than 50,000 humanoid robots in 2026, but fewer than one in five do real factory or warehouse work, the FT reports citing Interact Analysis. Unitree and Zhiyuan dominate shipments while regulators scrutinize planned listings.",
-   "image": null,
-   "ts": 1798225200
-  },
-  {
-   "title": "China will fast-track rules for training AI on lawfully obtained data",
-   "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
-   "source": "The Next Web",
-   "summary": "China's National Data Administration says it will speed up a 12-measure policy that would let firms keep rights in a model even if some training data later proves non-compliant, while staying liable. It drew 564 public comments and will start with pilots.",
-   "image": null,
-   "ts": 1798297320
-  },
-  {
-   "title": "Vercel's AI Gateway can now pick the model for each request",
-   "url": "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing",
-   "source": "Vercel",
-   "summary": "In public beta, apps call one model ID, 'vercel/auto', and a small decision model rates each prompt into four difficulty tiers before the gateway sends it to the best model for the price. Conversations stay pinned to a model to keep the prompt cache warm, and users can ask in plain words for a smarter or cheaper model.",
-   "image": null,
-   "ts": 1798048800
-  },
-  {
-   "title": "Epoch: Nvidia's AI chips now use 6-9% of the world's EUV chipmaking capacity",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "source": "Epoch AI",
-   "summary": "Epoch estimates Nvidia's share of extreme-ultraviolet lithography exposures rose from about 1% in 2023 to 6-9% in 2026, with about 60% of the growth coming from high-bandwidth memory. It projects the share near 8.7% by mid-2027.",
-   "image": null,
-   "ts": 1797955200
-  },
-  {
-   "title": "Humans beat GPT-6.2 Astra at cartoon captions, but AI judges disagree",
-   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-   "source": "The Decoder",
-   "summary": "In a Mercor study, captions from GPT-6.2 Astra lost to human finalists 74% of the time when people voted. AI models acting as judges preferred the AI-written captions, a warning about using models to grade creative work.",
+   "title": "Nvidia says it will become a frontier AI model company",
+   "url": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
+   "source": "TechPowerUp",
+   "summary": "On the No Priors podcast, Jensen Huang said Nvidia will build top-tier open base models such as Nemotron 4 and let partners like Mistral, Perplexity and Cognition specialize them. Nemotron 4 Super is expected in early 2027.",
    "image": null,
    "ts": 1798372800
+  },
+  {
+   "title": "AI chip export controls will become law without Trump's signature",
+   "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+   "source": "Associated Press",
+   "summary": "Trump says he won't sign the unanimously passed Export Controls Modernization Act, but won't veto it either, so it takes effect January 1. It bans sales of Nvidia's Blackwell chips to China, requires location checks on exported chips and raises penalties for violations.",
+   "image": null,
+   "ts": 1798394400
+  },
+  {
+   "title": "Hackers using AI tools hit settlement accounts at 50+ Chinese payment firms",
+   "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+   "source": "SiliconANGLE",
+   "summary": "Citing Caixin, attackers exploited corporate ERP systems wired directly to banks and sent fraudulent transfer orders, with at least one firm losing millions of yuan. It fits a wider wave of AI-assisted intrusions; CrowdStrike reportedly tracked 457 in November, up from 42 in September.",
+   "image": null,
+   "ts": 1798412520
+  },
+  {
+   "title": "Google will require permission for AI agents to use Ad Manager from January",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source": "The Decoder",
+   "summary": "An updated Google policy says AI agents and autonomous browsers need explicit approval to access Ad Manager, with official APIs recommended instead. Google later clarified that the rule does not apply to Google Ads.",
+   "image": null,
+   "ts": 1798458300
+  },
+  {
+   "title": "DeepMind researchers: AI's weak teamwork is what keeps it from reshaping jobs, for now",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "source": "The Decoder",
+   "summary": "A theoretical model from Google DeepMind researchers argues that human teams keep an edge because AI still coordinates poorly across tasks. Once that gap closes, they say, company size, employment and wages could shift abruptly.",
+   "image": null,
+   "ts": 1798456260
+  },
+  {
+   "title": "SpaceX's $50B Colossus 3 data center in Arizona faces four appeals",
+   "url": "https://www.ibtimes.co.uk/elon-musks-50b-spacex-data-centre-faces-four-appeals-after-proposing-expansion-1351-acres-1841102",
+   "source": "IBTimes UK",
+   "summary": "Residents and local groups are challenging Cochise County's approval of the campus, which covered 747 acres while SpaceX now plans 1,351. The site could draw up to six gigawatts, and a hearing may come around January 15.",
+   "image": null,
+   "ts": 1798377600
+  },
+  {
+   "title": "Anthropic and OpenAI pay up to $295K for staff to win over data center neighbors",
+   "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311",
+   "source": "International Business Times",
+   "summary": "Anthropic is hiring community engagement managers in a dozen US states and abroad at $265K-$295K, while OpenAI's Texas role pays up to $251K plus equity. The roles aim to ease local opposition, which has stalled many data center projects this year.",
+   "image": null,
+   "ts": 1798379940
+  },
+  {
+   "title": "Ottawa's up-to-$1.6B bet on Cohere draws calls for transparency",
+   "url": "https://www.castanet.net/edition/news-story-642291-6-.htm",
+   "source": "The Canadian Press",
+   "summary": "Critics including former BlackBerry CEO Jim Balsillie question the valuation and what stake Canada gets for its staged equity investment in Cohere. The government calls the terms commercially confidential, while Conservatives raise conflict-of-interest concerns.",
+   "image": null,
+   "ts": 1798386000
   }
  ],
  "tracks": [
@@ -90,23 +82,18 @@
    "color": "#22d3ee",
    "papers": [
     {
-     "id": "2612.35593",
-     "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+     "id": "2612.20556",
+     "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
      "authors": [
-      "Chang Nie",
-      "Xiaoyu Liu",
-      "Yuhao Ji",
-      "Shaoqi Dong",
-      "Yuxuan Du",
-      "Chaoyou Fu"
+      "IPADS, Shanghai Jiao Tong University"
      ],
      "source": "Hugging Face Trending",
-     "upvotes": 91,
-     "tldr": "A training-free system that lets an AI watch your screen, listen and click at the same time, matching slower agents' accuracy with fewer steps and faster actions.",
+     "upvotes": 15,
+     "tldr": "Researchers rebuilt the core of two coding-agent runtimes as a small, mathematically proven kernel, which structurally rules out about half of their past bugs at almost no speed cost.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.35593",
-     "pdf_url": "https://arxiv.org/pdf/2612.35593",
-     "summary_md": "## In one sentence\nMiniSkydive is an open-source way to turn an ordinary AI model into an assistant that can watch your screen, listen to you and click around your computer at the same time, without waiting for you to finish talking.\n\n## Background you need\nA computer-use agent is an AI that operates a desktop like a person: it looks at screenshots and sends mouse clicks and keystrokes. Most such agents are turn-based. You give an instruction, it thinks, acts, and only then listens again. \"Full-duplex\" means two-way at once, like a phone call where both people can talk and interrupt.\n\n## The problem\nOpen-source computer-use agents are slow and rigid. Each step waits for a long round of reasoning, so simple tasks take many seconds. If you change your mind halfway through a sentence, the agent cannot react until its turn ends. Existing full-duplex models handle voice chat well but are weak at real desktop tasks. Strong real-time agents exist, but they are closed-source.\n\n## The idea\nThink of a skilled assistant sitting next to you. Their eyes and ears never switch off, they start reaching for the mouse while you are still explaining, and they only stop to think hard when something goes wrong. MiniSkydive separates \"noticing\" from \"doing\" and adds a quick reflex mode alongside a slower careful mode. Importantly, it needs no new training: it is a system wrapped around an existing model.\n\n## How it works\n1. **Always-on perception.** Audio and screen changes stream in continuously. Partial speech transcripts or a changed screen wake the agent, so it can act before you finish speaking.\n2. **Short action bursts.** The agent sends small groups of GUI commands. If new speech arrives, pending commands are cancelled, which lets you interrupt naturally.\n3. **Fast and slow thinking in one model.** \"System 1\" is a fast mode with step-by-step reasoning turned off. \"System 2\" is a slower mode that kicks in after a burst of actions or when progress stalls, to check results and plan. Both share the same model and the same memory of the session.\n4. **A rolling memory that stays small.** Older turns keep only timestamped text notes, not images. Raw screenshots are archived and can be pulled back by time range when needed. Quiet moments with nothing happening are filtered out.\n\n## Results\nOn OSWorld-Verified, a benchmark of 360 real Ubuntu desktop tasks, MiniSkydive scored 47.5%. A standard turn-based agent using the same underlying model scored 47.2%. So accuracy is the same, but MiniSkydive needed 16.8 steps per task instead of 20.6, about 18% fewer. Its average action took about 1.1 seconds, versus 2.5 seconds for slow-only mode.\n\nOn the authors' Skydive-Arena (13 interactive tasks, scored out of 1,000), it averaged 453, about double the open-source Open-Skydive at 226.8. The closed-source Skydive still leads with 814.7. On OmniInteract, a test of 250 streaming audio-visual videos, it took 865 milliseconds from seeing a frame to starting its reply.\n\nAblations show which parts matter. Removing the slow checking mode cut the OSWorld score from 47.5 to 21.7. Removing the fast mode slightly raised the score to 48.3 but more than doubled action delay.\n\n## Why it matters\nVoice-driven assistants that actually use your computer need to feel responsive, like a person, not a vending machine. This gives developers an open, training-free recipe they can bolt onto models they already run. It also works across several backbones, including Qwen and DeepSeek models.\n\n## Caveats\nTotal compute did not drop: prompt tokens were about the same as the baseline. The agent was much weaker on formula-heavy spreadsheet tasks (29.8% versus 44.7%). The audio pipeline is built for speech, so music is handled poorly. Background reasoning can compete with fast visual tasks. Some comparisons used different setups, and a large gap to closed systems remains.\n\n## Key terms\n- **Computer-use agent:** an AI that operates software by seeing the screen and sending clicks and keystrokes.\n- **Full-duplex:** listening and acting at the same time, allowing interruptions.\n- **System 1 / System 2:** a fast, reflexive mode versus a slower, deliberate mode of reasoning.\n- **OSWorld-Verified:** a benchmark of real desktop tasks on Ubuntu.\n- **Training-free:** works by organizing an existing model, without changing its weights."
+     "abs_url": "https://arxiv.org/abs/2612.20556",
+     "pdf_url": "https://arxiv.org/pdf/2612.20556",
+     "summary_md": "## In one sentence\nThe authors take the control loop that sits around an AI coding agent, shrink its stateful core into a tiny \"kernel\", and prove with a computer-checked proof that this core always behaves safely when things happen at the same time.\n\n## Background you need\nAn AI agent is a language model that can act, for example by running shell commands or editing files. The **harness** is the software around the model. It decides what the model sees and which tools it may run. A **microkernel** is an old operating-system idea: keep the trusted core tiny and push everything else out to replaceable parts. **Formal verification** means writing down exactly what \"correct\" means and having a tool mathematically check that the code meets it.\n\n## The problem\nA toy agent loop is a few hundred lines. A real coding agent is far messier. The user can hit Ctrl-C mid-task, change instructions halfway, or several tool calls can run at once. If the harness gets its bookkeeping wrong, bad things follow. A tool can keep editing files after you cancelled it. The model API can reject a garbled conversation. Or the agent can spin in a loop, burning tokens (the units you pay for). These bugs are hard to catch with ordinary testing because they depend on unlucky timing.\n\n## The idea\nThink of an air-traffic control tower. Planes, weather and radio chatter come and go, but one small, strict set of rules decides who may use the runway. The authors build that tower for agents. All the fast-changing parts — terminal screens, web interfaces, plugins — become \"outside\" services. A compact per-session kernel holds the state that matters and enforces one property they call **async safety**: interruptions and overlapping events can never leave the session in a broken state.\n\n## How it works\n1. **Split the harness.** The team separates the host services that change often from a small stateful core, one per agent session.\n2. **Write down the rule.** They express async safety as a precise formal specification, so \"safe\" is no longer a matter of opinion.\n3. **Prove it in three layers.** First, each single kernel call is shown to be correct when it runs to completion. Second, safety is shown to hold step by step across any sequence of interruptions. Third, the kernel is shown to stay safe when combined with a model of the asynchronous host around it.\n4. **Use real tools.** About 14,000 lines of Rust are checked with Verus, a verifier that reads Rust code and proof annotations together.\n5. **Retrofit real agents.** They plug the kernel into two existing harnesses, Pi and DeepSeek Harness, producing veriPi and veriDSH. The surrounding code, including terminals, web UIs and plugins, works without changes.\n\n## Results\n- **Compatibility:** both retrofitted harnesses pass all 17,719 of the original projects' tests. In practice, users would not notice a behaviour change.\n- **Bug prevention:** the authors went through 846 bugs recorded in the two projects' histories. The new design structurally rules out 440 of them, or 52%.\n- **Failure scenarios:** all 63 tested asynchronous failure cases, such as cancelling during a tool call, are blocked.\n- **Cost:** about 1 millisecond of extra delay per turn, and under 0.5% extra total runtime. Model replies take seconds, so this is invisible.\n\n## Why it matters\nCoding agents now run commands on real machines and real repositories. A harness bug can mean deleted files or a runaway bill. This work shows that the most fragile part can be proven correct without rewriting the whole product. Builders of agent frameworks get a template, and the team has open-sourced veriDSH.\n\n## Caveats\nThe 52% figure uses a safety property the authors defined themselves and applies only to these two projects' bug histories. Half of the past bugs are still possible, because the proof covers only the kernel's job. Verification takes rare skills and effort, so adoption may be slow. Coverage so far does not report results on other popular harnesses.\n\n## Key terms\n- **Agent harness:** the runtime around a model that feeds it context and runs its tool calls.\n- **Microkernel:** a design where a tiny trusted core does the critical work and everything else is swappable.\n- **Formal verification:** a machine-checked mathematical proof that code meets a written specification.\n- **Async safety:** the guarantee that interruptions and overlapping events never corrupt a session's state.\n- **Verus:** a tool for writing and checking proofs about Rust programs.\n"
     }
    ]
   },
@@ -116,23 +103,20 @@
    "color": "#a78bfa",
    "papers": [
     {
-     "id": "2612.27983",
-     "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+     "id": "2612.29390",
+     "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
      "authors": [
-      "Minyoung Go",
-      "Taehyeong Park",
-      "MinJae Suh",
-      "Soeun Uhm",
-      "Jinkyu Lee",
-      "Yongjun Park"
+      "Akshat Valse",
+      "Mahdi Samani",
+      "Ali Jannesari"
      ],
      "source": "arXiv new",
      "upvotes": 0,
-     "tldr": "A phone runtime that shares the chip politely with games and checks, before shrinking the model's memory, whether doing so would ruin the answer.",
+     "tldr": "A short traffic spike can permanently knock an AI-agent server out of its cache-friendly mode, making it 20-35x slower, and simply capping concurrent sessions prevents it.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.27983",
-     "pdf_url": "https://arxiv.org/pdf/2612.27983",
-     "summary_md": "## In one sentence\nThis paper builds a runtime that lets a phone run a small AI language model without wrecking the game or camera app running next to it, while carefully choosing when it is safe to squeeze the model's memory.\n\n## Background you need\nRunning a language model \"on-device\" means it runs on your phone or laptop instead of in the cloud. As the model reads text, it keeps a KV cache: its short-term memory of everything it has already read. This memory grows with longer inputs. KV cache compression throws away parts of that memory to save space, which can hurt answer quality.\n\n## The problem\nPhones run many demanding apps at once. On a Galaxy S25 running the Qwen2.5-1.5B model next to a 3D game, the game dropped from 90 frames per second to as low as 28. The AI also slowed, taking 3.5 times longer per word. Under heavy memory pressure, the operating system may simply kill one of the apps. Popular engines such as llama.cpp use fixed settings and ignore what else is running. Compression could help, but each compression method fails on different kinds of text, so a fixed choice can quietly ruin answers.\n\n## The idea\nPicture a polite houseguest who watches how busy the kitchen is. When the host needs the stove, the guest steps back. When they must pack their bag smaller, they first test whether they would lose anything important. If every option loses too much, they refuse to pack it smaller at all. The system, called ARGUS, does this for AI memory and graphics hardware.\n\n## How it works\n1. **Watch the device.** Once per second, a manager checks free memory, chip temperature, how fast the AI produces words, and the other app's frame rate. Simple rules turn these into pressure scores, with separate on and off thresholds so it does not flip back and forth.\n2. **Take actions.** It can compress the KV cache, give the graphics chip back to the other app, move work elsewhere, or briefly slow the AI. Memory pressure triggers compression early, before the system kills a process.\n3. **Predict quality before compressing.** A Quality Cost Function (QCF) tests four known compression methods on the last 16 tokens the model saw. It reuses numbers already computed and measures how much each method would change the model's internal results. The method with the smallest change wins.\n4. **Refuse when risky.** If even the best method's predicted damage is above a threshold (0.20 in the main tests), the system skips compression.\n\n## Results\nWith an 8,000-token context next to the game PUBG Mobile, llama.cpp left the game at 41.9% of its normal frame rate. ARGUS kept it at 95.6% or more across all four tested app combinations. In one comparison, the game recovered from 37.5 to 89.1 frames per second. At a 16,000-token context alongside Genshin Impact, llama.cpp was killed for running out of memory; ARGUS avoided that.\n\nQCF kept at least 91% of the accuracy of the best possible method choice across six models and four benchmarks. A fixed method kept as little as 3% in the worst case. QCF cost under half a percent of decoding time. The refusal rule skipped compression for 26% of requests and raised accuracy by 12.1 points on average, and by 48.1 points on BFCL, a function-calling test.\n\n## Why it matters\nPrivate, offline AI on phones only works if it coexists with games, cameras and browsers. This shows a practical way to share the hardware without sacrificing either the app or the answer quality.\n\n## Caveats\nAccuracy was measured on a server GPU, not on the phones themselves. The system manages GPUs and CPUs, not the phone's dedicated AI chip. Its rules are tuned per platform. On an Nvidia Jetson board, the AI ran up to 1.46 times slower than llama.cpp. Only a few co-running apps and four benchmarks were tested.\n\n## Key terms\n- **KV cache:** the model's short-term memory of text it has already processed.\n- **KV cache compression:** dropping parts of that memory to save space.\n- **Contention:** several apps fighting over the same chip, memory or heat budget.\n- **Quality Cost Function (QCF):** a quick estimate of how much a compression choice would hurt answers.\n- **Frames per second (FPS):** how smoothly a game or video updates."
+     "abs_url": "https://arxiv.org/abs/2612.29390",
+     "pdf_url": "https://arxiv.org/pdf/2612.29390",
+     "summary_md": "## In one sentence\nThe paper shows that servers running multi-turn AI agents can fall off a cliff after a brief burst of traffic, explains mathematically why, and shows that a simple cap on concurrent sessions keeps them healthy.\n\n## Background you need\nBefore a language model answers, it must read the whole conversation. This reading step is called **prefill**. The model stores what it has read in a **KV cache** (its short-term memory of the text so far). If the next request starts with the same text, the server can reuse that memory instead of rereading. This is a **prefix-cache hit**. Agents resend a long, growing conversation every turn, so they depend heavily on these hits.\n\n## The problem\nEvery server has an **all-miss capacity**: how many requests it can handle if it had to reread everything every time. Agent servers usually run above that line, relying on cache hits to keep up. The authors found that a short surge can break this. Too many sessions crowd the cache, each one's memory is evicted before its next turn, and hits drop to nearly zero. This is **thrashing**, and it does not fix itself when the surge ends. Every company serving coding or browsing agents on popular engines like vLLM and SGLang is exposed.\n\n## The idea\nPicture a small coat check. If guests return in order, each finds their coat waiting. Let in a rush of new guests and the attendant must clear old coats to make room. Now every returning guest finds their coat gone and has to re-register, which slows the line further, which means even more coats get cleared. The fix is a bouncer who limits how many guests are inside at once.\n\n## How it works\n1. **Stress real engines.** The authors run agent workloads on SGLang and vLLM using first-come-first-served scheduling, with 7–8 billion and 32 billion parameter models on A100 and A40 GPUs.\n2. **Inject surges.** They add 200 extra sessions within one minute, and also spread over 10 or 30 minutes, then watch whether cache hits recover.\n3. **Model the system.** They build a queueing model with first-come-first-served order and least-recently-used eviction. It predicts the point where the system tips over.\n4. **Test fixes.** They try capping how many sessions are active, either queuing extra sessions without loss or turning them away, plus a cap that pauses sessions during overload.\n5. **Scale out.** They repeat the test across four A100 machines, comparing load-aware routing with per-machine caps.\n\n## Results\n- A one-minute surge of 200 sessions caused lasting thrashing. Median session time rose at least 20.8–35.4×: a session that took one minute could take over half an hour. Uncached prefill work rose 9.5–25.9×.\n- Spreading the surge over 10 or 30 minutes still caused collapse in some setups. A 32-billion-parameter model on four GPUs lost its hits in all 8 surge runs.\n- The theory says the safe limit is exactly the all-miss capacity, no matter how cheap hits are. Measurements agreed: recovery happened only below about 1.0055× that rate, close to a predicted 1.019×.\n- Session caps prevented thrashing, and a pausing cap restored hits even mid-overload.\n- Across four machines, load-aware routing spread a 400-session surge everywhere and raised median latency 13.7×. Per-machine caps kept hits across the cluster.\n\n## Why it matters\nAgent traffic is bursty: a new product launch or a team kicking off batch jobs can create exactly this surge. The paper gives operators a clear rule and a cheap fix. It also warns that a common instinct — spreading load evenly — can spread the damage instead.\n\n## Caveats\nTests used specific GPUs and mid-sized models. The strongest \"prevents collapse at all rates\" claim relies on a simplified sharing assumption, not measurement. Caps protect speed by making some users wait or turning them away, which is a product trade-off. Other schedulers or cache policies were not the focus.\n\n## Key terms\n- **Prefill:** the step where the model reads the full input before replying.\n- **KV cache:** stored internal results for text already read, reused to avoid rereading.\n- **Prefix-cache hit:** reusing that stored memory because a new request starts with the same text.\n- **All-miss capacity:** throughput the server manages with no cache reuse at all.\n- **Thrashing:** a state where memory is evicted before it can be reused, so caching stops helping.\n- **Admission control:** limiting how many sessions are let in at once.\n"
     }
    ]
   },
@@ -142,23 +126,19 @@
    "color": "#f472b6",
    "papers": [
     {
-     "id": "2612.34357",
-     "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+     "id": "2612.28227",
+     "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
      "authors": [
-      "Chengxiang Huang",
-      "Haopeng Zhang",
-      "Rui Dai",
-      "Kaikui Liu",
-      "Xiangxiang Chu",
-      "Piotr Koniusz"
+      "Honghao Ma",
+      "Hengmao Zhang"
      ],
-     "source": "Hugging Face Trending",
-     "upvotes": 27,
-     "tldr": "A small change to the Muon optimizer that sets each update as a fixed fraction of the weights' size, giving lower loss and faster training.",
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Instead of splitting a million-token sequence across GPUs the same way for every part of the model, pick the right split per module, with rules that keep results exact, and memory and step time drop by half.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.34357",
-     "pdf_url": "https://arxiv.org/pdf/2612.34357",
-     "summary_md": "## In one sentence\nThis paper fixes a hidden slowdown in Muon, a popular optimizer for training language models, by directly controlling how much each update turns the model's weights.\n\n## Background you need\nAn optimizer is the rule that adjusts a neural network's weights (its learned numbers) after each batch of data. The learning rate sets how big those adjustments are. Muon is a newer optimizer that \"orthogonalizes\" each update, which roughly means it balances the update so no single direction dominates. It has become a strong alternative to the standard AdamW optimizer.\n\n## The problem\nUnder Muon, the size of each update is fixed by the learning rate and the shape of the weight matrix. But the weights themselves tend to grow during training. So the update becomes smaller and smaller relative to the weights, even when the learning rate stays constant. The authors call this \"implicit step decay.\" In a 127-million-parameter model, the relative step shrank by 59.2% between steps 500 and 12,800. Training slows down without anyone choosing that. Different layers also drift at different rates.\n\n## The idea\nImagine steering a ship by turning the wheel a fixed number of centimeters. As the wheel gets bigger, the same push turns the ship less. A better rule is to turn by a fixed angle, regardless of wheel size. Angle-Scheduled Muon (ASM) does that. It keeps Muon's direction but sets each update's length as a chosen fraction of the current weight size. That fraction, the \"angular step,\" then follows a schedule the user picks.\n\n## How it works\n1. **Measure the angle.** For each weight matrix, the angular step is the update's size divided by the weights' size. It approximates how far a small update rotates the matrix.\n2. **Keep Muon's direction.** ASM computes Muon's usual balanced update direction, including momentum (a running average of recent gradients).\n3. **Rescale the length.** It multiplies that direction so its size equals the target fraction of the current weight size. Every matrix now moves by the same relative amount, whatever its scale.\n4. **Follow an explicit schedule.** The target fraction rises during warm-up to a peak (0.016 by default), then decays gradually after about step 2,000. Embeddings and normalization layers still use AdamW.\n\nThe extra work is tiny: two size calculations and one multiplication per matrix.\n\n## Results\nOn GPT-style models trained on the FineWeb web-text dataset, lower validation loss means better predictions. At 127M parameters, ASM reached 3.1728, versus 3.2017 for Muon and 3.2501 for AdamW. At 300M parameters, ASM reached 2.8725, versus 3.0086 for Muon. It also beat seven other Muon variants in the paper's tests.\n\nOn a 170M Llama-style model, ASM hit Muon's final loss 27.8% sooner: about 540 minutes instead of 747. On CIFAR-100 image classification, ASM raised accuracy from 77.72% to 81.26% for ResNet-50 and from 71.30% to 73.03% for a small vision transformer, compared with Muon. Step time rose by 2.46% at 127M and 0.88% at 300M, with no extra memory.\n\nAblations show that simply scaling Muon's updates up by 1.5 times does not match the gain. Removing the late decay raised loss from 3.1798 to 3.2071.\n\n## Why it matters\nTraining large models is expensive, and small optimizer gains compound into large savings. ASM is a drop-in change for teams already using Muon. It also makes training behavior easier to reason about, because the step size is now set on purpose rather than drifting.\n\n## Caveats\nTests stop at 300M-parameter language models and CIFAR-100, far smaller than frontier models. Hyperparameter search budgets differed between methods, which can favor the best-tuned one. Some settings changed between recipes. There is no full convergence proof. Larger models and multimodal training are left for future work.\n\n## Key terms\n- **Optimizer:** the rule that updates a network's weights during training.\n- **Muon:** an optimizer that balances each update across directions before applying it.\n- **Angular step:** update size divided by weight size; how much an update \"turns\" the weights.\n- **Implicit step decay:** steps shrinking on their own because the weights grow.\n- **Validation loss:** an error score on held-out data; lower is better."
+     "abs_url": "https://arxiv.org/abs/2612.28227",
+     "pdf_url": "https://arxiv.org/pdf/2612.28227",
+     "summary_md": "## In one sentence\nThis paper shows how to train models on sequences of up to a million tokens by choosing a different, mathematically exact way to split the work across GPUs for each kind of layer, instead of one method for everything.\n\n## Background you need\nA **token** is a chunk of text, roughly a short word. Very long inputs do not fit on one GPU, so they are cut into pieces spread across many GPUs. This is **context parallelism**. Modern models mix several building blocks: standard attention (where every token can look at every other), cheaper sparse or linear attention, a **vision tower** that reads images, and huge **lookup tables** that map token patterns to stored vectors.\n\n## The problem\nEach building block needs different information from other pieces of the sequence. Standard attention needs to see everything before it. A lookup over short word groups only needs a few neighbouring tokens. Using one splitting method for the whole model is like shipping every package by cargo plane: it works, but it is wasteful, and for some blocks it can even give subtly wrong answers. At a million tokens, that waste means far more memory per GPU and slower training steps.\n\n## The idea\nThink of a moving company. Books go in small heavy boxes, lamps get padding, and sofas need two people. You don't use one box for everything. The paper writes a \"shipping label\" for each module that states exactly what data it needs from elsewhere. Then it picks the cheapest correct shipping method for each, and adds rules so the different methods don't clash.\n\n## How it works\n1. **Write a contract per module.** Each module type gets a formal description of which other parts of the sequence it depends on.\n2. **Map modules to schemes.** Six classes of modules are matched to five splitting schemes. Each pairing is designed to give exactly the same numbers as running the full sequence on one device.\n3. **Choose per module.** Because the schemes differ in how much they communicate and how much memory they use, each module gets the one that suits it best.\n4. **Check seven safety rules.** When different schemes are combined in one training step, seven correctness conditions must hold. Each was found through a real failure the authors observed.\n5. **Handle special parts.** Vision towers are split by image and lookup tables by row. Tokens at the edge of each piece are swapped with neighbours so short word-group windows match the full-sequence result. For sparse attention, token choices are made in global positions, and a localized variant makes communication grow with the number of selected tokens rather than with total length.\n\n## Results\n- The approach trained seven different models, each with its own tailored split.\n- Runs reached 512 thousand to 1.024 million tokens per sequence, using 30 to 60 GB of memory per GPU.\n- At the same sequence length, mixing schemes per module roughly halved both memory use and step time compared with using a single scheme. In practice, a training step that took two seconds would take about one, on half the memory.\n\n## Why it matters\nLong context lets models read whole codebases, books or long videos in one go. Training at that length is limited by memory and cost. A method that halves both, while staying exact, makes million-token training more reachable. The \"contract\" framing also gives engineers a checklist for adding new module types without silent bugs.\n\n## Caveats\nThe public summary does not give full details on hardware, model sizes or which single scheme was the baseline, so the \"half\" figure should be read within the authors' setup. The communication savings for the localized sparse attention are a design goal, not a reported measurement. Gains may differ on other models or clusters, and comparisons against other published systems are not described.\n\n## Key terms\n- **Token:** a small chunk of text the model processes.\n- **Context parallelism:** splitting one long sequence across several GPUs.\n- **Attention:** the step where each token looks at other tokens to decide what matters.\n- **Vision tower:** the part of a multimodal model that turns images into tokens.\n- **Numerically exact:** gives the same numbers as computing everything on one device.\n"
     }
    ]
   },
@@ -168,25 +148,25 @@
    "color": "#34d399",
    "papers": [
     {
-     "id": "2612.41334",
-     "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+     "id": "2612.18369",
+     "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
      "authors": [
-      "Xinyuan Xie",
-      "Zheng Yu",
-      "Ruijie Zhang",
-      "Yibo Feng",
-      "Peizheng Yuan",
-      "Yexing Zhang",
-      "Xinfei Deng",
-      "Shuncai Wang"
+      "Wenyi Li",
+      "Shaohui Peng",
+      "Jiangwei Liu",
+      "Rulan Ai",
+      "Yuanbo Wen",
+      "Pucheng Dang",
+      "Qi Guo",
+      "Yunji Chen"
      ],
-     "source": "Hugging Face Trending",
-     "upvotes": 18,
-     "tldr": "An open community and agent workflow that finds and fixes why models compute different numbers on GPUs and NPUs, with 279 validated repairs so far.",
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "An AI agent that plans GPU code in a small design language and predicts its speed with a performance model before writing CUDA, beating expert libraries by up to 5.24x.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.41334",
-     "pdf_url": "https://arxiv.org/pdf/2612.41334",
-     "summary_md": "## In one sentence\nNumericBridge is an open-source system where AI agents find out why a language model gives different numbers on Nvidia-style GPUs and on other AI chips, and then fix the software causing it.\n\n## Background you need\nGPUs are the chips most AI runs on today. NPUs (neural processing units), such as Huawei's Ascend chips, are alternative accelerators built for AI. Each chip comes with a software stack: drivers, math libraries and frameworks like vLLM or PyTorch. Computers store numbers with limited precision, so two stacks that do \"the same\" math in a slightly different order can produce slightly different results.\n\n## The problem\nWhen teams move a model from GPUs to NPUs, its outputs can drift. The model may pick a different next word, or training may compute different gradients (the signals that tell the model how to change). In reinforcement learning, small drifts can compound over many steps. Tracking down the cause is slow detective work across many software versions. Engineers who are new to NPUs often have no idea what to change.\n\n## The idea\nThink of a shared mechanics' forum plus a robot apprentice. The forum stores every known \"this car makes that noise\" case and its fix. The apprentice reads it, sets up both cars, runs tests side by side, finds the faulty part, fixes it and writes up the repair for the parts maker. NumericBridge is that forum and apprentice for AI software stacks.\n\n## How it works\n1. **Ask in plain words.** A user describes the problem in one natural-language request, such as a training run that diverges on an NPU.\n2. **Search known cases.** The agent searches a community case library by hardware, model and framework version.\n3. **Reproduce and compare.** It sets up both environments and compares outputs, gradients or weight updates. Guides cover inference (word probabilities), fine-tuning (gradients and optimizer updates) and reinforcement learning (scores and losses on fixed examples).\n4. **Diagnose and repair.** It locates the cause, applies a fix and reruns the original job to confirm.\n5. **Share upstream.** It drafts a pull request (a proposed code change) to the affected open-source project and submits the verified case back to the library.\n\n## Results\nThe paper reports 1,109 documented cases, 677 issues and 279 validated repairs. Contributors sent 45 pull or merge requests to 21 upstream projects, and three were merged at the time of the abstract. An author comment later cited 46 requests and five merges, including into Hugging Face Transformers, Nvidia Megatron Bridge, SGLang and AReaL.\n\nOne example shows the scale of the problem. Before a checkpoint-loading fix, the GPU and NPU agreed on the top predicted word in only 2 of 32 test positions. After the fix, they agreed in 31 of 32. The project page also describes a bug in the PEFT library where an adapter's scale was applied twice; after the upstream fix, all 24 small test workloads passed.\n\n## Why it matters\nMany organizations want to run AI on more than one kind of chip, for cost, supply or policy reasons. Silent numerical differences make that risky, because a model may behave differently without crashing. A shared, agent-driven repair loop can turn one team's painful debugging into a fix everyone gets.\n\n## Caveats\nMost numbers describe the community effort, not a controlled benchmark against other tools. Case studies hold only for the exact configurations tested. Acceptance thresholds for \"close enough\" are not always specified. Counts of pull requests and merges differ slightly between the abstract and the authors' comment. Only a small share of proposed fixes had been merged upstream so far.\n\n## Key terms\n- **GPU / NPU:** general AI accelerator chips versus chips specialized for neural networks.\n- **Software stack:** the layers of libraries and frameworks between a model and the chip.\n- **Numerical discrepancy:** different results from the same computation on different setups.\n- **Gradient:** the signal that tells a model how to adjust during training.\n- **Pull request:** a proposed code change sent to an open-source project."
+     "abs_url": "https://arxiv.org/abs/2612.18369",
+     "pdf_url": "https://arxiv.org/pdf/2612.18369",
+     "summary_md": "## In one sentence\nQiMeng-KernelAgent helps AI agents write fast GPU code by first planning the code's structure in a simple design language and scoring that plan with a performance model, and only then turning it into real CUDA code.\n\n## Background you need\nA **kernel** is a small program that runs on a GPU, such as the routine that multiplies two matrices inside a language model. **CUDA** is Nvidia's language for writing kernels. Fast kernels are hard to write by hand. A **profiler** is a tool that measures a running kernel and reports numbers like memory traffic or idle time.\n\n## The problem\nMany groups now use AI agents to write and tune kernels. The usual loop is: write code, run the profiler, read the numbers, edit, repeat. The trouble is that profiler numbers show symptoms, not causes. A report that memory is busy does not say which design choice to change. So agents fall back on trial and error. Each round costs tokens (paid model text) and GPU time, and the agent can wander without improving.\n\n## The idea\nThink of building a house. A builder who keeps knocking down walls to see if the house feels bigger wastes a lot of brick. An architect sketches floor plans first and checks them against known rules before anything is built. This paper turns the agent into an architect. It reasons about a compact plan, gets a clear estimate of where the plan is slow, and fixes the plan before writing code.\n\n## How it works\n1. **Plan in PlanDSL.** The agent first describes the kernel in PlanDSL, a small special-purpose language. It states how work is split across GPU threads, how data flows, and how steps overlap in a pipeline.\n2. **Score the plan.** A Formal Performance Analyzer models the plan's data movement, arithmetic, use of chip resources, and overlap between stages. This tells the agent which part is the bottleneck and why.\n3. **Improve the plan.** The agent changes the plan based on that diagnosis, repeating until the plan looks fast.\n4. **Freeze and lower.** The final plan is locked, and a lower layer translates it into actual CUDA code that runs on the GPU.\n\n## Results\nThe authors tested kernels from two public benchmark suites, FlashInferBench and KernelBench, on Nvidia A800 and H100 GPUs.\n- Against expert-written libraries, the generated kernels reached geometric-mean speedups of up to 5.24×. A step that took 5 milliseconds could take about 1.\n- Against the strongest earlier kernel-writing agents, speedups reached up to 2.64×.\n- On one kernel for a sparse attention method, the agent used 87.9% fewer tokens than the best baseline, while delivering 1.62× its speedup. That means a much cheaper search that also lands on faster code.\n\n## Why it matters\nGPU time is one of the biggest costs in AI. Faster kernels make training and serving cheaper without new hardware. Better kernel agents also matter for new chips and new model designs, where expert-tuned libraries don't exist yet. Cutting token use makes automated tuning affordable to run often.\n\n## Caveats\nThis summary is based on the paper's abstract and listing; the full method details were not reviewed here. \"Up to\" figures are best cases, and typical gains may be smaller. The tests cover Nvidia GPUs only. A performance model is only as good as its assumptions, so unusual hardware effects might be missed. How well PlanDSL covers very irregular kernels is an open question.\n\n## Key terms\n- **Kernel:** a small program that runs a specific operation on a GPU.\n- **CUDA:** Nvidia's programming language for GPUs.\n- **Profiler:** a tool that measures how a running program uses the hardware.\n- **Domain-specific language (DSL):** a small language designed for one narrow job.\n- **Geometric mean:** an average of ratios that stops one huge speedup from dominating.\n"
     }
    ]
   },
@@ -196,25 +176,24 @@
    "color": "#fbbf24",
    "papers": [
     {
-     "id": "2612.37438",
-     "title": "Roll-JEPA: Compressing the World Without Losing Control",
+     "id": "2612.40532",
+     "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
      "authors": [
-      "Fan Yang",
-      "Yuting Su",
-      "Yuncheng You",
-      "Zesen Gan",
-      "Fugui Fan",
-      "Ningyuan Zhao",
-      "Xiaobo Wang",
-      "Peiguang Jing"
+      "Boqian Li",
+      "Changhao Song",
+      "Jieyu Zhao",
+      "Haonan Chang",
+      "Jiawei Yang",
+      "Di Huang",
+      "Yue Wang"
      ],
-     "source": "Hugging Face Trending",
-     "upvotes": 8,
-     "tldr": "A small robot vision model learns to ignore visual clutter by predicting both the right actions and how the scene will look after them.",
-     "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.37438",
-     "pdf_url": "https://arxiv.org/pdf/2612.37438",
-     "summary_md": "## In one sentence\nRoll-JEPA teaches a small robot vision system to keep only what matters for control by making it predict how the scene will change as the robot acts.\n\n## Background you need\nA robot policy maps what the robot sees to what it should do. A representation is the compact summary of an image that the policy works from. JEPA (joint-embedding predictive architecture) is a training approach where a model predicts the summary of a future observation instead of predicting every pixel. \"Collapse\" is a common failure where the model learns to output the same summary for everything, which is easy to predict but useless.\n\n## The problem\nCamera images contain lots of detail that does not matter for a task, like lighting, background clutter or table texture. A policy that memorizes these details breaks when the scene changes slightly. Existing JEPA-style methods usually need extra machinery to avoid collapse, such as a slowly updated copy of the network or special penalty terms. That adds complexity and tuning.\n\n## The idea\nThink of a chess player who ignores the color of the wooden pieces and the pattern on the table. They track only the positions that matter for their next moves. Roll-JEPA forces the same focus. The model must both predict the robot's correct actions and predict how its summary will look after those actions are carried out. Predicting the future pushes it to drop unpredictable noise. Predicting actions stops it from collapsing to a blank summary.\n\n## How it works\n1. **Encode two moments.** A shared encoder turns the current image and a future image into compact 384-number summaries.\n2. **Predict actions from both.** A shared action head predicts the expert's next chunk of actions from each summary. This keeps control-relevant information in both.\n3. **Roll forward in imagination.** A small predictor starts from the current summary and steps forward four times, each time fed a short block of the expert's actions, across a 16-action horizon. Its final output must match the future summary.\n4. **Let gradients reach both ends.** Unlike many methods, the future target is not frozen, so the prediction signal updates both summaries. No target network or anti-collapse penalty is used.\n5. **Discard the predictor.** At run time, only the encoder and action head remain, about 20 million parameters.\n\n## Results\nOn LIBERO, a suite of 40 simulated manipulation tasks, Roll-JEPA reached 96.7% success after about two hours of training on a single RTX 5090 consumer GPU. It scored 64.3% on DexJoCo, a dexterous-hand benchmark, and 86.3% and 83.7% on two settings of RoboTwin 2.0.\n\nAdding future prediction to a from-scratch vision model on LIBERO raised mean success from 88.78% to 92.95%. It also made the summaries much more compact: a measure of how many directions the features really use fell by about 79%. On LIBERO-Plus, which adds visual perturbations, a ResNet-18 version scored 79.0%, versus 69.1% without the future loss.\n\n## Why it matters\nSmall, cheap-to-train policies that ignore visual distractions are exactly what labs and companies need for real robots. This recipe is simple, runs on one consumer GPU, and avoids the fragile tricks other methods rely on.\n\n## Caveats\nMost comparisons use a single training seed, so some gains may be noise. Rolling forward four steps was only marginally better than a single direct prediction, and that gap was not statistically clear. The theory shows collapse is not optimal, not that training always avoids it. Real-world tasks were run, but details are thin. Inference speed was not measured.\n\n## Key terms\n- **Policy:** the part of a robot system that chooses actions from observations.\n- **Representation:** a compact numerical summary of an observation.\n- **JEPA:** training a model to predict the summary of a future input rather than raw pixels.\n- **Collapse:** when a model outputs the same summary for every input.\n- **Action chunk:** a short sequence of future robot actions predicted at once."
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A real-robot test of seven top AI models steering two five-fingered hands finds the best one succeeds 45% of the time but reliably solves only 5 of 33 tasks.",
+     "image": "https://paper-assets.alphaxiv.org/paper-figures/01a2ab10-a5fc-7f99-9aef-e59da40887f1/01a2ac1c-b53b-7ca8-8a6e-5325af36ec22.png",
+     "abs_url": "https://arxiv.org/abs/2612.40532",
+     "pdf_url": "https://arxiv.org/pdf/2612.40532",
+     "summary_md": "## In one sentence\nWEDex puts general-purpose AI models in charge of a real robot with two human-like hands and measures, over thousands of trials, how well they can actually do hands-on tasks.\n\n## Background you need\nA **frontier model** is one of the most capable general AI models, like the ones behind popular chatbots. **Dexterous hands** have five fingers, unlike the simple two-finger **grippers** most robots use. Here the AI is not trained for the robot. It sees camera images and text, then calls software **tools** that move the arms and fingers. The software layer that connects model and robot is called a **harness**.\n\n## The problem\nMany everyday jobs need fingers: putting a key in a lock, using scissors, dealing cards. People hope that big general models, which reason well about images and text, can already direct such hands without special robot training. But there has been little careful, real-world evidence. Demo videos show successes, not how often things fail or how consistent a model is.\n\n## The idea\nIt is like a driving test with an examiner rather than a highlight reel. Each model gets the same robot, the same tools, the same tasks and many attempts. A human judge ticks off each step of a checklist. That shows not just whether a model can do a task once, but whether it can do it every time.\n\n## How it works\n1. **The robot.** Two seven-joint arms, each ending in a 20-joint five-fingered hand. A head camera measures depth, and each wrist has a colour camera.\n2. **The loop.** At each decision, the model sees three images and a written status report. It can make up to six tool calls, but only one may move the robot. The harness checks every motion against safety limits before running it. It offers no ready-made \"pick up\" skill.\n3. **The tasks.** 33 tasks across seven groups, from basic grasping and precise placing to tool use, in-hand turning, two-hand coordination, reasoning and long multi-step jobs.\n4. **The trials.** Seven models, ten tries per task. A trial ends when the model says done or gives up, after 40 minutes, or at a safety stop.\n5. **The ablations.** On 19 core tasks, the team removes helpers one at a time: a library of 17 named hand poses, depth data, and depth plus camera calibration.\n\n## Results\n- The best model, GPT-6.3 Astra, succeeded in 45.2% of trials (149 of 330). The weakest, Gemini 4 Carbon, managed 4.8%.\n- Consistency is the big gap. Astra solved 22 of 33 tasks at least once in ten tries, but only 5 tasks in all ten.\n- Over 40% of trials finished without completing even one checklist step.\n- Holding an object was easier than using it on another. In a padlock task, models got the key out of a box in 50 of 70 trials but never into the keyhole.\n- Models differed in honesty about finishing: Claude Opus 5.5 was wrong in 14 of 33 cases where it said it was done, versus about 3–5% for two rivals.\n- Removing the pose library cut success by 6.8 points on average. Removing depth alone made no significant difference, but removing depth and calibration cut success by 10.8 points.\n- More thinking was not always better: at the highest reasoning settings, two models spent most of each trial waiting for replies and did worse.\n\n## Why it matters\nThe benchmark gives a sober baseline for \"AI brains\" in physical robots. It shows where they break: precise contact between two objects and repeatability. Robot makers learn which helpers, like calibration, are worth building. Model makers get a clear target beyond chat.\n\n## Caveats\nOnly one robot and one hand design were tested, with one harness that may favour some models. Ten trials per task is few, so small differences are noisy. The authors' explanation for why models stall is an interpretation, not a measured cause. Some trial totals in the paper do not fully add up.\n\n## Key terms\n- **Frontier model:** one of the most capable general-purpose AI models available.\n- **Dexterous hand:** a robot hand with multiple jointed fingers.\n- **Harness:** the software that turns a model's tool calls into safe robot motions.\n- **Ablation:** removing one component to see how much it matters.\n- **pass@k / pass^k:** solved at least once in k tries, versus solved in all k tries.\n"
     }
    ]
   },
@@ -224,25 +203,21 @@
    "color": "#fb7185",
    "papers": [
     {
-     "id": "2612.41456",
-     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "id": "2612.32252",
+     "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
      "authors": [
-      "Yiran Guan",
-      "Cheng Wang",
-      "Yuhan Liu",
-      "Pei Fu",
-      "Zhenbo Luo",
-      "Jian Luan",
-      "Dingkang Liang",
-      "Xiang Bai"
+      "Lai Wei",
+      "Xiangyu Zou",
+      "Linghe Kong",
+      "Weiran Huang"
      ],
      "source": "Hugging Face Trending",
-     "upvotes": 18,
-     "tldr": "One video-language model that builds depth and camera position frame by frame and answers spatial questions in real time at about 30 frames per second.",
+     "upvotes": 16,
+     "tldr": "Researchers turned a 17-million-line computer-checked proof into 8,058 verified practice problems, and models trained on them nearly doubled their theorem-proving scores.",
      "image": null,
-     "abs_url": "https://arxiv.org/abs/2612.41456",
-     "pdf_url": "https://arxiv.org/pdf/2612.41456",
-     "summary_md": "## In one sentence\nUspace is a single multimodal AI model that watches a video stream, builds a 3D picture of the scene frame by frame, and answers spatial questions about it in real time.\n\n## Background you need\nA multimodal large language model (MLLM) is a language model that can also take images or video as input. Spatial reasoning means answering questions about where things are, how far apart they are, or how the camera moved. 3D reconstruction means estimating depth (how far each pixel is) and camera pose (where the camera is and which way it points). \"Streaming\" means processing frames as they arrive, without seeing the future.\n\n## The problem\nToday, these jobs are usually split. A geometry model estimates depth and pose, and a separate language model answers questions, often after seeing the whole video. That is clumsy for robots, AR glasses or assistants that must respond while moving. Extra modules add delay and cost, and offline systems cheat a little by looking at later frames.\n\n## The idea\nPicture a hiker who walks through a forest building a mental map as they go. They do not stop to consult a separate surveyor. They can answer \"how far was that rock?\" at any moment, or say \"wait, I need to see more\" when unsure. Uspace puts the map-making and the answering inside one model's head.\n\n## How it works\n1. **One stream in.** Each frame's image tokens enter the model in order, along with a special learned \"camera\" token. The model only looks backward in time.\n2. **Geometry from hidden states.** Small prediction heads read the model's internal states. Depth comes from the image-token states, and camera pose comes from the camera-token state. No external 3D module is needed.\n3. **StreamLink for early context.** Before image patches are merged, StreamLink links the new frame to an anchor frame, a sliding window of recent frames, and earlier camera tokens. The anchor fixes a shared coordinate system.\n4. **Know when to speak.** The model chooses between three states: stay silent, wait for more evidence, or respond.\n5. **Training.** It is built on a Qwen3.5 backbone and trained on a mix of geometry data and spatial question-answer data.\n\n## Results\nOn VSI-Bench, a spatial reasoning test, Uspace-4B scored 74.2, the best among the compared spatial models. On Stream3D-Bench, it averaged 67.5 versus 56.6 for Stream3D-VLM-4B. Its timing accuracy, meaning whether it answered at the right moment, was 96.1% versus 68.5%.\n\nFor 3D quality, its camera pose on the Co3Dv2 dataset matched CUT3R, a dedicated streaming reconstruction model. Its video depth on the KITTI driving dataset was better than CUT3R's. StreamLink cut depth error on the Sintel test from 0.366 to 0.322, about 12% lower than a one-frame version. Everything runs at about 33 milliseconds per frame on one H100 GPU, roughly 30 frames per second.\n\n## Why it matters\nRobots, smart glasses and home assistants need to understand space continuously and talk about it. One model that does both, in real time, is simpler to deploy and could make embodied AI more responsive.\n\n## Caveats\nThe model's memory of past frames keeps growing with stream length, so long sessions get slower and use more memory. Large viewpoint changes remain hard, and the authors find pose errors are a major source of mistakes. Some baselines used different test protocols, including offline versions that saw later frames.\n\n## Key terms\n- **MLLM:** a language model that also accepts images or video.\n- **Depth map:** an estimate of how far each pixel is from the camera.\n- **Camera pose:** the camera's position and orientation in 3D.\n- **Streaming:** processing input frame by frame as it arrives, without the future.\n- **Causal:** each step can only use the past, never later frames."
+     "abs_url": "https://arxiv.org/abs/2612.32252",
+     "pdf_url": "https://arxiv.org/pdf/2612.32252",
+     "summary_md": "## In one sentence\nThe authors carve a giant computer-checked math proof into thousands of smaller, verified practice problems, and show that training AI models on them makes the models much better at writing proofs.\n\n## Background you need\n**Lean** is a programming language for math: you write a proof, and Lean checks every step, so a passing proof is guaranteed correct. A **theorem prover** model is a language model trained to write such proofs. **Fine-tuning** means extra training of an existing model on a focused dataset. Benchmarks like **miniF2F** (competition-style problems) and **ProofNet** (undergraduate-level math) measure how often a model's proofs pass Lean.\n\n## The problem\nGood training data for provers is scarce. Most existing data comes from competition puzzles or single proof steps. Real mathematics is different. It requires choosing a useful in-between claim, proving it, and using it later. That kind of long-range planning is rarely in today's datasets. Meanwhile, a Lean formalization built around a claimed proof of the Riemann hypothesis — over 17 million lines, released in November 2026 — sits there as a huge, already-checked source of real mathematical work.\n\n## The idea\nThink of a long, solved chess game used for teaching. Pause it at any move, and you get a puzzle: \"here is the board, find the winning continuation.\" The authors do the same with the proof. Stop partway through, and you have a real goal plus the facts already established, ready to be a practice problem.\n\n## How it works\n1. **Replay the proof.** Running a proof in Lean up to a chosen point recovers the exact goal and the facts available at that moment.\n2. **Cut it into tasks.** Intermediate theorems and partial proofs become exercises of several types, such as proving a whole result or continuing from a given start. This yields 4,782 exercises.\n3. **Ask teachers.** Four strong \"teacher\" models propose solutions to each exercise.\n4. **Let Lean judge.** Each proposed solution is checked by Lean against the original statement. Only passing ones are kept: 8,058 verified examples from 4,139 theorems.\n5. **Train students.** Three open-weight prover models are fine-tuned on these examples and tested on four public benchmarks.\n\n## Results\n- In all twelve model-and-benchmark pairs, one attempt after training beat four attempts before training.\n- For the Qwen3.8-27B model, success within four attempts on miniF2F rose from 39.34% to 70.49%. On the harder ProofNet it rose from 8.60% to 22.04%, more than double.\n- Over three quarters of the gain came from theorems the teachers had missed in all four of their original tries, so the students learned more than simple copying.\n- The authors report the resulting models beat versions trained on larger datasets of 35,000 and 100,000 examples on every benchmark.\n\n## Why it matters\nThe result suggests quality and realism of data can beat sheer quantity. Large formal proofs, which are becoming more common, could become a renewable source of training data. Better provers help mathematicians check work and could help verify software. The dataset, model and code are released openly.\n\n## Caveats\nThe data comes from a single, enormous proof, so it may favour the style and topics of that work. Results here are detailed for one model; reproducing them needs days of computing. Teacher models still decide which solutions exist, so their blind spots carry over. The paper's results do not depend on the Riemann claim itself, but that claim's wider acceptance was not assessed here.\n\n## Key terms\n- **Lean:** a language and tool that checks mathematical proofs step by step.\n- **Theorem prover model:** an AI model trained to write proofs that pass a checker.\n- **Fine-tuning:** further training a model on a specific dataset.\n- **pass@k:** the share of problems solved in at least one of k attempts.\n- **Teacher model:** a strong model whose outputs are used to train a smaller one.\n"
     }
    ]
   }
