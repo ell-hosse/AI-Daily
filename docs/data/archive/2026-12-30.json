@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T10:29:09+00:00",
+ "news": [
+  {
+   "title": "Google says an attacker copied code from two Gemini models",
+   "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+   "source": "The New York Times",
+   "summary": "Google says someone broke into a testing environment over Christmas and copied code tied to two Gemini 4 models. The company says it found no sign of tampering or access to user or training data.",
+   "ts": 1798570800,
+   "image": null
+  },
+  {
+   "title": "House Democrats summon top AI CEOs for a February hearing",
+   "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229",
+   "source": "Politico",
+   "summary": "Leaders of several major AI and tech companies, reportedly including Sam Altman and Elon Musk, are expected to testify early in the new Congress. The hearing signals sharper oversight of the industry from House Democrats.",
+   "ts": 1798563600,
+   "image": null
+  },
+  {
+   "title": "Singapore charges Megaspeed over $162M tied to Nvidia servers",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "source": "CNBC",
+   "summary": "Prosecutors say 576 Nvidia-powered servers worth about $161.8 million amount to criminal proceeds. Megaspeed denies sending the chips to China, a case closely watched amid tightening US export rules.",
+   "ts": 1798459200,
+   "image": null
+  },
+  {
+   "title": "China's sweeping draft AI law gets its first reading",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+   "source": "Tom's Hardware",
+   "summary": "The 81-article draft sets out national coordination, risk-tiered rules, safety duties across a system's life cycle and liability. A revised version is expected next month for public comment.",
+   "ts": 1798470000,
+   "image": null
+  },
+  {
+   "title": "OpenAI reportedly burned $13.5B last quarter and missed revenue targets",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+   "source": "Yahoo Finance",
+   "summary": "Citing the Financial Times, the report says OpenAI's growth slowed in the fourth quarter while spending stayed huge. It adds to investor doubts about the company's valuation and a possible 2027 IPO.",
+   "ts": 1798523280,
+   "image": null
+  },
+  {
+   "title": "Mistral says an intruder got into some Vibe coding sandboxes",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "summary": "An attacker accessed some sandboxes created on November 3 and 4 in Mistral's Vibe coding product. Mistral is telling affected users to rotate any credentials they stored there.",
+   "ts": 1798552800,
+   "image": null
+  },
+  {
+   "title": "Waymo cleared to run driverless cars in Philadelphia and Pittsburgh",
+   "url": "https://thenextweb.com/news/waymo-pennsylvania-driverless-approval-philadelphia",
+   "source": "The Next Web",
+   "summary": "Pennsylvania regulators approved Waymo's fully driverless operations in the state's two largest cities. It is another step in the robotaxi company's push beyond the Sun Belt.",
+   "ts": 1798560000,
+   "image": null
+  },
+  {
+   "title": "AWS ends negotiated discounts on new AI chip bookings",
+   "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "source": "The Next Web",
+   "summary": "Amazon's cloud unit removed the discounts its largest customers negotiated when they book new AI accelerator capacity. The move is a sign of how tight GPU supply remains.",
+   "ts": 1798549200,
+   "image": null
+  },
+  {
+   "title": "Nvidia's grip on the AI chip market is loosening, Reuters reports",
+   "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29",
+   "source": "Reuters",
+   "summary": "Reuters says Nvidia's dominance is easing as rivals and in-house chips gain ground and the company faces a run of problems. It is a notable shift for the firm that has defined the AI hardware boom.",
+   "ts": 1798542000,
+   "image": null
+  },
+  {
+   "title": "Ant Group-founded robotics firm Robbyant raises about $840M",
+   "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
+   "source": "Hindu BusinessLine",
+   "summary": "The Chinese embodied-AI company raised 6 billion yuan in a Series A round to build AI for humanoid robots. It is one of the largest early rounds in China's fast-growing robotics sector.",
+   "ts": 1798452000,
+   "image": null
+  },
+  {
+   "title": "AI tool spots hidden heart inflammation years before a heart attack",
+   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "source": "The Guardian",
+   "summary": "Researchers built a tool that reads routine low-radiation CT heart scans to find inflammation invisible to the eye. Doctors hope it can flag at-risk patients long before a heart attack.",
+   "ts": 1798534800,
+   "image": null
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.35119",
+     "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+     "authors": [
+      "Henry R. Ehrenberg",
+      "Vincent Sunn Chen",
+      "Austin W. Hanjie",
+      "Gabriel Orlanski",
+      "Devjeet Raj Roy",
+      "Frederic Sala",
+      "Karthik R. Narasimhan"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A new benchmark gives coding agents vague, real-world engineering tasks and grades both correctness and code quality; the best agent scores only 34.6% overall.",
+     "image": "https://paper-assets.alphaxiv.org/paper-figures/01a29cc9-1d03-7ee7-912b-1c0e032e3006/01a29e9b-cab5-792a-bdec-430087a4f3cb.png",
+     "abs_url": "https://arxiv.org/abs/2612.35119",
+     "pdf_url": "https://arxiv.org/pdf/2612.35119",
+     "summary_md": "## In one sentence\nThis paper builds a coding test that treats AI agents like senior engineers: it gives them vague, real-world requests and grades both whether the code works and whether it is code a maintainer would actually accept.\n\n## Background you need\nA coding agent is an AI model that can read a codebase, run commands and edit files until a task is done. Benchmarks are standard test sets used to compare these agents. Most popular ones, such as SWE-bench, take a real bug fix from an open-source project and check the agent's patch with the project's own tests.\n\n## The problem\nToday's benchmarks grade agents like junior engineers. The instructions are detailed and the only question is \"do the tests pass?\" Real senior work is different. A request often reads like a short message in a team chat. There are many valid designs, and a patch can pass tests yet be bloated or ignore the project's style.\n\nGrading that kind of work is hard. Pre-written tests assume one exact interface, so they reject correct designs that differ. Asking another AI to judge the code is flexible but unreliable. Teams choosing an agent for serious work have no good way to compare them.\n\n## The idea\nThink of hiring a contractor to \"add a guest room.\" A good inspector doesn't demand one blueprint. They check that the room is safe and usable, then ask whether the workmanship fits the house. The benchmark does both. An adaptive checker tests behavior without assuming one design, and a separate \"taste\" judge rates the craft.\n\n## How it works\n1. **Real tasks.** The authors collected 100 tasks from real merged pull requests in 12 open-source projects across 5 programming languages. Half are public; half are kept private so models can't memorize them. Tasks are new features, migrations, bug fixes or speed-ups.\n2. **Vague instructions.** The prompts are deliberately short. Their median length is about a quarter of those in SWE-bench Pro, a popular harder benchmark.\n3. **Adaptive verification.** For build-style tasks, experts wrote a hidden \"recipe\" of expected behaviors and test steps. A verification agent reads each submitted patch and writes tests suited to that design. A judge model reviews those test scripts before they count.\n4. **Taste scoring.** A taste judge compares the patch with the human reference and the project's conventions, using rubrics scored 1 to 5. It also penalizes bloat, meaning far more code than the reference needed.\n5. **One combined score.** \"Overall\" multiplies the share of tasks solved correctly by the average taste score of those correct solutions.\n\n## Results\nThe team tested 46 agent setups, each run three times. The best overall score was 34.6%, from Claude Fable 5 at its highest effort setting. In plain terms, even the leader produced correct, well-crafted work on only about a third of the tasks.\n\nCorrectness and taste ranked models differently. Claude Opus 5 had the highest correctness at 60.7%, but lower taste, for 31.6% overall. So the agent that most often \"gets it working\" is not always the one writing the cleanest code.\n\nThe grader was checked against expert labels on 20 tasks. The verification agent wrongly accepted a bad patch 19% of the time and wrongly rejected a good one 4% of the time. Static pre-written tests erred 26% both ways, and a plain AI judge accepted bad patches 43% of the time. Combining pre-written tests with the agent cut false accepts to 11%.\n\n## Why it matters\nCompanies are starting to hand agents larger, looser jobs. This benchmark measures that setting more honestly than \"tests pass.\" It also shows a gap worth closing: passing tests is not the same as shipping code a reviewer would merge. Model builders get a clearer target, and buyers get a better comparison.\n\n## Caveats\nTaste is still subjective. The taste judge agreed with expert consensus at a correlation of 0.76, while experts agreed with each other at 0.82. The benchmark leaves out key senior skills, such as clarifying requirements, reviewing others' code and multi-day projects. The grader validation covered only 20 tasks, so it is not a guarantee for every case.\n\n## Key terms\n- **Coding agent:** an AI that edits a codebase and runs tools on its own to finish a task.\n- **Pull request:** a proposed code change submitted for review in a project.\n- **Verifier:** the program or agent that checks whether a patch behaves correctly.\n- **False accept / false reject:** passing a broken patch, or failing a good one.\n- **Patch bloat:** a fix that adds far more code than needed.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2502.11880",
+     "title": "Bitnet.cpp: Efficient Edge Inference for Ternary LLMs",
+     "authors": [
+      "Jinheng Wang",
+      "Hansong Zhou",
+      "Ting Song",
+      "Shijie Cao",
+      "Yan Xia",
+      "Ting Cao",
+      "Jianyu Wei",
+      "Shuming Ma"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 22,
+     "tldr": "Lookup-table kernels let models with weights of only -1, 0 or 1 run up to 6x faster on ordinary CPUs with exactly the same output.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2502.11880",
+     "pdf_url": "https://arxiv.org/pdf/2502.11880",
+     "summary_md": "## In one sentence\nThis paper builds bitnet.cpp, software that runs language models whose weights are only -1, 0 or 1 quickly on ordinary laptop and desktop processors, with no loss in output quality.\n\n## Background you need\nA language model is mostly a huge grid of numbers called weights. Normally each weight is a 16-bit number. \"Ternary\" models such as Microsoft's BitNet b1.58 are trained so every weight is just -1, 0 or 1, which needs about 1.58 bits of information. Inference means running a trained model to produce answers. \"Edge\" means running on local devices, like a laptop CPU, rather than in a data center.\n\n## The problem\nTernary models promise big savings in memory and speed. But computers store data in whole bits and neat chunks, and 1.58 bits does not fit that pattern. Existing software made trade-offs. Some stored each weight in 2 bits, wasting space. Some packed weights tighter but ran slower. Others did not reproduce the exact math used in training, so answers drifted slightly from the original model.\n\nMost of the running time goes to one operation: multiplying the weight grid by the incoming numbers. If that step is slow, the whole model is slow.\n\n## The idea\nImagine a cashier who must multiply prices by -1, 0 or 1 all day. Instead of computing each time, they keep a small cheat sheet with every answer for a few items at once. They look the answer up and move on. bitnet.cpp does the same: for small groups of weights it precomputes every possible result and reads from a table.\n\n## How it works\n1. **Group the weights.** The kernels take weights in groups of two (called TL1) or three (TL2). Three ternary values have 27 combinations, small enough for a table.\n2. **Build a lookup table.** For each slice of incoming numbers, the system precomputes the sums for every weight pattern. Multiplication becomes a fast table read.\n3. **Shrink the table.** TL2 uses \"mirror consolidation.\" A pattern and its sign-flipped twin give opposite answers, so it stores only one and keeps a separate sign bit. This brings storage to about 1.67 bits per weight.\n4. **Keep the math exact.** Some kernel versions keep full 16-bit running totals, matching training arithmetic exactly. A simpler option, I2_S, stores 2 bits per weight and also matches training exactly.\n5. **Generalize.** The authors sketch how the lookup idea, called ELUT, could extend to other low-bit models.\n\n## Results\nThe team tested on an Apple M2 Ultra and an Intel i7-13700H laptop chip. The I2_S kernel ran up to 6.25 times faster than the standard llama.cpp software using 16-bit weights. A reply that took 6 seconds would take about one.\n\nAgainst T-MAC, an earlier lookup-table method, the TL2 kernel was up to 2.32 times faster on the Intel chip and 1.19 times on the Apple chip. Against llama.cpp's own ternary format, it was up to 1.33 times and 1.65 times faster.\n\nThe exact kernels matched 16-bit output precisely: the same perplexity of 11.29 on the WikiText2 text set, and identical scores on two reasoning tests. Perplexity measures how surprised a model is by real text; lower is better. The paper also reports a 100-billion-weight ternary model generating 7.45 tokens per second on the M2 Ultra.\n\n## Why it matters\nFast, exact ternary inference makes it practical to run capable models on laptops without a GPU. That helps privacy, offline use and cost. It also gives model builders a reason to train more ternary models, because the software to run them now exists.\n\n## Caveats\nThe work covers only CPUs and only ternary models. The broader ELUT idea is not tested on real non-ternary models. The paper does not study the prompt-reading phase, where the model processes your input before replying. Speed-ups depend on the specific chip.\n\n## Key terms\n- **Ternary weights:** model numbers restricted to -1, 0 or 1.\n- **Kernel:** a small, highly tuned routine that does one core computation.\n- **Lookup table:** a precomputed list of answers you read instead of calculating.\n- **Lossless:** the faster version gives exactly the same output as the original.\n- **Token:** a chunk of text, roughly a short word, that the model produces one at a time.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2610.18654",
+     "title": "Kwai Summary Attention V2 Technical Report",
+     "authors": [
+      "Chenglong Chu",
+      "Guohong Mu",
+      "Guowang Zhang",
+      "Hao Peng",
+      "Hui Wang",
+      "Jian Liang",
+      "Jiangxia Cao",
+      "Jiao Ou"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Compressing old text into layered summaries and reading only the most relevant blocks cuts a long-context model's memory by about 74% and doubles prompt-reading speed with similar accuracy.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2610.18654",
+     "pdf_url": "https://arxiv.org/pdf/2610.18654",
+     "summary_md": "## In one sentence\nKuaishou's team makes a long-document language model remember 128,000 tokens of text with far less memory and much faster processing, by squeezing old text into compact summaries and reading only the parts that matter.\n\n## Background you need\nA transformer, the design behind most language models, uses \"attention\": each new word looks back at every earlier word. To avoid recomputing, it stores a KV cache (the model's short-term memory of what it has already read). This cache grows with every token, a chunk of text about the size of a short word. Prefill is the stage where the model reads your whole prompt before it starts answering.\n\n## The problem\nFor long inputs, full attention gets costly fast. The memory grows with the length of the text, and the prefill work grows with its square. At 128,000 tokens, a small 1.9-billion-parameter model's cache already needs 24 GiB. That limits how many users one GPU can serve and how long the documents can be.\n\nThe team's earlier design, Kwai Summary Attention, helped. It added a learned summary token after every 8 words, so distant text could be read through summaries. But making the chunks bigger to save memory also made the summaries worse. And the remaining full-attention layers still read every single token.\n\n## The idea\nThink of a researcher's notebook. Recent pages are read word for word. Older chapters are recalled through one-line notes. For very old material, the researcher groups several notes into a heading. When a question needs detail, they flip back only to the few pages that matter. Version 2 adds exactly those two habits: headings over notes, and targeted page flipping.\n\n## How it works\n1. **Start from summaries.** As before, a summary token follows every 8 text tokens. Nearby text is read in full; distant text through its summaries.\n2. **Compress the summaries (C-KSA).** Inside each layer, every 128 summaries are merged into one \"meta\" entry using learned weights. These meta entries stay inside that layer, so the detailed summaries passed upward are not degraded. Distant history is now compressed about 1,024 times.\n3. **Pick only useful blocks (S-KSA).** The layers that used to read everything now split text into blocks of 4 tokens. A small scorer, the indexer, ranks blocks and the layer reads only the best ones, up to 4,096 tokens, plus a recent window.\n4. **Teach the scorer.** The indexer learns by copying which blocks the full-attention version actually focused on.\n5. **Retrofit.** Both pieces reuse existing summaries, so they can be added to an already trained model with extra training rather than from scratch.\n\n## Results\nOn the 1.9-billion-parameter model at 128,000 tokens, the cache shrank to 6.31 GiB. That is 40% less than version 1 and 74% less than full attention. Prefill ran at about 45,000 tokens per second, 1.51 times faster than version 1 and 2.16 times faster than full attention. A long document that took 6 seconds to read in would take under 3. Generating replies was about 1.27 times faster than version 1.\n\nQuality held up. On RULER, a test of finding and using facts in long text, the new model averaged 72.39 versus 72.61 for version 1 and 67.55 for full attention. On a larger 4-billion model, its 128,000-token RULER score was 74.41 versus 71.67 for version 1 and 65.86 for full attention. General knowledge and math scores were broadly similar, with the largest drop 2.81 points on a grade-school math test.\n\n## Why it matters\nLong context is what lets assistants read whole codebases, contracts or chat histories. Cutting memory by about three quarters means more users per GPU and longer inputs on the same hardware. Because it can be retrofitted, existing models could adopt it without full retraining.\n\n## Caveats\nEfficiency was only measured on the 1.9-billion model, and tests stop at 128,000 tokens. Tasks that need to count across the whole text suffer: finding the most frequent words fell from 45% to about 27%. Long-document understanding and multi-step reasoning were not tested. Some general scores dropped slightly.\n\n## Key terms\n- **Attention:** the mechanism letting each word look back at earlier words.\n- **KV cache:** stored memory of already-read text, which grows with length.\n- **Summary token:** a learned extra token that condenses a chunk of nearby text.\n- **Sparse attention:** reading only selected parts of the text instead of all of it.\n- **RULER:** a benchmark that tests whether models can find and use facts in long inputs.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2608.17379",
+     "title": "PTXBench: Evaluating and Adapting LLMs for GPU Kernel Optimization with Architecture-specific PTX",
+     "authors": [
+      "Genghan Zhang",
+      "Yixin Dong",
+      "Chengze Fan",
+      "Zhichen Zeng",
+      "Yueming Yuan",
+      "Shaowei Zhu",
+      "Kunle Olukotun"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A benchmark checks whether AI models can write low-level kernels that truly use new Nvidia GPU features: they nearly match experts on matrix multiply but fall far short on attention.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2608.17379",
+     "pdf_url": "https://arxiv.org/pdf/2608.17379",
+     "summary_md": "## In one sentence\nThis paper tests whether AI models can write the very lowest-level code for Nvidia's newest GPUs, using their special hardware features, and finds they often can for simple math but struggle badly on harder workloads.\n\n## Background you need\nA GPU kernel is a small program that runs a core calculation, like a matrix multiply, on a graphics chip. PTX is Nvidia's lowest-level programmable instruction language, one step above the raw machine code. New chips such as the H100 and B200 add special PTX instructions for their tensor cores (circuits built for matrix math) and for moving data quickly.\n\n## The problem\nFast AI depends on kernels that use these new features. Today experts write them by hand, or compilers like Triton slowly learn to use them. If AI models could write such kernels, new hardware could be put to work much sooner.\n\nExisting tests, like KernelBench, only measure end-to-end speed. A model can score well by writing generic code or quietly calling a vendor library. That hides whether it actually used the new hardware.\n\n## The idea\nIt is like testing a driving student on a manual car. You don't just time the lap; you check they actually used the gears. PTXBench checks at runtime that the required special instructions really executed, then measures speed against expert libraries.\n\n## How it works\n1. **Pick hard, real workloads.** Tasks are matrix multiplication and the attention calculation inside transformers, both forward (making predictions) and backward (the training step), with and without causal masking.\n2. **Give a toolkit.** Each prompt includes a \"knowledge pack\" of about 22,000 to 29,000 tokens: chip parameters, code templates and usage rules for the instructions.\n3. **Let the model iterate.** A simple agent loop allows 8 attempts, feeding back errors and timings each round.\n4. **Verify strictly.** A kernel counts only if it gives correct numbers, a profiler confirms the target instructions ran, and it doesn't call Nvidia's own libraries. Speed is compared with cuBLAS and cuDNN, Nvidia's expert-tuned libraries.\n5. **Try to teach a small model.** The authors fine-tuned the open Qwen3.6-27B on \"repair\" examples: a failed kernel, its error, an explanation and a fixed version written by a stronger model.\n\n## Results\nOn the H100, Claude Opus 4.8 wrote a correct matrix-multiply kernel using the target instructions in 94.8% of attempts. Its best kernel reached 0.976 times the speed of cuBLAS, nearly matching experts. On the newer B200, Opus slightly beat cuBLAS at 1.012 times.\n\nAttention was much harder. On the B200, Opus succeeded on only 10.4% of backward-pass attempts, and no model's attention kernel reached even 0.55 times library speed. Using the new instructions did not guarantee speed. Scores on a standard coding benchmark did not predict who did well here.\n\nThe knowledge pack mattered. Without templates and usage rules, Gemini 3.1 Pro produced zero kernels using the target instructions; with both, 38.5% of attempts did.\n\nFine-tuning helped the small model. The base Qwen produced no correct kernels. After training on just 158 repair examples, it solved all four training problems and transferred to new shapes, though best speeds stayed well below libraries. Balanced, varied data and a strong teacher mattered more than dataset size.\n\n## Why it matters\nGPU makers release new features faster than experts can exploit them. A reliable way to measure AI kernel writing points model builders at a valuable skill. The results suggest models are close to expert level on simple kernels but far from it on training-time attention, where real gains remain.\n\n## Caveats\nOnly two kernel types, one number format and two GPUs were tested. The fine-tuning used one 27-billion model and small datasets, so results may not generalize. Some instruction checks failed and were marked unknown. A slow memory-race checker was skipped, so rare bugs could be missed.\n\n## Key terms\n- **GPU kernel:** a tuned program that runs one heavy calculation on a graphics chip.\n- **PTX:** Nvidia's low-level instruction language for its GPUs.\n- **Tensor core:** chip circuitry specialized for fast matrix math.\n- **cuBLAS / cuDNN:** Nvidia's expert-optimized math libraries, the speed baseline.\n- **Fine-tuning:** extra training of a model on focused examples.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2607.26056",
+     "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+     "authors": [
+      "Junhan Sun",
+      "Qizhao Geng",
+      "Jiawei Du",
+      "Haoyan Xu",
+      "Yuchen Wang",
+      "Mingzhe Liu",
+      "Qiaozhi Wang",
+      "Guangxin Yang"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 19,
+     "tldr": "Training a robot's world model to map goals straight to actions removes thousands-of-samples search, planning about 300x faster with higher success.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2607.26056",
+     "pdf_url": "https://arxiv.org/pdf/2607.26056",
+     "summary_md": "## In one sentence\nINTACT teaches a robot's internal \"world model\" to propose the right action directly from a goal picture, instead of trying thousands of random action guesses, making planning about 300 times faster while succeeding more often.\n\n## Background you need\nA world model is a learned simulator: given the current situation and an action, it predicts what happens next. It works in a latent space, a compressed numeric summary of what a camera sees. Goal-conditioned control means the robot is shown a picture of the desired end state and must get there.\n\n## The problem\nWorld models answer \"what happens if I do this?\" but robots need the reverse: \"what should I do to get there?\" Today's standard fix is search. Methods like CEM (the cross-entropy method) sample thousands of candidate action sequences, imagine each one, keep the best and repeat.\n\nThat is slow. In the paper's baseline, plain CEM tries 9,000 candidates and needs about 1.65 seconds per plan. For a robot reacting to the world, that is a long pause. It also requires a lot of computing power on the robot.\n\n## The idea\nPicture someone learning to drive. A beginner might mentally rehearse many steering options. An experienced driver sees where they want to go and simply turns the wheel. INTACT trains the model so that \"where I want to go\" maps directly to \"what to do.\" The paper calls this an intent: the difference between where you are and where you want to be.\n\n## How it works\n1. **Encode images.** A small vision network turns each camera frame into a latent summary, and a predictor learns how those summaries change over time.\n2. **Define two intents.** For each recorded action, the model computes a local intent (how the scene actually changed next) and a goal intent (the gap to a future goal frame).\n3. **Train one shared action operator.** A single small network takes the current state, an intent and the previous actions, and outputs the next block of 5 actions. The same network is trained on both intent types. \"Isomorphic\" means both uses share the same inputs, weights and outputs.\n4. **Deploy without search.** At run time, the robot encodes its view and the goal image. The operator proposes actions immediately, and the world model rolls forward to propose the following blocks.\n5. **Optional quick check.** A \"guarded\" mode tries 384 small variations around the proposal and keeps the best one.\n\n## Results\nAcross four simulated tasks (pushing a T-shaped block, stacking cubes, a reaching arm and navigating two rooms), INTACT's direct mode averaged 95.6% success. The search-based baseline it builds on scored 85.8%, despite training ten times longer.\n\nSpeed changed dramatically. Direct planning took about 4 to 5 milliseconds, roughly 300 times faster than a strong CEM variant at 1.48 seconds. The guarded mode reached 96.6% success in 203 milliseconds, still about one seventh of CEM's time.\n\nA single model shared across all four tasks reached 91.2% average success, versus 66.2% for the shared baseline. On a real two-armed robot pressing a bell in unseen scenes, trained only in simulation, INTACT succeeded 24 of 40 times while the baseline almost never did. Each decision took about 15 milliseconds on a consumer RTX 5060 GPU.\n\n## Why it matters\nRemoving search makes world-model control fast and cheap enough for small onboard computers. Robots could react in real time rather than pausing to deliberate. The approach also shows that one trained module can serve several tasks.\n\n## Caveats\nThe model is trained only on successful expert demonstrations, so it may not recover from mistakes it never saw. It needs to be told which task it is doing. Its action guesses are averages, which can blur cases with two equally good options. Errors in the world model can pile up over later steps. The real-robot test covered a single simple task, with 60% success.\n\n## Key terms\n- **World model:** a learned simulator that predicts what happens after an action.\n- **Latent space:** a compressed numeric description of what the camera sees.\n- **CEM:** a planning method that samples many action guesses and refines the best.\n- **Intent:** the gap between the current state and a desired future state.\n- **Sim-to-real:** training in simulation, then running on a physical robot.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2509.22186",
+     "title": "MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing",
+     "authors": [
+      "Junbo Niu",
+      "Zheng Liu",
+      "Zhuangcheng Gu",
+      "Bin Wang",
+      "Linke Ouyang",
+      "Tao Chu",
+      "Tianyao He",
+      "Fan Wu"
+     ],
+     "source": "Hugging Face Trending",
+     "upvotes": 184,
+     "tldr": "A 1.2B-parameter model parses PDF pages by sketching the layout at low resolution and then reading each region sharply, beating much larger models while running several times faster.",
+     "image": "https://arxiv.org/html/2509.22186v2/fig1_omnidocbench_leaderboard.png",
+     "abs_url": "https://arxiv.org/abs/2509.22186",
+     "pdf_url": "https://arxiv.org/pdf/2509.22186",
+     "summary_md": "## In one sentence\nMinerU2.5 is a small 1.2-billion-parameter vision-language model that turns complex PDF pages into clean, structured text by first sketching the page layout and then reading each region in fine detail.\n\n## Background you need\nDocument parsing means converting a page image into machine-readable content: paragraphs, tables, formulas and their reading order. A vision-language model (VLM) is an AI that takes images plus text and writes text. Such models chop images into small patches called tokens; more pixels mean more tokens and more computing.\n\n## The problem\nResearch papers, reports and textbooks are high-resolution and densely packed. If a VLM reads the whole page at full sharpness, the work grows with the square of the number of tokens. Much of that effort is wasted on blank margins, and long outputs invite hallucination, meaning made-up text.\n\nThe older alternative is a pipeline of separate tools for layout, text, tables and formulas. Pipelines are brittle: a mistake early on spreads to every later step. Companies building search and AI assistants over documents need parsing that is both accurate and cheap.\n\n## The idea\nThink of reading a newspaper. You first glance at the whole page to see where the headlines, columns and photos are. Then you lean in and read one column at a time. MinerU2.5 does the same: a quick low-resolution look for structure, then sharp reading of each part.\n\n## How it works\n1. **Glance at the layout.** The page is shrunk to a fixed 1036 by 1036 pixel thumbnail. The model marks where each block sits, what type it is and the reading order.\n2. **Zoom into crops.** Each block is cut from the original full-resolution page and read in detail, producing text, LaTeX formulas or table markup.\n3. **Keep the model small.** One model does both stages. It pairs a 675-million-parameter image encoder that handles varied image sizes with a compact 0.5-billion-parameter language model.\n4. **Build better training data.** Labels started from an older parsing pipeline, then larger models refined text, formulas and tables.\n5. **Mine hard cases.** The team ran the model several times on each sample. Pages where answers disagreed were sent for AI-assisted drafts and human review, then added to training.\n\n## Results\nOn OmniDocBench, a broad benchmark of real document pages, MinerU2.5 scored 90.67 overall. That beat Google's much larger Gemini 2.5 Pro at 88.03 and specialist models MonkeyOCR-pro-3B at 88.85 and dots.ocr at 88.41. Its text error was 0.047 versus 0.075 for Gemini, and its reading-order error was 0.044 versus 0.097. Lower is better for both.\n\nIt is also fast. On one A100 GPU it parsed 2.12 pages per second. That is about 4 times MonkeyOCR-pro-3B and 7 times dots.ocr. A 1,000-page archive would take about 8 minutes instead of roughly an hour with dots.ocr.\n\n## Why it matters\nClean document text is the raw material for search, retrieval-based chatbots and training data. A small model that beats giants on accuracy while running fast makes large-scale parsing affordable. The two-stage design is also a reusable lesson: spend high resolution only where it helps.\n\n## Caveats\nThe results are the authors' own, mainly on one benchmark. If the first layout pass misses or misplaces a block, the detailed second pass cannot fix it. The fixed thumbnail size is a trade-off that may suit some page types less well. Training labels relied on larger external models, which may carry their own errors. The team's previous model was actually faster in one throughput test.\n\n## Key terms\n- **Document parsing:** turning a page image into structured, editable content.\n- **Vision-language model:** an AI that reads images and writes text.\n- **Token:** a small unit of input or output; for images, a patch of pixels.\n- **Reading order:** the sequence a person would read the page's blocks in.\n- **OmniDocBench:** a benchmark of diverse real-world pages for parsing quality.\n"
+    }
+   ]
+  }
+ ]
+}
