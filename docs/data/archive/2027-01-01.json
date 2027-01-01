@@ -1,0 +1,257 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T10:33:58+00:00",
+ "news": [
+  {
+   "title": "New state AI laws take effect on January 1 in the absence of a federal law",
+   "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+   "source": "Newsweek",
+   "summary": "At least seven states now enforce new AI rules covering frontier-model incident reporting, chatbot disclosures and content provenance. Examples include New York's 72-hour incident reporting rule, Colorado's chatbot-safety law and California's AB 853 provenance requirements.",
+   "image": null,
+   "ts": 1798779600
+  },
+  {
+   "title": "Anthropic apologizes for two Claude Desktop privacy incidents and promises audits",
+   "url": "https://www.techmeme.com/261231/p27",
+   "source": "Techmeme",
+   "summary": "An Anthropic engineering lead apologized on December 31 for two privacy incidents involving Claude Desktop. The company committed to third-party vendor audits and a review of its data collection, as two subscribers filed a class action over the disabled device-check test.",
+   "image": null,
+   "ts": 1798758000
+  },
+  {
+   "title": "Tencent's year-end letter calls for a company-wide AI overhaul",
+   "url": "https://www.caixinglobal.com/2026-12-31/tencent-rallies-staff-for-ai-overhaul-102521029.html",
+   "source": "Caixin Global",
+   "summary": "Tencent's management told staff it will restructure to free up people and money for AI work. The letter points to sharply rising AI capital spending and a 6% drop in third-quarter profit.",
+   "image": null,
+   "ts": 1798754400
+  },
+  {
+   "title": "FCC clears Starcloud's plan for an 88,000-satellite orbital data center network",
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+   "source": "Via Satellite",
+   "summary": "The FCC authorized Nvidia-backed Starcloud to deploy up to 88,000 satellites that would run AI computing in orbit. The 15-year license sets launch and full-deployment milestones in 2033 and 2040.",
+   "image": null,
+   "ts": 1798750800
+  },
+  {
+   "title": "SpaceX opens a Grok 5 beta and says it trails only Claude Opus 5.6",
+   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+   "source": "9to5Mac",
+   "summary": "SpaceX Super Intelligence released Grok 5 to Ultra subscribers and invited testers on New Year's Eve. It cites a score of 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7, and API prices of $2/$6 per million tokens with a 50% beta discount.",
+   "image": null,
+   "ts": 1798750680
+  },
+  {
+   "title": "Nvidia reportedly plans a roughly $6.75B bet on Samsung substrate plants",
+   "url": "https://coingape.com/nvidia-plans-6-75b-investment-in-south-korean-chip-substrate-plants/",
+   "source": "CoinGape",
+   "summary": "Citing Korea Economic Daily, the report says Nvidia plans to put about 9 trillion won into Samsung Electro-Mechanics to secure substrate capacity for AI chips. A formal agreement is expected in January.",
+   "image": null,
+   "ts": 1798747200
+  },
+  {
+   "title": "Igor Babuschkin's River AI releases a 2.66-trillion-parameter open-weight base model",
+   "url": "https://river.ai/river-1-base",
+   "source": "River AI",
+   "summary": "River AI, founded by xAI co-founder Igor Babuschkin, published River-1-Base, a mixture-of-experts model trained on 15.42 trillion tokens. The company claims it beats models trained with more compute on code and science evaluations.",
+   "image": null,
+   "ts": 1798743600
+  },
+  {
+   "title": "Tesla shows Optimus Gen 3 playing soccer and moving sofas without teleoperation",
+   "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+   "source": "Forbes",
+   "summary": "Tesla released its first Optimus Gen 3 demo reel and says the robot ran autonomously in every clip. Early production has started in Fremont, with deliveries to outside customers targeted for late 2027.",
+   "image": null,
+   "ts": 1798740000
+  },
+  {
+   "title": "OpenAI's research agents produce 'tensor geometry' math that puzzles experts",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch",
+   "summary": "TechCrunch reports on OpenAI agents that explored math and computer science on their own and arrived at a new framework they call tensor geometry. Oxford's James Maynard said the models are starting to build theories, though humans still chose the questions.",
+   "image": null,
+   "ts": 1798736400
+  },
+  {
+   "title": "ChatGPT Desktop uploaded code diffs even with privacy switches off, researcher says",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "source": "Mooth",
+   "summary": "A researcher found the app's frontend sent uncommitted code changes to an OpenAI analytics endpoint despite training and analytics being disabled. OpenAI said a June bug caused it, the data went unused, and the feature has been turned off.",
+   "image": null,
+   "ts": 1798732800
+  },
+  {
+   "title": "Xiaomi's Robotics-2 model folds 3,294 bins in a 20-hour EV factory trial",
+   "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+   "source": "Interesting Engineering",
+   "summary": "Xiaomi unveiled Robotics-2, a general-purpose robot foundation model, on December 30. Two robots running it worked through a 20-hour shift in its electric-vehicle plant, folding 3,294 storage bins.",
+   "image": null,
+   "ts": 1798714800
+  },
+  {
+   "title": "Banks across Europe and Asia tighten cyber defenses after a wave of year-end attacks",
+   "url": "https://gvwire.com/2026/12/30/banks-tighten-cyber-defences-amid-wave-of-year-end-attacks/",
+   "source": "Reuters",
+   "summary": "Bank of Valletta, Belgian and Dutch banks and Maybank Singapore were among lenders disrupted, and China's biggest banks brought back manual checks on corporate payments. Italy reported cyberattacks up more than tenfold year on year in the fourth quarter as AI speeds up attackers.",
+   "image": null,
+   "ts": 1798649520
+  }
+ ],
+ "tracks": [
+  {
+   "id": "autonomous",
+   "name": "Autonomous Systems",
+   "color": "#22d3ee",
+   "papers": [
+    {
+     "id": "2612.11030",
+     "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+     "authors": [
+      "Haoyu Wang",
+      "Zhiyu Yang",
+      "Zhen Wang",
+      "Hanqing Wang",
+      "Kaichen Huang",
+      "Shuo Wang",
+      "Bo An"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "A 14-day email testbed shows that frontier AI agents mostly fail long jobs not by forgetting, but by trusting wrong values in their own notes without checking the source.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.11030",
+     "pdf_url": "https://arxiv.org/pdf/2612.11030",
+     "summary_md": "## In one sentence\nThe authors run top AI agents through a 14-day email job and find they mostly fail by trusting wrong numbers they never double-check.\n\n## Background you need\nAn AI agent here is a language model that uses tools like a shell and a mail client to finish a job on its own. A harness is the wrapper program around the model, such as Claude Code or Codex, that feeds it messages and runs its commands. When a job outgrows the context window (the text a model can hold at once), the harness uses compaction: it squeezes old history into a summary.\n\n## The problem\nAgents now get work lasting days. That work depends on state: what was promised, which document version is current. Today's benchmarks mix step difficulty, history needed, and number of open tasks. So when an agent fails, nobody can tell if the step was hard or its memory was wrong.\n\n## The idea\nThink of a clerk with a notebook. The question is not only \"did they lose it?\" but \"is what they wrote still true?\" The authors design a job where every step is easy, so mistakes must come from bad bookkeeping. Then they dial that load up and down.\n\n## How it works\n1. **The job.** The testbed, called Vendor Onboarding, has the agent handle supplier onboarding, payment cleanup and risk audits by email. A policy of 120 rules defines each correct reply.\n2. **Tracked values.** Each case has a counter that goes up by one per event, and each document has a version number. Every reply must quote both correctly.\n3. **Fixed mail stream.** Incoming mail is scripted in advance and ignores the agent's replies. So every action has one known right answer.\n4. **Blame each error.** Each error is traced to what broke first: the case was dropped, a value was carried wrong, the wrong step was chosen, or the email was malformed.\n5. **The matrix.** Four models (GPT-5.6 Terra, GLM, Sonnet, Opus) ran in four harnesses (Claude Code, Codex, Hermes, OpenClaw). That gave 48 runs and 22,448 required actions.\n\n## Results\nAccuracy ranged from 30.5% to 99.2% (Opus in Claude Code).\n\nTerra shows the first failure type. Given one case alone, it picked the right action for 119 of 120 rules. Over 14-day runs it averaged only 30–51%. It silently stopped sending required emails in 11 of 12 runs, usually between days 6 and 11.\n\nThe other three models show the second type. Over half (53.0%) of their failures used a wrong counter or version. At least 419 failures came from notes or scripts the agents wrote themselves. One buggy batch script alone caused 108 failed actions across 78 cases.\n\nForcing compaction every day lifted Terra in Codex from 42.4% to 75.9%. Unsent actions fell from 672 to 12, but wrong counters stayed the top error. Adding advice to rebuild cases from the mailbox reached 84.8%, the best result.\n\nResearchers also secretly changed counters in Sonnet's own notes file. In 23 of 30 edited cases (77%), its next reply used the false value.\n\n## Why it matters\nCompanies want agents running for days on support or finance queues. This shows keeping notes is not enough. Harnesses should check remembered values against the source, such as the real inbox. The testbed also separates memory errors from reasoning errors.\n\n## Caveats\nThe study covers one email scenario. The mail never reacts to the agent, so errors cannot snowball or be corrected by a counterparty. It is unknown if the patterns hold in coding or research. Many comparisons rest on one run per setting. Fixes were tried on only two model-harness pairs.\n\n## Key terms\n- **Agent harness:** the program that wraps a model, passes it messages and runs its tool commands.\n- **Context window:** the maximum text a model can consider at once.\n- **Compaction:** summarizing old conversation so the agent can keep going.\n- **Carry failure:** acting on a remembered value, like a counter, that is wrong.\n"
+    }
+   ]
+  },
+  {
+   "id": "inference",
+   "name": "Inference Optimization",
+   "color": "#a78bfa",
+   "papers": [
+    {
+     "id": "2612.38356",
+     "title": "Atrium: Toward Oracle-Level KV Cache Management",
+     "authors": [
+      "Yangmin Li",
+      "Mingyuan Ma",
+      "Zheyu Fu",
+      "Yueying Li",
+      "Pantea Zardoshti",
+      "Balaram Buddharaju",
+      "Patrice Castonguay",
+      "Kaixi Matteo Chen"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Atrium keeps the single KV cache copy that decode GPUs already receive and manages it cluster-wide, reaching near-perfect cache hit rates and up to 1.68x higher throughput for agentic LLM serving.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.38356",
+     "pdf_url": "https://arxiv.org/pdf/2612.38356",
+     "summary_md": "## In one sentence\nAtrium is a memory manager for large AI serving clusters that keeps exactly one reusable copy of each conversation's cached data, so agent sessions rarely have to reprocess their history.\n\n## Background you need\nWhen a language model reads text, it builds a KV cache (the model's short-term memory of what it has already read). Big deployments often split work in two: \"prefill\" GPUs read the prompt, and \"decode\" GPUs write the answer. This split is called disaggregated serving. GPUs have small fast memory; servers add larger, slower host memory.\n\n## The problem\nAI agents resend their whole history every turn. In a 1,400-session test, a turn averaged about 150,800 input tokens, yet only about 6,500 were new. A good cache skips the rest.\n\nToday's caches waste this chance. Per-server caches only hit if the next turn lands on the same server. Shared stores keep two or three copies, which took 8.0 to 8.6% of cache memory in the authors' deployments. Small losses matter: raising the hit rate from 95% to 96% cuts about a fifth of prefill work.\n\n## The idea\nThe decode GPU already receives a full copy of the cache from prefill in order to write the answer. Atrium simply keeps that copy after the turn ends and makes it the official one. Think of an office where files stay on whichever desk last used them, and a clerk keeps a list of where each one sits. Nobody makes photocopies.\n\nThe target is the \"oracle bound\": the hit rate of one perfect cluster-wide cache with zero overhead.\n\n## How it works\n1. **One directory.** A central index tracks every cached block across all GPUs and host memory. It decides placement and eviction but never moves data.\n2. **The hand-off is the storage.** The copy sent to decode becomes the main copy, so saving a turn costs no extra data movement.\n3. **Quiet demotion.** Only under memory pressure does Atrium move blocks to slower host memory, in paced chunks (5 GB per second per GPU). Spare prefill GPU memory is a last tier before deletion.\n4. **Smart eviction.** All blocks are ranked in one global order by expected value, with a run-time estimate of how long idle sessions stay useful.\n5. **Direct reads.** On the next turn, prefill pulls needed blocks layer by layer from wherever they sit, ahead of computation.\n\n## Results\nTests replayed recorded agentic coding sessions on two NVIDIA rack systems with the TensorRT-LLM and SGLang engines.\n\n- Atrium reached 99.1 to 100% of the oracle hit rate. In practice, it came within a hair of a perfect cache.\n- Decode step time changed by less than 1%, so the bookkeeping is nearly free.\n- With TensorRT-LLM, peak throughput was 115,728 tokens per second per GPU, 1.48 times a setup using the Mooncake shared store. With SGLang, it was 269,338 tokens per second per GPU, 1.68 times SGLang's own tiered cache.\n- On 32 GPUs, Atrium kept 756 sessions within the latency target, versus 450 to 600 for baselines. Useful throughput was 1.76 times the engine's own cache and 1.30 times the shared store.\n\n## Why it matters\nAgent workloads like coding assistants mostly reread long histories, and operators pay for that in GPUs and power. Atrium removes most of this waste without new hardware. It plugs into SGLang without source changes and into TensorRT-LLM through hooks.\n\n## Caveats\nAtrium needs host memory, a fast network card per GPU, and engine hooks. It assumes a session's next turn rereads its prefix, true for 98.2% of reusable tokens here. Above roughly 400 tokens per second per user, its edge over Mooncake vanished. A directory restart empties the pool. Tests used specific models and top-end racks.\n\n## Key terms\n- **KV cache**: stored intermediate results for text the model has already read, reused to avoid recomputing.\n- **Prefill / decode**: reading the prompt versus generating the answer, often done on separate GPUs.\n- **Hit rate**: the share of input tokens found in the cache instead of recomputed.\n- **Goodput**: throughput that still meets the latency target.\n"
+    }
+   ]
+  },
+  {
+   "id": "transformer-opt",
+   "name": "Transformer Optimization",
+   "color": "#f472b6",
+   "papers": [
+    {
+     "id": "2612.12933",
+     "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+     "authors": [
+      "Jiang Wu",
+      "Yutong Song",
+      "Hongbo Wang",
+      "Guanghe Cao",
+      "Jeff Lei Liang"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Starting each attention head with a different look-back distance keeps the early layers of a sparse Mixture-of-Experts model learning, reaching the same loss with up to 39% fewer training tokens.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.12933",
+     "pdf_url": "https://arxiv.org/pdf/2612.12933",
+     "summary_md": "## In one sentence\nThe authors change how the attention layers of a Mixture-of-Experts language model start out, and the early layers stop going idle. The model then reaches the same quality with up to 39% less training data.\n\n## Background you need\nA Mixture-of-Experts (MoE) model has many small sub-networks called experts, and a router sends each word to only a few. Attention is the part of each layer that decides which earlier words to look at. RoPE (rotary position encoding, a common way of telling attention how far apart two words are) is used in almost every modern model.\n\n## The problem\nIn MoE models with many tiny experts, experts in the first few layers quietly stop learning early in training. Loss curves look smooth, so nobody notices. In the authors' own 5-billion-parameter baseline, 45.6% of expert parameters were stalled, and only 14 of 31 attention layers were doing real work. That is wasted compute and memory. Current fixes add modules or an extra loss, which changes the model or its goal.\n\n## The idea\nAt the start of training, every attention head spreads its focus evenly over all past words. Early layers get no local context, so their experts receive tiny learning signals. Weight decay in AdamW (the standard optimizer) then shrinks them toward zero, while deeper layers take over. The fix is to give each head a different \"reading distance\" from day one, like handing a team of readers different zoom levels, from one word back to the whole document.\n\n## How it works\n1. Add a small learnable offset to each head's queries and one shared offset to the keys. These are applied before RoPE.\n2. Set these offsets with a fixed formula that uses RoPE's built-in range of frequencies. Head one starts out looking about one word back. Each later head looks geometrically further, up to roughly the whole context. There are no knobs to tune.\n3. Each head's starting attention fades smoothly with distance, following a curve called the Poisson kernel.\n4. Rescale each head's output so that sharply focused heads do not start out louder than evenly spread ones.\n5. Train normally. The architecture, loss and optimizer stay unchanged, and step time is within 1% of the baseline.\n\n## Results\nThe test model has 4.89 billion parameters (0.24 billion active), with 8 of 512 experts used per word. It trained on 5.2 billion tokens of web text.\n- Validation loss (prediction error on held-out text; lower is better) after 20,000 steps dropped from 2.786 (baseline) to 2.700.\n- To match each baseline's final loss, the new method needed 39% fewer tokens than plain training. It needed 26% fewer than a short-convolution add-on and 18% fewer than the auxiliary-loss fix. So a run that needed 10 days could finish in about 6.\n- All 31 attention layers stayed active, against 14 for the baseline. Stalled expert parameters fell from 45.6% to 1.1%.\n\n## Why it matters\nTeams pretraining large MoE models could get a sizable efficiency gain from a change that is just a few lines at initialization. It costs no extra compute and needs no new modules. It also explains a silent failure worth checking for in existing models.\n\n## Caveats\nOnly one model size (5B) and one dataset were tested, with a limited number of runs. There are no downstream task scores, only validation loss and internal health checks. It was tested only with AdamW, not newer optimizers like Muon. Models without RoPE are untested. The paper's text and its table give different savings figures for some baselines, though both agree on the 39% headline.\n\n## Key terms\n- **Mixture-of-Experts:** a model with many small sub-networks where each word uses only a few.\n- **Attention head:** one of several parallel \"spotlights\" in a layer, each choosing which past words to focus on.\n- **RoPE:** a method that encodes word distance by rotating vectors, used by most modern language models.\n- **Weight decay:** an optimizer step that gently shrinks weights each update, which hurts weights that get little learning signal.\n"
+    }
+   ]
+  },
+  {
+   "id": "gpu",
+   "name": "GPU Kernels",
+   "color": "#34d399",
+   "papers": [
+    {
+     "id": "2610.37200",
+     "title": "PipeLink: Contract-Guided Linking of GPU Kernel Components",
+     "authors": [
+      "Jize Guo",
+      "Xupeng Miao"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "PipeLink lets separately compiled GPU kernel parts declare what resources they need, then links them into one kernel that runs within 0.2% of a hand-merged build.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2610.37200",
+     "pdf_url": "https://arxiv.org/pdf/2610.37200",
+     "summary_md": "## In one sentence\nPipeLink is a \"linker\" for GPU code: it lets engineers build pieces of a fast GPU program separately, then joins them into one program that runs as fast as a hand-merged version.\n\n## Background you need\nA GPU kernel is a small program that runs across thousands of GPU threads at once. The fastest kernels are teams of parts running side by side on one streaming multiprocessor (SM, one of the GPU's many small cores). One part loads data, one multiplies matrices, one writes results. They share scarce resources: fast on-chip memory, barriers (signals telling parts when to wait), thread groups called warps, and registers.\n\n## The problem\nEach part quietly hard-codes its assumptions, such as \"I own barrier 3.\" Nothing in its interface records this. So parts cannot be compiled separately and swapped, the way normal software libraries can. To combine parts from two libraries, engineers fork and hand-edit the source, or split the work into several slower kernels. Linking by function name alone fails: in the authors' test, changing one tile-size number and relinking produced kernels that hung or left outputs blank.\n\n## The idea\nThink of kernel parts as shipping containers with labels. Each label (a \"contract\") states what the part needs and what it delivers. A port operator reads every label and assigns each container a berth, rather than letting ships pick their own spots. PipeLink is that operator for the GPU core's resources.\n\n## How it works\n1. **Package each part.** A part is compiled into an object file plus a manifest holding its contract: needs (warps, memory, barriers, inputs) and promises (outputs, functions). No source code must ship.\n2. **Ask instead of assume.** The code never writes a fixed barrier number or address. It calls a placeholder \"handle\" function. The linker defines each handle to return a constant, and the compiler's final pass folds it in, so there is no run-time cost.\n3. **Check compatibility.** Producers and consumers are paired by name and checked for matching memory type, data layout and waiting protocol. Each rejection cites one of 44 named rules.\n4. **Solve one joint layout.** A constraint solver (a tool that searches for settings satisfying all rules) places every part at once.\n5. **Generate the glue.** The linker picks the cheapest valid way to pass data between parts and checks it against a hardware model.\n\n## Results\nAcross 51 timed setups on NVIDIA Hopper (H200) and Blackwell (B300, RTX 5090) GPUs, linked kernels ran within 0.2% of the same code built as one unit. So the modularity is essentially free.\n\nSwapping parts also unlocked new combinations:\n- Dropping a CuTe attention part into a ThunderKittens Llama-1B decoding kernel gave 2.16× speedup at 4,096 tokens, though it was about 5% slower at 16 tokens.\n- A four-GPU mixture-of-experts kernel built from different owners' parts matched the original hand-merged kernel (0.99–1.01×).\n- Reusing one frozen attention core, block-sparse attention ran 2.26–2.73× faster than the best expert alternative.\n- A fused matrix multiply plus activation for Qwen3-32B ran about 1.2× faster than NVIDIA's cuBLAS library followed by a separate activation step.\n\n## Why it matters\nKernel work today often means one giant, hand-tuned file per model. PipeLink points toward reusable kernel parts shipped like libraries. AI agents that write kernels could also build and test one part at a time.\n\n## Caveats\nContracts are checked against each other, not against the code, so a part that breaks its contract can still give wrong answers. Generated glue only moves data within one thread block. On plain dense attention, the authors' core trails FlashAttention-3 (0.84–0.99×); PipeLink keeps speed but adds none. Porting existing kernels takes real effort, and packages are tied to one GPU architecture and CUDA major version.\n\n## Key terms\n- **Kernel**: a program that runs in parallel on the GPU.\n- **Streaming multiprocessor (SM)**: one GPU core with its own small, fast memory.\n- **Linker**: a tool that joins separately compiled pieces into one program.\n- **Contract**: a machine-readable label of what a part needs and provides.\n- **Megakernel**: one large kernel running many model steps without returning to the CPU.\n"
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Autonomous Robotics",
+   "color": "#fbbf24",
+   "papers": [
+    {
+     "id": "2612.46234",
+     "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+     "authors": [
+      "Hanjiang Hu",
+      "Silong Yong",
+      "Cheng Yang",
+      "Menglei Chai",
+      "Spencer Ma",
+      "Bowei Li",
+      "Chen Cao",
+      "Leo Chenghui Li"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "By alternately refitting its simulator to real runs and retraining its policy in simulation, a two-handed robot went from 245 wrong notes to zero on Mozart's Turkish March.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.46234",
+     "pdf_url": "https://arxiv.org/pdf/2612.46234",
+     "summary_md": "## In one sentence\nA two-handed robot learns to play real piano pieces with zero wrong notes by repeatedly fixing both its practice simulator and its playing policy, using the real piano as the referee.\n\n## Background you need\nRobots often train in a simulator (a physics video game of their world) because real practice is slow and risky. But simulators are never quite right, so skills can fail in reality: the \"sim-to-real gap\". A policy is the learned controller that moves the robot. Reinforcement learning (RL) trains it by trial and error.\n\n## The problem\nPressing piano keys is very sensitive to tiny modeling mistakes. A key height off by a millimeter, or a motor lagging a few dozen milliseconds, turns a note into a miss. A simulator built from spec files gets these wrong, and policies learn to exploit the errors. One policy made 20 errors in simulation but 79 on the real robot. Training on the real robot instead means risky random exploration on expensive hands.\n\n## The idea\nImprove the simulator and the policy in turns, not once. Picture a musician practicing on a home keyboard. After each real concert, they adjust it to feel more like the concert piano, then practice again, starting from their best real performance. Here the piano resets itself and reports every note, giving an exact error count with no human judge.\n\n## How it works\n1. **Start from a human.** Pianist video is mapped onto the robot's 54 joints (two 7-joint arms, two 20-joint hands). This gives a reference motion and a first simulator from spec files.\n2. **Train a correction policy.** A residual policy (an add-on that nudges the reference motion) is trained with RL in simulation, with penalties for collisions or stalls. Real runs are never training data; the robot replays the best simulated performance.\n3. **Refit the simulator.** Real runs are used to re-estimate settings like keyboard position, key heights and triggers, fingertip pads, finger stiffness and arm lag. A new simulator is kept only if it predicts past real runs better.\n4. **Re-anchor and polish.** The best real performance seeds the next round. Near the end, millimeter-scale fixes sized from measurements clean up the last notes.\n5. **Agents run the loop.** AI coding agents acted as trainer, robot operator and monitor. A human set goals and fixed hardware.\n\n## Results\nErrors are missed or extra notes (worst of three runs).\n- **Turkish March (368 notes):** 245 errors, then 131 after reference fixes, 38 after RL, 0 after final polish (34 accepted versions).\n- **Canon (271 notes):** 48 to 4 to 0, over 19 versions.\n- **Jingle Bells (194 notes):** 145 to 37 to 17 to 0, over 8 versions.\n- **Für Elise (292 notes),** via a separate agent setup: 93, 21, 5, 1, then 0.\n\nThe baseline let agents edit the motion directly on the robot, with no simulator. From the same 48-error Canon version, it reached only 38 errors after 22 more versions. The fitted Canon simulator predicted 53 errors when the robot made 51; the spec-file version predicted 157 to 171.\n\n## Why it matters\nThis is a practical recipe for closing the sim-to-real gap on a precise, touch-heavy task. Exploration stays safely in simulation; reality is only for testing and measuring. It hints at robots that tune their own simulators instead of needing hand calibration.\n\n## Caveats\nSimulator, policy and reference changed together, with no controlled tests, so it is unclear which part mattered most. The baseline was stopped early. Only four pieces were tested. Playback is open-loop: the robot does not listen or feel keys. Simulators were fitted per piece, some values patching unmodeled effects. The method needs a task that scores and resets itself. Total time is not reported.\n\n## Key terms\n- **Sim-to-real gap:** the mismatch between simulated and real robot behavior.\n- **Residual policy:** a learned controller that adds small corrections on top of an existing motion.\n- **Safe reinforcement learning:** trial-and-error training with explicit penalties for unsafe behavior.\n- **System identification:** estimating a simulator's physical settings from real measurements.\n- **Open-loop:** playing back a fixed motion without reacting to sensor feedback.\n"
+    }
+   ]
+  },
+  {
+   "id": "llm-vlm",
+   "name": "LLM & VLM",
+   "color": "#fb7185",
+   "papers": [
+    {
+     "id": "2612.46155",
+     "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+     "authors": [
+      "Yecheng Wu",
+      "Song Han",
+      "Han Cai"
+     ],
+     "source": "arXiv new",
+     "upvotes": 0,
+     "tldr": "Training small reasoning vision-language models on their own answers, rewarding words that depend on the image and survive a 'be concise' test, raises accuracy by 1.54 points while cutting output length by 21.2%.",
+     "image": null,
+     "abs_url": "https://arxiv.org/abs/2612.46155",
+     "pdf_url": "https://arxiv.org/pdf/2612.46155",
+     "summary_md": "## In one sentence\nThe authors show a way to retrain small image-reading AI models so they look at the picture more carefully and ramble less, gaining a little accuracy while writing about a fifth fewer words.\n\n## Background you need\nA vision-language model (an AI that takes an image plus a question and writes an answer) can now \"reason\": it writes a long chain of thought (step-by-step scratch work) before giving its answer. On-policy distillation is a training method where the student model writes its own answers and a reference model grades each word, nudging the student word by word. A token is a word-piece; counting generated tokens is a simple measure of how much work an answer costs.\n\n## The problem\nReasoning image models often think for a long time and still misread the picture. Long answers cost money and time. The common fix borrows a stronger, reasoning-tuned model as a teacher. The authors find this mostly teaches text reasoning, not better seeing. On one maths-with-diagrams test (MathVision), a 4-billion-parameter Qwen3-VL student scored 62.2% when guided by its own starting version. It scored lower, 58.1% and 60.8%, with two outside teachers.\n\n## The idea\nInstead of copying a smarter teacher, the model learns from two self-made contrasts. Think of a student checking homework twice. First they cover the diagram: any sentence they could still write was a guess. Then they imagine being told \"keep it short\" and see what they would cut.\n\n## How it works\n1. The student answers a training question by itself, producing its own chain of thought.\n2. Image signal: a frozen copy of the student rescores each word twice, once with the real image and once with an all-black image. Words that are much more likely with the real image get rewarded, because they come from actually seeing.\n3. Brevity signal: a frozen model from the same family rescores the words with and without an instruction asking for a concise answer. Words that become more likely under that instruction get favored.\n4. The two signals reshape the starting model's word choices into one combined target. The student is then trained offline toward that target.\n\n## Results\nAcross six Qwen3-VL and Qwen3.5 students and five benchmarks, accuracy rose by 1.54 percentage points on average. Generated tokens fell by 21.2% versus the starting models. A 10,000-token answer shrinks to about 7,900.\n\nImage-based reasoning turned out easier to shorten than text-only reasoning. With the same \"be concise\" recipe, Qwen3-VL-4B went from 15.1k to 8.0k tokens on MathVision, losing only about half a point of accuracy. On the text maths test AIME25, it saved less (28.2k to 23.4k tokens) and lost 3.5 points.\n\nThe image signal sits early, while the model first reads the picture: about half falls in the first 256 tokens, versus 13% or less for a text-only recipe.\n\nCombining both signals worked well. On MathVision, Qwen3-VL-4B-Thinking reached 64.14% at 11.8k tokens, beating either signal alone. Against a competing method called VCSD on Qwen3-VL-8B, accuracy matched (71.32% vs 71.29%) with 5.32k tokens instead of 6.71k. On Qwen3.5-4B, VCSD was slightly more accurate (78.54% vs 78.00%) but used 8.68k tokens versus 6.37k.\n\n## Why it matters\nTeams shipping image-reading assistants on phones or cheap servers pay per token and per second. A recipe that trims a fifth of the output while nudging accuracy up lowers cost and wait time. It needs no bigger teacher model.\n\n## Caveats\nSavings are counted in tokens, not in measured time or total compute. All students were under 10 billion parameters, so larger models are untested. Accuracy gains are modest. The analysis of where the signal sits shows a pattern, not what the model is actually thinking.\n\n## Key terms\n- **Vision-language model**: an AI that reads images and text together and answers in text.\n- **Chain of thought**: the step-by-step scratch work a model writes before its final answer.\n- **On-policy distillation**: training a student on its own answers, with each word scored by a reference model.\n- **Token**: a word-piece; the unit of model output and cost.\n- **Frozen model**: a copy that is not updated, used only for scoring.\n"
+    }
+   ]
+  }
+ ]
+}
