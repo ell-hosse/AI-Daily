@@ -1,0 +1,226 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02T10:36:15Z",
+  "news": [
+    {
+      "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on the most advanced AI models",
+      "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft",
+      "source": "The Next Web",
+      "summary": "Jeffries told the Financial Times that AI companies should pause their most advanced models until safety concerns are addressed. That goes beyond his party's plan for government reviews before release, and a mandatory pause would need a law the president could veto.",
+      "image": "https://media.thenextweb.com/2027/01/hakeem-jeffries-greets-audience-washington-2025.jpg",
+      "ts": 1798826820
+    },
+    {
+      "title": "Plaud says an intruder accessed some users' recordings, transcripts and AI summaries",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "source": "Engadget",
+      "summary": "The AI note-taking company found the breach of part of its AWS cloud storage on December 15 and has now emailed affected users. It says access has been shut off, it has no evidence of misuse, and affected workspaces get 90 days of free membership.",
+      "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/intro-1798821958.jpg",
+      "ts": 1798822200
+    },
+    {
+      "title": "Arcee open-sources Neo-Flash and Neo-Lite, sparse base models that loop their middle layers",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "source": "Arcee AI",
+      "summary": "Neo-Flash-Base has 426B total parameters but only about 7B active per token, was trained on 18T tokens and supports a 512K context. The smaller Neo-Lite-Base has 206B parameters, about 4B active, and was trained on 65T tokens.",
+      "image": "https://cdn.sanity.io/images/qmhg7q8j/prod/2e11b88f2296864cdfe8abef28a5cd8376f0c8f2-2400x1080.png?rect=172,0,2057,1080&w=1200&h=630&q=80&auto=format",
+      "ts": 1798815600
+    },
+    {
+      "title": "US startups raised a record $618.5B in 2026, with about 80% going to AI",
+      "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+      "source": "The Next Web",
+      "summary": "PitchBook's early count nearly doubles 2025's total, with over 40% arriving in the first quarter as OpenAI and Anthropic closed huge rounds. Fourth-quarter funding dipped 4.2% and AI's share fell to 63%.",
+      "image": "https://media.thenextweb.com/2026/11/jeff-bezos-blue-origin-blue-moon-lander-cape-canaveral.jpg",
+      "ts": 1798842540
+    },
+    {
+      "title": "Users find two more device-fingerprinting tools in Claude Desktop after Umber Finch removal",
+      "url": "https://notebookcheck.net/Glistening-Summit-and-Sift-fingerprinters-found-in-Claude-after-Umber-Finch-removal.1491946.0.html",
+      "source": "Notebookcheck",
+      "summary": "Users found a third-party fraud-detection script, Sift, that remains active, and an Anthropic-built module, Glistening Summit, that was removed in a December 30 update. Anthropic has not explained what Glistening Summit was for.",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Anthropic-CEO-Dario-claims-security-is-their-top-priority-after-adding-spyware-in-Claude.jpg",
+      "ts": 1798747200
+    },
+    {
+      "title": "Virginia declares a 45-day cyber emergency and activates the National Guard",
+      "url": "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/",
+      "source": "Virginia Mercury",
+      "summary": "Gov. Spanberger's order follows Christmas attacks on two state agencies and frees up to $12 million in emergency funds. Her office cited a 3,000% rise in calls to incident-response firms worldwide since December 1, as lawmakers prepare AI bills.",
+      "image": "https://virginiamercury.com/wp-content/uploads/2026/12/IMG_2274.jpg",
+      "ts": 1798740780
+    },
+    {
+      "title": "HHS investigates after AI audits flag about 750 papers with suspicious random-looking data",
+      "url": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
+      "source": "Deseret News",
+      "summary": "Two groups used Claude to screen about 9 million works and flagged papers whose numbers match random number generator output. The administration says it will try to recover NIH money, while some scientists warn AI screening can produce false positives.",
+      "image": "https://www.deseret.com/resizer/v2/VJGMULQGDVFLTPG7AXERG2HDYQ.jpg?focal=1484%2C1047&auth=5dad18f423ee4e663612fc8b58c7f4afe6e84a8cb6355b3fbff21d9c88f9a8a3&width=630&height=331",
+      "ts": 1798714800
+    },
+    {
+      "title": "MIT uses reinforcement learning to design defects that strengthen fusion-magnet superconductors",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "summary": "In simulations, AI-chosen defect patterns raised the current a superconducting film can carry about 15-fold over random patterns, and by nearly 50% over a defect-free film. The work appeared in the journal Newton.",
+      "image": "https://news.mit.edu/sites/default/files/images/202612/MIT-Fusion-Magnets-01.jpg",
+      "ts": 1798729200
+    },
+    {
+      "title": "Tougher US limits on AI chip exports to China take effect",
+      "url": "https://www.tipranks.com/news/nvidia-ceo-jensen-huang-faces-tougher-2027-as-u-s-china-chip-curbs-take-effect",
+      "source": "TipRanks",
+      "summary": "The Export Controls Modernization Act, which became law without the president's signature, starts restricting AI chip sales to China from January 1. Allies such as the Netherlands get 150 days to align their rules.",
+      "image": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2027/01/shutterstock_4236100459.jpg",
+      "ts": 1798812000
+    }
+  ],
+  "tracks": [
+    {
+      "id": "autonomous",
+      "name": "Autonomous Systems",
+      "color": "#22d3ee",
+      "papers": [
+        {
+          "id": "2612.28093",
+          "title": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling",
+          "authors": [
+            "Mengxu Ma"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "Self-driving models that fuse camera and laser scans can crash into a stopped car just because its brake lights look dim, and ClearDrive fixes this by giving the laser data its own camera-free safety check.",
+          "image": "https://paper-assets.alphaxiv.org/paper-figures/01a28790-3e2e-7be5-a7e1-34985075618b/01a28a71-b002-71bd-9855-686a24241f62.png",
+          "summary_md": "## In one sentence\nThe paper shows that a self-driving planner can ignore a stopped car it clearly \"sees\" with its laser scanner when the car's brake lights look dim. It then proposes ClearDrive, which adds a camera-free check that catches such obstacles.\n\n## Background you need\nMany self-driving systems are \"end-to-end\": one neural network takes raw sensor data and directly outputs a path to drive. They often combine cameras with LiDAR, a laser scanner that measures the 3D shape of the scene. A world model is a part of the network that predicts how the scene will look a few seconds ahead. Planners are scored on NAVSIM, a benchmark built from real driving logs, using PDMS, a 0–100 score that rewards safe, legal, comfortable progress.\n\n## The problem\nAdding LiDAR should make a car robust when the camera is fooled. The author found the opposite in a simple test. On 118 traffic-queue logs, they dimmed only the lead car's brake lights, about 0.24% of the front camera's pixels. A strong camera-plus-LiDAR planner lost 13.6 to 36.8 points of PDMS. The LiDAR data did not change at all.\n\nDimming the same number of pixels elsewhere on the car body changed scores by at most 1.3 points. So the planner had learned \"red lights mean stopped\" as a shortcut. A single LiDAR scan shows where a car is, but not whether it is moving, so the network leaned on the camera cue instead.\n\n## The idea\nThink of a driver with a passenger whose only job is to shout \"there is a wall ahead\" using a tape measure, never looking at colors. The driver still plans the route, but the passenger can veto dangerous choices. ClearDrive keeps the normal fused planner, and adds a separate LiDAR-only branch that maps things that are not moving and vetoes paths that would hit them.\n\n## How it works\n1. **Shared planner.** Camera and LiDAR feed a shared encoder. A planner looking at four recent frames proposes candidate paths, as before.\n2. **Training-only helper.** During training, an extra head learns to predict where moving obstacles and off-road areas will be 0.5 to 4 seconds ahead. It is removed when the car drives, saving about 3.5 milliseconds per step. Random camera dropout during training also pushes the planner to use geometry.\n3. **Camera-free static branch.** A small separate network reads four aligned LiDAR scans and never sees the camera. Stacking scans over time reveals which objects are standing still.\n4. **Score fusion.** Each candidate path is checked against this static map. Paths that would hit a detected obstacle get their safety scores lowered, so a safer path wins.\n\n## Results\nOn the standard NAVSIM test set (12,146 frames), ClearDrive scores 89.68 PDMS with 120 collisions. The strong baseline WoTE scores 87.80 with 190 collisions. That is 36.8% fewer collisions.\n\nThe standard test set is filtered and contains only 3 frames of cars waiting in queues. On 136 unfiltered city logs, stopped queues make up about 30% of frames, and ClearDrive ranks first at 85.54 PDMS.\n\nWith dimmed brake lights, ClearDrive keeps 82.43 PDMS and 106 collisions, slightly above its own score on the original images. Simply bolting the static branch onto WoTE gave only 65.78 PDMS and 640 collisions, so the training changes matter too. Under full camera failure it scores 85.7, and 82.7 under simulated rain or snow, degrading less than fusion, diffusion and reinforcement-learning baselines.\n\n## Why it matters\nBrake lights can be dim, dirty or broken in real life. A car that brakes only when it sees red is dangerous. This work gives a cheap test for that hidden shortcut and a fix that adds little runtime cost. The brake-light probe could become a standard check for any multi-sensor planner.\n\n## Caveats\nAll tests are offline on logged data, not closed-loop driving where the car's actions change what happens next. The static branch only handles still objects and finds 79.2% of them. Cars cutting in or crossing are not addressed. The deeper diagnosis was run only on WoTE, so other planners may fail differently. It is a single-author preprint.\n\n## Key terms\n- **End-to-end driving:** one network goes straight from sensor data to a driving path.\n- **LiDAR:** a laser scanner that measures distances to build a 3D point cloud.\n- **World model:** the part of a network that predicts how the scene will change.\n- **NAVSIM / PDMS:** a benchmark built from real driving logs and its 0–100 safety-and-progress score.\n- **Shortcut learning:** when a model relies on an easy cue (red lights) instead of the real signal (geometry).",
+          "abs_url": "https://arxiv.org/abs/2612.28093",
+          "pdf_url": "https://arxiv.org/pdf/2612.28093"
+        }
+      ]
+    },
+    {
+      "id": "inference",
+      "name": "Inference Optimization",
+      "color": "#a78bfa",
+      "papers": [
+        {
+          "id": "2612.45583",
+          "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+          "authors": [
+            "Cunyang Wei",
+            "Prajwal Singhania",
+            "Abhinav Bhatele",
+            "Yafan Huang"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "CacheSplice keeps a tiny low-precision copy of a language model's memory on the GPU to guess the next words fast, then fetches just the important missing detail from CPU memory to check them, giving up to 3.3x more throughput with no accuracy loss.",
+          "image": "https://paper-assets.alphaxiv.org/paper-figures/01a2c489-464d-72bd-a2d9-317b6afbddf6/01a2c638-1816-7425-91f1-390259072159.png",
+          "summary_md": "## In one sentence\nCacheSplice lets a language model read very long documents faster and with far less GPU memory, by drafting words from a blurry copy of its memory and checking them against sharp detail only where it matters.\n\n## Background you need\nWhen a language model writes, it keeps a KV cache: its short-term memory of every word it has already read. This cache grows with the length of the input. Speculative decoding is a speed trick where a cheap \"draft\" guesses several next words, and the full model checks them all at once. Quantization means storing numbers with fewer bits, like saving a photo at lower quality.\n\n## The problem\nFor long inputs, the KV cache becomes the bottleneck. For the Llama-3.1-8B model, one 128,000-token request needs about 16 GB of cache, more than the model itself. On a 40 GB A100 GPU, the popular vLLM serving system fits only one such request at a time.\n\nExisting fixes each give something up. Compressing the cache loses accuracy. Moving it to CPU memory is slow. Standard speculative decoding needs a second model with its own cache, and some versions become slower than plain decoding as inputs get longer.\n\n## The idea\nImagine a student with a pocket summary of a textbook and the full book in a locker down the hall. They answer questions quickly from the summary. To double-check, they fetch only the few pages that matter, not the whole book. CacheSplice keeps a low-bit \"summary\" of the cache on the GPU and the remaining precision in CPU memory.\n\n## How it works\n1. **Split the memory.** Each cache entry is stored as an 8-bit number split into two parts. A 2-bit or 4-bit base part stays on the GPU. The leftover bits go to the computer's main memory.\n2. **Draft with the same model.** The model drafts several words using only the low-bit base. No separate draft model or second cache is needed, which is why it is called self-speculative.\n3. **Check sparsely.** While drafting, the model notes which past words it paid most attention to. For only those entries, it fetches the leftover bits and splices them back to restore full detail. Less important entries stay at low precision rather than being dropped.\n4. **Fast plumbing.** Custom GPU code computes attention directly on packed low-bit data. Fetching leftovers overlaps with drafting, so the GPU rarely waits. A tuner picks the bit width and draft length for each model and machine.\n\n## Results\nCompared with vLLM on A100 GPUs, CacheSplice cuts GPU cache memory by up to 5.5x and raises decoding throughput by up to 3.3x. At 128K tokens, one request needs 2.9 GB of GPU cache instead of 16 GB, so five requests fit where vLLM fits one. A single request alone runs 1.3x faster.\n\nAccuracy holds up. On RULER and LongBench, two long-document test suites, scores stay within 0.6 and 0.1 points of full-precision results for Llama-3.1-8B. Their 2-bit attention code runs 4.8x faster than FlashAttention-2, a widely used fast attention routine. Dropping unimportant entries instead of keeping them at low bit cost up to 5 points on some tasks.\n\n## Why it matters\nLong inputs, such as whole codebases, contracts or chat histories, are where serving costs explode. Fitting five times more long requests on one GPU could make long-document assistants much cheaper to run. It also removes the need to train and host a separate draft model.\n\n## Caveats\nSpeed was measured only on A100 GPUs, and only two models (Llama-3.1-8B and Qwen3-14B) were tested. Matching accuracy on benchmarks does not guarantee identical outputs everywhere. The error analysis relies on simplifying assumptions. The bit width and draft length must be tuned for each setup.\n\n## Key terms\n- **KV cache:** the model's stored memory of everything it has read so far.\n- **Speculative decoding:** a cheap guess of several next words, verified by the full model in one step.\n- **Quantization:** storing numbers with fewer bits to save memory.\n- **Offloading:** moving data from GPU memory to the computer's larger but slower main memory.\n- **Throughput:** how many words the system generates per second across all users.",
+          "abs_url": "https://arxiv.org/abs/2612.45583",
+          "pdf_url": "https://arxiv.org/pdf/2612.45583"
+        }
+      ]
+    },
+    {
+      "id": "transformer-opt",
+      "name": "Transformer Optimization",
+      "color": "#f472b6",
+      "papers": [
+        {
+          "id": "2612.46189",
+          "title": "Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion",
+          "authors": [
+            "Yihan Guo",
+            "Xin Liu",
+            "Yanqing Zhu",
+            "Mu Xu"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "RiffAttention speeds up long AI video generation 1.74x without retraining by noticing that some attention heads always look at the same places, so their choices can be precomputed, while only the unpredictable heads decide on the fly.",
+          "image": "https://paper-assets.alphaxiv.org/paper-figures/01a2c513-6e2e-74f5-8162-1cf439c68080/01a2c618-2764-7f62-9858-8c4ad1eede23.png",
+          "summary_md": "## In one sentence\nRiffAttention makes long AI-generated videos faster to produce by letting the model skip most of its \"looking back\" work, using precomputed shortcuts for the parts of the model that behave predictably.\n\n## Background you need\nSome video generators work autoregressively: they create a video chunk by chunk, each chunk built on the ones before. Inside them, attention is the step where each piece of the new chunk looks back at earlier pieces to stay consistent. A model has many attention heads, small parallel units that each look for different patterns. Sparse attention means each head looks at only a few selected blocks of the past instead of all of it.\n\n## The problem\nAttention is expensive. In the authors' profiling on an H100 GPU, full attention takes about half of the generation time for a 30-second video. Sparse attention could cut that, but long videos make it tricky.\n\nFirst, picking the right blocks is hard, and mistakes compound. Each chunk depends on the last, so a bad choice early can warp everything after. Second, deciding which blocks to keep, while the video is being made, costs time too. That overhead can eat the savings.\n\n## The idea\nThink of a newsroom. Some reporters always call the same three sources, so you can hand them a fixed phone list in advance. Others chase different leads every day and must decide each morning. RiffAttention sorts attention heads the same way: stable heads get a precomputed list of where to look, and only the unpredictable heads make live decisions.\n\n## How it works\n1. **Watch the model first.** The authors run full attention on 10 calibration prompts and record which past blocks each head relies on. They keep the shortest list that preserves 90% of each head's attention.\n2. **Sort the heads.** A head is marked \"template-guided\" if even its worst chunk still gets at least 80% coverage from that fixed list. Using the worst case stops early good behaviour from hiding later drift.\n3. **Stable heads reuse the list.** These heads read from a stored lookup table. When consecutive steps pick nearly the same blocks, old history blocks are also pruned. The stored memory itself is not altered.\n4. **Other heads choose live.** For the rest, the method averages query and key vectors per block, scores blocks quickly, and keeps the top ones within a budget set offline.\n5. **Start dense.** The first three chunks use full attention. Sparse attention begins at chunk four, once the memory window is full.\n\n## Results\nOn the LongLive video model, making 30-second videos on one H100, the diffusion loop ran 1.74x faster than full attention. The closest rival, Light Forcing, reached 1.38x. End to end, including text encoding and decoding frames, the speedup is 1.40x. So a video that took 10 seconds takes about 7.\n\nQuality stayed closer to the full-attention output. Peak signal-to-noise ratio (a pixel-level similarity score) was 17.84 dB versus 16.21 dB for Light Forcing, averaged over 6,220 paired videos. Ablations show the trade-off: fixed lists for every head were fastest but least faithful, while live choices for every head were most faithful but slowest. The hybrid sits between.\n\n## Why it matters\nLong, coherent AI video is costly to generate. A method that needs no retraining can be dropped into existing models. The broader lesson, that heads differ in how predictable they are, could apply to long-context language models as well.\n\n## Caveats\nResults cover one model and one GPU type. The hybrid is a trade-off, not a win on every metric: fully live selection had better fidelity. The authors do not prove every head classified as stable stays stable on new prompts. Some explanations for ablation results are suggested but not confirmed.\n\n## Key terms\n- **Autoregressive video generation:** making a video one chunk at a time, each built on earlier chunks.\n- **Attention head:** one of many parallel units that decide which earlier parts to focus on.\n- **Sparse attention:** looking at only selected blocks of the past to save compute.\n- **Lookup table:** a precomputed list reused instead of recalculating each time.\n- **Training-free:** works on an existing model without any retraining.",
+          "abs_url": "https://arxiv.org/abs/2612.46189",
+          "pdf_url": "https://arxiv.org/pdf/2612.46189"
+        }
+      ]
+    },
+    {
+      "id": "gpu",
+      "name": "GPU Kernels",
+      "color": "#34d399",
+      "papers": [
+        {
+          "id": "2612.21630",
+          "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+          "authors": [
+            "Matan Orbach",
+            "Yoav Kantor",
+            "Ariel Gera",
+            "Assaf Toledo"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "IBM researchers built a regularly refreshed test of whether AI coding agents can match real speed-ups that human maintainers merged into popular GPU code, and found the best agent writes correct code 92% of the time but matches the human speed only 58% of the time.",
+          "image": "https://paper-assets.alphaxiv.org/paper-figures/01a2785c-2728-79d2-9b6e-db445b57d3b1/01a27f4d-95cb-7012-9c8a-7ef36bc452b2.png",
+          "summary_md": "## In one sentence\nSWE-KERNEL-BENCH tests whether AI coding agents can rewrite real GPU code to be as fast as the optimizations human experts actually shipped, and finds a big gap between \"works\" and \"fast enough\".\n\n## Background you need\nA GPU kernel is a small program that runs a single heavy operation, like a matrix multiply, on a graphics chip. CUDA and Triton are two popular languages for writing them. Fast kernels are a big reason AI models run affordably. A benchmark is a fixed set of tasks used to compare systems fairly.\n\n## The problem\nAI agents are increasingly asked to write or speed up kernels. But many existing tests use made-up or simplified tasks. Those can leak into training data, and they may not reflect what real projects need. It is also easy to score well by producing code that runs correctly but is no faster than before.\n\nThe authors wanted a test grounded in real engineering work. It should also stay fresh, so models cannot simply memorize answers.\n\n## The idea\nThink of a cooking contest where each challenge comes from a real restaurant. You get the old, slower recipe and must cook the dish as fast as the head chef's improved version, without changing the taste. The benchmark mines merged code changes (pull requests) where maintainers made kernels faster. The agent gets the old version and must match the accepted one.\n\n## How it works\n1. **Mine real speed-ups.** An automated pipeline of three AI agents scans pull requests from popular open-source projects. Each task has the old \"source\" code, the faster \"gold\" version, and realistic input sizes and data types. Every file must cite the exact code path, revision and line numbers, so nothing is invented.\n2. **Review the tasks.** Reviewer models from different families check each task for fidelity and fairness, and can send it back. Four senior developers also rated a random sample of 30 tasks, scoring gold fidelity 4.8 out of 5.\n3. **Check correctness.** The candidate's outputs are compared with the reference on 10 sampled inputs per workload. It must pass every one.\n4. **Check speed.** A task \"passes\" only if the code is correct and at least as fast as the gold version, averaged across workloads, on an NVIDIA H100 GPU.\n5. **Two modes.** In one-shot mode the agent has no GPU access. In tools mode it can compile, test, time and profile its code, up to eight times.\n\n## Results\nThe first release has 160 tasks from 10 production codebases: 88 in CUDA, 71 in Triton and 1 in CuTe. Eight agent systems were tested. The best, Claude Opus 5 with GPU tools, wrote correct kernels for 92% of tasks but matched or beat the human speed on only 58%.\n\nTools help a lot. Without them, the same model was correct 80% of the time and passed 38%. Its average speed went from 0.90x the human version to 1.13x with tools. Rankings also depend on hardware: on a 106-task subset rerun on older A100 GPUs, a GPT-based system passed 63% versus 48% for Opus.\n\n## Why it matters\nKernel work is slow and requires rare expertise. A realistic, refreshable test shows where agents really stand. The gap between correct and fast tells tool builders where to focus: profiling feedback and hardware-aware reasoning.\n\n## Caveats\nTasks were picked by a prioritized search, not random sampling, so they may not represent all kernel work. Kernels are tested alone on synthetic inputs, not inside full applications. Thirteen gold versions later measured slower than their originals but were kept. Token use and time spent by agents are not reported.\n\n## Key terms\n- **GPU kernel:** a small program that runs one heavy computation on a graphics chip.\n- **CUDA / Triton:** two languages for writing GPU kernels.\n- **Pull request:** a proposed code change that project maintainers review and merge.\n- **Speedup:** how many times faster new code runs than a reference version.\n- **Live benchmark:** a test that regularly adds new tasks so it cannot be memorized.",
+          "abs_url": "https://arxiv.org/abs/2612.21630",
+          "pdf_url": "https://arxiv.org/pdf/2612.21630"
+        }
+      ]
+    },
+    {
+      "id": "robotics",
+      "name": "Autonomous Robotics",
+      "color": "#fbbf24",
+      "papers": [
+        {
+          "id": "2612.21781",
+          "title": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+          "authors": [
+            "Zhongben Gong",
+            "Zicheng Huang",
+            "Kangwen Sun",
+            "Xiaoqun Wu",
+            "Mingyang Zhou",
+            "Hui Huang"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "Instead of asking a robot model to eyeball sizes, VGMP turns each object into a measured box or cylinder, lets a language model plan with those numbers, and double-checks every move fits, lifting success on precise multi-step tasks to 84% versus 51% for fine-tuned robot models.",
+          "image": "https://paper-assets.alphaxiv.org/paper-figures/01a27937-1cb0-713e-b1d9-c16707b3c02e/01a2816e-960c-71d6-85b4-74052463c262.png",
+          "summary_md": "## In one sentence\nVGMP helps a robot arm follow instructions like \"put the tallest can in the box with 1 cm to spare\" by measuring objects first, planning with real numbers, and checking each move before doing it.\n\n## Background you need\nVision-language-action models (VLAs) are robot brains trained to go straight from camera images and a text instruction to motor commands. They are flexible but work by pattern-matching, not measuring. An RGB-D camera captures color plus depth, so each pixel also has a distance. A primitive here is a simple geometric stand-in for an object, such as a box or a cylinder with known size and position.\n\n## The problem\nMany real tasks mix exact measurements, comparisons and steps in order. Examples include \"place it 2 cm from the edge\", \"pick the wider one\", or \"sort four cans by height\". End-to-end robot models struggle here because they never explicitly measure anything. A guess that is off by a centimeter can mean a dropped or jammed object. Packing, kitting and lab automation all depend on this precision.\n\n## The idea\nThink of a furniture mover who measures the doorway and the sofa before lifting, instead of trying it and seeing. VGMP turns the scene into a list of measured shapes, lets a language model plan using those numbers, and adds a strict inspector that rejects any plan that will not physically fit.\n\n## How it works\n1. **Look from several angles.** Calibrated RGB-D cameras see the table from multiple views, all aligned to one shared coordinate frame.\n2. **Measure each object.** A vision-language model guesses each object's rough shape type, and the segmentation model SAM 3 outlines it. Depth turns the outline into 3D points, which are fitted to an upright box or cylinder. Each record stores type, size, pose, supporting evidence and a measurement tolerance.\n3. **Plan with numbers.** A language-model planner reads these records and the history of past actions. It picks what to move, which skill to use and where to put it.\n4. **Check before acting.** A fixed rule-based checker inflates each footprint by its uncertainty and confirms it fits the target with clearance. Rejected plans go back to the planner with feedback.\n5. **Act and update.** Accepted plans run through a feedback-controlled skill. New camera views then update the scene records.\n\n## Results\nOn MetricComp-Bench, 218 test conditions built from 146 physical setups, VGMP succeeded strictly in 183 cases, or 83.9%. The same planner given annotated images instead of measurements reached 61.9%. The best of four fully fine-tuned π0.5 robot models, a leading VLA, reached 50.9%. Adding a measuring grid to the images helped only slightly, to 65.1%.\n\nOn a real xArm7 arm with two cameras, placement succeeded 10 of 10 times even with only 8 mm of spare room. Sorting dropped from 10/10 to 4/10 as margins shrank, and regrasping from 10/10 to 6/10. Removing the memory of past actions cut sequential-task success from 53 of 71 to 49 of 71.\n\n## Why it matters\nWarehouses, factories and labs need robots that respect exact tolerances. This work suggests that explicit measurement plus a safety check beats asking one big model to do everything. The checker also makes failures easier to explain: a plan is rejected for a stated reason.\n\n## Caveats\nScenes are tidy tabletops. Objects must be roughly upright boxes or cylinders, and skills are predefined. The system pauses when evidence is incomplete or the checker is too cautious. The authors frame it as a controlled study, not a general solution for messy homes.\n\n## Key terms\n- **VLA (vision-language-action model):** a robot model mapping images and text straight to motor commands.\n- **RGB-D camera:** a camera that records color and distance for each pixel.\n- **Primitive:** a simple shape, like a box, standing in for a real object.\n- **Segmentation:** outlining exactly which pixels belong to an object.\n- **Clearance:** the spare room left around an object once placed.",
+          "abs_url": "https://arxiv.org/abs/2612.21781",
+          "pdf_url": "https://arxiv.org/pdf/2612.21781"
+        }
+      ]
+    },
+    {
+      "id": "llm-vlm",
+      "name": "LLM & VLM",
+      "color": "#fb7185",
+      "papers": [
+        {
+          "id": "2612.04778",
+          "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+          "authors": [
+            "Bomin Wei",
+            "Junwei Yu",
+            "Yiming Qin",
+            "Konstantinos Kallidromitis",
+            "Jiaxin Ge",
+            "Trevor Darrell",
+            "XuDong Wang"
+          ],
+          "source": "arXiv new",
+          "upvotes": 0,
+          "tldr": "CoMT teaches a vision-language model to mix written reasoning with special 'visual thought' tokens for depth, object outlines and scene meaning, improving a 4B model's average score on 16 benchmarks from 66 to 71 without hurting its math and chart reasoning.",
+          "image": "https://arxiv.org/html/2612.04778v1/comt_v2_7.png",
+          "summary_md": "## In one sentence\nCoMT lets an AI that reads images \"think\" partly in pictures, by mixing written reasoning steps with compact visual notes about depth, objects and scene layout.\n\n## Background you need\nA vision-language model (VLM) answers questions about images using a language model. Chain-of-thought means the model writes out its reasoning step by step before answering. Latent tokens are internal codes the model produces that are not words; they can carry information, like depth, that text describes poorly. Reinforcement learning (RL) improves a model by rewarding good answers.\n\n## The problem\nWriting reasoning only in words struggles with visual detail. \"Which chair is closer to the camera?\" depends on depth and object edges that are hard to put into text. Earlier methods added visual latent tokens to help perception. But the authors note those gains often came at a price: the model got worse at analytical tasks like math or reading charts.\n\n## The idea\nThink of an architect who both writes notes and makes quick sketches while solving a design problem. Words handle logic; sketches handle space. CoMT lets the model interleave both, and trains it so the sketches must actually be used, not ignored.\n\n## How it works\n1. **Three kinds of visual notes.** Reasoning chains mix free text with three token groups: 16 tokens for overall scene meaning, 4 for depth, and 4 per object for its outline and location. A pointer token lets later steps refer back to an object noted earlier.\n2. **Teach what the notes mean.** In a warm-up phase, small heads align these tokens with frozen expert models: DINOv2 for scene meaning, Depth Anything V2 for depth and SAM 3 for object outlines.\n3. **Force their use.** On a random subset of examples, the text is blocked from looking directly at the image. It must get visual facts from the notes, so the notes cannot become decoration.\n4. **Reward good thinking.** RL then rewards correct answers. For natural images, extra credit goes to high-quality visual notes. Each note group gets its own credit signal.\n5. **Keep math skills.** A text-only teacher model guides the student on math and chart problems, so analytical ability is preserved.\n\n## Results\nBuilt on the 4-billion-parameter Qwen3-VL-4B, CoMT averaged 70.9 across 16 benchmarks. That beat the earlier latent-visual method CoVT-4B at 66.1, the base instruct model at 66.2, its \"thinking\" variant at 67.5, and a strong recent baseline, Vero, at 69.6.\n\nOn 11 perception-heavy tests, such as spatial and high-resolution image benchmarks, CoMT averaged 71.4 versus 69.4 for Vero. On five reasoning-heavy tests, including MMMU and MathVista, it scored 69.8 versus 70.0, roughly a tie. So it gained perception without the usual loss in reasoning.\n\n## Why it matters\nMany useful tasks mix seeing and thinking: reading a floor plan, checking a chart, guiding a robot. A small model that handles both well is cheap to run on phones or robots. The training recipe, forcing the model to rely on its visual notes, may carry over to other modalities such as audio or video.\n\n## Caveats\nResults are for one 4B model and appear to be single runs. Training relies on several frozen expert models and proprietary language models to build data, which adds cost. Reasoning scores were flat rather than improved. The paper has no explicit limitations section, and some ablations use only subsets of benchmarks.\n\n## Key terms\n- **Vision-language model (VLM):** an AI that answers questions about images using language.\n- **Chain-of-thought:** writing out reasoning steps before the final answer.\n- **Latent token:** an internal, non-word code the model uses to carry information.\n- **Reinforcement learning:** training by rewarding good outcomes.\n- **Distillation:** a student model learning by imitating a teacher model.",
+          "abs_url": "https://arxiv.org/abs/2612.04778",
+          "pdf_url": "https://arxiv.org/pdf/2612.04778"
+        }
+      ]
+    }
+  ]
+}
